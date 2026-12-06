@@ -33,7 +33,7 @@ psycopg2-binary
 sqlalchemy
 
 # Elasticsearch
-elasticsearch
+elasticsearch>=8.15,<9
 
 # HTTP requests
 requests

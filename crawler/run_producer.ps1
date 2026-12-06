@@ -3,7 +3,9 @@ param(
     [string]$BootstrapServers = "localhost:9092",
     [string]$Topic = "raw-comment",
     [string]$LogFile,
-    [int]$DeliveryTimeoutMs = 60000
+    [int]$DeliveryTimeoutMs = 60000,
+    [switch]$Crawl,
+    [int]$CrawlLimit = 100
 )
 
 $ErrorActionPreference = "Stop"
@@ -20,10 +22,17 @@ if (-not (Test-Path -LiteralPath $PythonPath)) {
 }
 $ProducerPath = Join-Path $PSScriptRoot "kafka_producer.py"
 
-& $PythonPath -X utf8 $ProducerPath `
-    --input $InputPath `
-    --bootstrap-servers $BootstrapServers `
-    --topic $Topic `
-    --log-file $LogFile `
-    --delivery-timeout-ms $DeliveryTimeoutMs
+$ArgsList = @(
+    "-X", "utf8", $ProducerPath,
+    "--input", $InputPath,
+    "--bootstrap-servers", $BootstrapServers,
+    "--topic", $Topic,
+    "--log-file", $LogFile,
+    "--delivery-timeout-ms", $DeliveryTimeoutMs
+)
+if ($Crawl) {
+    $ArgsList += @("--crawl", "--crawl-limit", $CrawlLimit)
+}
+
+& $PythonPath @ArgsList
 exit $LASTEXITCODE

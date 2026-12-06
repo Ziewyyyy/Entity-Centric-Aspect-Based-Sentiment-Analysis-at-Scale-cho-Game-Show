@@ -1,0 +1,35 @@
+2026-12-06 16:38:08,957 INFO SPARK_START raw_topic=raw-comment enriched_topic=enriched-comment bootstrap=localhost:9092 ai_url=http://127.0.0.1:8001/predict watermark=30 days window=5 minutes
+2026-12-06 16:39:11,184 INFO Callback Server Starting
+2026-12-06 16:39:11,188 INFO Socket listening on ('127.0.0.1', 50174)
+2026-12-06 16:39:11,983 INFO Closing down clientserver connection
+2026-12-06 16:46:08,031 INFO SPARK_START raw_topic=raw-comment enriched_topic=enriched-comment bootstrap=localhost:9092 ai_url=http://127.0.0.1:8001/predict watermark=30 days window=5 minutes
+2026-12-06 16:46:53,900 INFO Callback Server Starting
+2026-12-06 16:46:53,903 INFO Socket listening on ('127.0.0.1', 51640)
+2026-12-06 16:47:05,169 INFO Python Server ready to receive messages
+2026-12-06 16:47:05,171 INFO Received command c on object id p0
+2026-12-06 16:47:28,799 INFO BATCH_PREPROCESSED batch=0 rows=11 new_valid=11 window_counts={'48l3QNd9GFo@2026-12-06T08:05:00Z..2026-12-06T08:10:00Z': 5, '48l3QNd9GFo@2026-12-06T08:00:00Z..2026-12-06T08:05:00Z': 5, 'qKTqFeRb43w@2026-12-06T08:10:00Z..2026-12-06T08:15:00Z': 1}
+2026-12-06 16:47:29,071 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0009' entities=1 opinions=1
+2026-12-06 16:47:29,082 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0001' entities=2 opinions=1
+2026-12-06 16:47:29,091 INFO AI_ENRICHED batch=0 comment_id='yt_edge_001' entities=1 opinions=1
+2026-12-06 16:47:29,100 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0003' entities=1 opinions=2
+2026-12-06 16:47:29,108 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0012' entities=1 opinions=2
+2026-12-06 16:47:29,117 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0013' entities=1 opinions=2
+2026-12-06 16:47:29,126 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0011' entities=1 opinions=2
+2026-12-06 16:47:29,134 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0004' entities=3 opinions=2
+2026-12-06 16:47:29,142 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0006' entities=1 opinions=1
+2026-12-06 16:47:29,150 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0002' entities=1 opinions=1
+2026-12-06 16:47:29,158 INFO AI_ENRICHED batch=0 comment_id='yt_manual_team_0008' entities=1 opinions=2
+2026-12-06 16:47:29,307 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0001' topic=enriched-comment partition=0 offset=0
+2026-12-06 16:47:29,311 INFO ENRICHED_SEND_OK comment_id='yt_edge_001' topic=enriched-comment partition=0 offset=1
+2026-12-06 16:47:29,318 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0009' topic=enriched-comment partition=2 offset=0
+2026-12-06 16:47:29,350 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0003' topic=enriched-comment partition=1 offset=0
+2026-12-06 16:47:29,428 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0012' topic=enriched-comment partition=1 offset=1
+2026-12-06 16:47:29,444 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0013' topic=enriched-comment partition=1 offset=2
+2026-12-06 16:47:29,452 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0011' topic=enriched-comment partition=0 offset=2
+2026-12-06 16:47:29,452 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0004' topic=enriched-comment partition=0 offset=3
+2026-12-06 16:47:29,455 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0002' topic=enriched-comment partition=1 offset=3
+2026-12-06 16:47:29,455 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0008' topic=enriched-comment partition=1 offset=4
+2026-12-06 16:47:29,498 INFO ENRICHED_SEND_OK comment_id='yt_manual_team_0006' topic=enriched-comment partition=0 offset=4
+2026-12-06 16:47:31,532 INFO Received command c on object id p0
+2026-12-06 16:47:33,668 INFO SPARK_SUMMARY {"batches": 1, "rows": 11, "preprocessed": 11, "ai_ok": 11, "ai_failed": 0, "skipped_dup": 0}
+2026-12-06 16:47:33,723 INFO Closing down clientserver connection

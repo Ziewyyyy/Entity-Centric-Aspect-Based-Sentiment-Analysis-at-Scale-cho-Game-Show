@@ -159,6 +159,64 @@ gian chờ ngắn. Kết quả cần là `failed=3`, `success=0`, `pending=0`, m
 .\crawler\run_producer.ps1 -InputPath .\tests\fixtures\youtube_comments.jsonl -BootstrapServers localhost:19092 -DeliveryTimeoutMs 3000 -LogFile .\logs\producer_unreachable.log
 ```
 
-## 9. Trạng thái
+## 9. Pipeline End-to-End (A → E)
 
-Kafka Infrastructure là thành phần đầu vào cho Spark Structured Streaming và pipeline ABSA. Hệ thống sử dụng một broker, phù hợp môi trường phát triển và demo, không phải cấu hình production.
+### Phần A – Hạ tầng Docker (Kafka, Zookeeper, PostgreSQL, Elasticsearch)
+
+Từ thư mục `kafka/`:
+
+```powershell
+docker compose up -d
+.\create-topics.ps1
+```
+
+Dịch vụ đi kèm trong `kafka/docker-compose.yml`:
+- `absa-zookeeper`: `localhost:2181`
+- `absa-kafka`: `localhost:9092` (host), `kafka:29092` (Docker network)
+- `absa-postgres`: `127.0.0.1:5432` (DB `absa_gameshow`, user `absa`, pass `absa_password`, tự khởi tạo từ `database/schema.sql`)
+- `absa-elasticsearch`: `http://127.0.0.1:9200`
+
+### Phần B – Kafka Producer (`crawler/kafka_producer.py`)
+
+Gửi từ file JSONL có sẵn hoặc crawl trước bằng `youtube_crawler.py` với cờ `-Crawl`:
+
+```powershell
+.\crawler\run_producer.ps1 -InputPath .\data\raw\performance -LogFile .\logs\producer_live.log
+# Hoặc crawl mới rồi gửi:
+.\crawler\run_producer.ps1 -Crawl -CrawlLimit 50
+```
+
+### Phần C – Raw Comments Consumer (`kafka/kafka_consumer.py`)
+
+```powershell
+python -X utf8 kafka\kafka_consumer.py --group-id raw-comment-consumer-group --log-file logs\raw_consumer.log
+```
+
+### Phần D – AI Service & Spark Structured Streaming
+
+1. Khởi chạy FastAPI AI Service (cổng `8001`):
+
+```powershell
+python -X utf8 -m uvicorn serving.app:app --host 127.0.0.1 --port 8001
+```
+
+2. Chạy Spark Streaming Consumer (làm sạch emoji/Unicode bằng `preprocessing/clean_comments.py`, khử trùng theo `comment_id`, watermark + windowing, gọi AI Service và đẩy kết quả qua `EnrichedCommentProducer`):
+
+```powershell
+python -X utf8 streaming\spark_streaming_absa.py --available-now --starting-offsets earliest --log-file logs\spark_streaming.log
+```
+
+### Phần E – Enriched Producer & Storage Consumer
+
+- `streaming/enriched_producer.py`: Chuẩn hóa `EnrichedCommentMessage` (`serving/schemas.py`) và publish lên topic `enriched-comment` (key = `comment_id`).
+- `database/storage_consumer.py`: Subscribe `enriched-comment` (`absa-result-group`), retry khi lỗi kết nối, chống lưu trùng (`ON CONFLICT` trong PostgreSQL và `_id = comment_id` trong Elasticsearch), và đối chiếu số lượng bản ghi:
+
+```powershell
+python -X utf8 database\storage_consumer.py --log-file logs\storage_consumer.log
+# Chỉ đối chiếu số lượng bản ghi giữa Kafka, PostgreSQL và Elasticsearch:
+python -X utf8 database\storage_consumer.py --verify-only
+```
+
+## 10. Trạng thái
+
+Hệ thống sử dụng single-broker Kafka, PostgreSQL và single-node Elasticsearch, phù hợp cho môi trường phát triển và demo đồ án Big Data ABSA.
