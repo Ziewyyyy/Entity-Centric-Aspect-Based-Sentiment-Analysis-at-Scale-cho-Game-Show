@@ -3,6 +3,7 @@
 import argparse
 import json
 import logging
+import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,11 +12,14 @@ from confluent_kafka import KafkaException, Producer
 
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 LOGGER = logging.getLogger("youtube-producer")
 
 
 def normalize_comment(record):
-    """Validate the wire schema while preserving the original comment text."""
+    """Validate and normalize comment records to the 5-field raw-comment schema."""
     if not isinstance(record, dict):
         raise ValueError("Each record must be a JSON object")
 
@@ -37,19 +41,10 @@ def normalize_comment(record):
         published_at.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
     )
 
-    # Optional context fields: missing or null values are sent as null.
-    for field in ("video_title", "show"):
-        value = record.get(field)
-        if value is not None and not isinstance(value, str):
-            raise ValueError(f"{field} must be a string or null")
-        message[field] = value
-
-    like_count = record.get("like_count")
-    if like_count is not None and (
-        isinstance(like_count, bool) or not isinstance(like_count, int) or like_count < 0
-    ):
-        raise ValueError("like_count must be a non-negative integer or null")
-    message["like_count"] = like_count
+    author = record.get("author")
+    if author is not None and not isinstance(author, str):
+        raise ValueError("author must be a string or null")
+    message["author"] = author
 
     # Reject lone Unicode surrogates, including escaped ones in otherwise valid JSON.
     for value in message.values():
@@ -84,9 +79,19 @@ def main(argv=None):
     parser.add_argument("--topic", default="raw-comment")
     parser.add_argument("--delivery-timeout-ms", type=int, default=60000)
     parser.add_argument("--log-file", type=Path, default=ROOT / "logs" / "producer.log")
+    parser.add_argument(
+        "--crawl", action="store_true",
+        help="Run crawler/youtube_crawler.py before producing JSONL files",
+    )
+    parser.add_argument(
+        "--crawl-limit", type=int, default=100,
+        help="Maximum comments per video when --crawl is set",
+    )
     args = parser.parse_args(argv)
     if args.delivery_timeout_ms < 1000:
         parser.error("--delivery-timeout-ms must be at least 1000")
+    if args.crawl_limit < 1:
+        parser.error("--crawl-limit must be at least 1")
 
     args.log_file.parent.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(
@@ -98,6 +103,18 @@ def main(argv=None):
         ],
         force=True,
     )
+
+    if args.crawl:
+        from crawler.youtube_crawler import crawl_to_jsonl
+
+        output_dir = args.input if args.input.is_dir() or not args.input.suffix else args.input.parent
+        LOGGER.info("CRAWL_START limit=%s output_dir=%s", args.crawl_limit, output_dir)
+        try:
+            crawled_files = crawl_to_jsonl(limit=args.crawl_limit, output_dir=output_dir)
+        except Exception as error:
+            LOGGER.error("CRAWL_FAILED error=%s", error)
+            return 1
+        LOGGER.info("CRAWL_DONE files=%s", len(crawled_files))
 
     if args.input.is_file():
         files = [args.input]
@@ -113,6 +130,7 @@ def main(argv=None):
         producer = Producer({
             "bootstrap.servers": args.bootstrap_servers,
             "client.id": "youtube-comments-producer",
+            "broker.address.family": "v4",
             "acks": "all",
             "enable.idempotence": True,
             "retries": 10,

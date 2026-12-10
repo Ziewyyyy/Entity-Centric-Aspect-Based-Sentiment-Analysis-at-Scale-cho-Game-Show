@@ -1,0 +1,26 @@
+2026-12-06 16:35:20,323 INFO START topic=raw-comment group_id=test-raw-consumer-e2e bootstrap=localhost:9092 auto_offset_reset=earliest
+2026-12-06 16:35:23,876 INFO VALID_MSG topic=raw-comment partition=2 offset=2 key='yt_manual_team_0009' comment_id='yt_manual_team_0009' video_id='48l3QNd9GFo' author='KhanGia_7' text='Sao team Ngạo nghễ không chia line đều hơn nhỉ, xem hơi tiếc ❤️🔥'
+2026-12-06 16:35:23,951 INFO VALID_MSG topic=raw-comment partition=1 offset=0 key='yt_manual_team_0002' comment_id='yt_manual_team_0002' video_id='48l3QNd9GFo' author='KhanGia_2' text='team Ngạo nghễ lên sân khấu là cả khán phòng bùng nổ luôn 🎉✨'
+2026-12-06 16:35:23,962 INFO VALID_MSG topic=raw-comment partition=1 offset=1 key='yt_manual_team_0003' comment_id='yt_manual_team_0003' video_id='48l3QNd9GFo' author='KhanGia_3' text='Cả team Ngạo nghễ hôm nay phối hợp ăn ý ghê, nhìn không có điểm nào để chê ❤️🔥'
+2026-12-06 16:35:23,976 INFO VALID_MSG topic=raw-comment partition=1 offset=2 key='yt_manual_team_0008' comment_id='yt_manual_team_0008' video_id='48l3QNd9GFo' author='KhanGia_6' text='Team Ngạo nghễ concept ngầu thiệt chứ, tạo hình đỉnh 🎉✨'
+2026-12-06 16:35:23,987 INFO VALID_MSG topic=raw-comment partition=1 offset=3 key='yt_manual_team_0012' comment_id='yt_manual_team_0012' video_id='48l3QNd9GFo' author='KhanGia_9' text='Vote team Ngạo nghễ nha mọi người, xứng đáng lắm ❤️🔥'
+2026-12-06 16:35:24,000 INFO MAX_MESSAGES reached count=5
+2026-12-06 16:35:24,033 INFO SUMMARY total=5 valid=5 invalid=0 committed_next_offsets={2: 3, 1: 4}
+2026-12-06 16:35:49,102 INFO START topic=raw-comment group_id=test-raw-consumer-v2 bootstrap=localhost:9092 auto_offset_reset=earliest
+2026-12-06 16:35:52,227 INFO PARTITIONS_ASSIGNED partitions=[('raw-comment', 0, -1001), ('raw-comment', 1, -1001), ('raw-comment', 2, -1001)]
+2026-12-06 16:35:52,359 INFO VALID_MSG topic=raw-comment partition=2 offset=2 key='yt_manual_team_0009' comment_id='yt_manual_team_0009' video_id='48l3QNd9GFo' author='KhanGia_7' text='Sao team Ngạo nghễ không chia line đều hơn nhỉ, xem hơi tiếc ❤️🔥'
+2026-12-06 16:35:52,376 INFO VALID_MSG topic=raw-comment partition=1 offset=0 key='yt_manual_team_0002' comment_id='yt_manual_team_0002' video_id='48l3QNd9GFo' author='KhanGia_2' text='team Ngạo nghễ lên sân khấu là cả khán phòng bùng nổ luôn 🎉✨'
+2026-12-06 16:35:52,396 INFO VALID_MSG topic=raw-comment partition=1 offset=1 key='yt_manual_team_0003' comment_id='yt_manual_team_0003' video_id='48l3QNd9GFo' author='KhanGia_3' text='Cả team Ngạo nghễ hôm nay phối hợp ăn ý ghê, nhìn không có điểm nào để chê ❤️🔥'
+2026-12-06 16:35:52,404 INFO VALID_MSG topic=raw-comment partition=1 offset=2 key='yt_manual_team_0008' comment_id='yt_manual_team_0008' video_id='48l3QNd9GFo' author='KhanGia_6' text='Team Ngạo nghễ concept ngầu thiệt chứ, tạo hình đỉnh 🎉✨'
+2026-12-06 16:35:52,410 INFO VALID_MSG topic=raw-comment partition=1 offset=3 key='yt_manual_team_0012' comment_id='yt_manual_team_0012' video_id='48l3QNd9GFo' author='KhanGia_9' text='Vote team Ngạo nghễ nha mọi người, xứng đáng lắm ❤️🔥'
+2026-12-06 16:35:52,420 INFO MAX_MESSAGES reached count=5
+2026-12-06 16:35:52,431 INFO SUMMARY total=5 valid=5 invalid=0 committed_next_offsets={2: 3, 1: 4}
+2026-12-06 16:36:04,680 INFO START topic=raw-comment group_id=test-raw-consumer-v3 bootstrap=localhost:9092 auto_offset_reset=earliest
+2026-12-06 16:36:07,788 INFO PARTITIONS_ASSIGNED partitions=[('raw-comment', 0, -1001), ('raw-comment', 1, -1001), ('raw-comment', 2, -1001)]
+2026-12-06 16:36:07,916 INFO VALID_MSG topic=raw-comment partition=2 offset=2 key='yt_manual_team_0009' comment_id='yt_manual_team_0009' video_id='48l3QNd9GFo' author='KhanGia_7' text='Sao team Ngạo nghễ không chia line đều hơn nhỉ, xem hơi tiếc ❤️🔥'
+2026-12-06 16:36:07,925 INFO VALID_MSG topic=raw-comment partition=1 offset=0 key='yt_manual_team_0002' comment_id='yt_manual_team_0002' video_id='48l3QNd9GFo' author='KhanGia_2' text='team Ngạo nghễ lên sân khấu là cả khán phòng bùng nổ luôn 🎉✨'
+2026-12-06 16:36:07,937 INFO VALID_MSG topic=raw-comment partition=1 offset=1 key='yt_manual_team_0003' comment_id='yt_manual_team_0003' video_id='48l3QNd9GFo' author='KhanGia_3' text='Cả team Ngạo nghễ hôm nay phối hợp ăn ý ghê, nhìn không có điểm nào để chê ❤️🔥'
+2026-12-06 16:36:07,943 INFO VALID_MSG topic=raw-comment partition=1 offset=2 key='yt_manual_team_0008' comment_id='yt_manual_team_0008' video_id='48l3QNd9GFo' author='KhanGia_6' text='Team Ngạo nghễ concept ngầu thiệt chứ, tạo hình đỉnh 🎉✨'
+2026-12-06 16:36:07,948 INFO VALID_MSG topic=raw-comment partition=1 offset=3 key='yt_manual_team_0012' comment_id='yt_manual_team_0012' video_id='48l3QNd9GFo' author='KhanGia_9' text='Vote team Ngạo nghễ nha mọi người, xứng đáng lắm ❤️🔥'
+2026-12-06 16:36:07,955 INFO MAX_MESSAGES reached count=5
+2026-12-06 16:36:07,965 INFO SUMMARY total=5 valid=5 invalid=0 committed_next_offsets={2: 3, 1: 4}

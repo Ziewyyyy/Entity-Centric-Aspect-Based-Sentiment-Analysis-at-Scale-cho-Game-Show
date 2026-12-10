@@ -1,0 +1,31 @@
+2026-12-06 16:48:01,029 INFO HEAD http://127.0.0.1:9200/absa-enriched-comments [status:400 duration:0.314s]
+2026-12-06 16:49:20,458 INFO HEAD http://127.0.0.1:9200/absa-enriched-comments [status:200 duration:0.098s]
+2026-12-06 16:49:20,464 INFO START topic=enriched-comment group_id=absa-result-group-dup-test pg=127.0.0.1:5432/absa_gameshow es=http://127.0.0.1:9200 index=absa-enriched-comments
+2026-12-06 16:49:23,621 INFO PARTITIONS_ASSIGNED partitions=[('enriched-comment', 0), ('enriched-comment', 1), ('enriched-comment', 2)]
+2026-12-06 16:49:23,966 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0009 [status:200 duration:0.177s]
+2026-12-06 16:49:23,978 INFO STORED comment_id='yt_manual_team_0009' triplets=1 partition=2 offset=0
+2026-12-06 16:49:24,020 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0003 [status:200 duration:0.027s]
+2026-12-06 16:49:24,026 INFO STORED comment_id='yt_manual_team_0003' triplets=2 partition=1 offset=0
+2026-12-06 16:49:24,062 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0012 [status:200 duration:0.025s]
+2026-12-06 16:49:24,067 INFO STORED comment_id='yt_manual_team_0012' triplets=2 partition=1 offset=1
+2026-12-06 16:49:24,104 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0013 [status:200 duration:0.025s]
+2026-12-06 16:49:24,110 INFO STORED comment_id='yt_manual_team_0013' triplets=2 partition=1 offset=2
+2026-12-06 16:49:24,155 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0002 [status:200 duration:0.033s]
+2026-12-06 16:49:24,165 INFO STORED comment_id='yt_manual_team_0002' triplets=1 partition=1 offset=3
+2026-12-06 16:49:24,212 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0008 [status:200 duration:0.029s]
+2026-12-06 16:49:24,217 INFO STORED comment_id='yt_manual_team_0008' triplets=2 partition=1 offset=4
+2026-12-06 16:49:24,270 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0001 [status:200 duration:0.034s]
+2026-12-06 16:49:24,276 INFO STORED comment_id='yt_manual_team_0001' triplets=1 partition=0 offset=0
+2026-12-06 16:49:24,319 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_edge_001 [status:200 duration:0.026s]
+2026-12-06 16:49:24,327 INFO STORED comment_id='yt_edge_001' triplets=1 partition=0 offset=1
+2026-12-06 16:49:24,378 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0011 [status:200 duration:0.029s]
+2026-12-06 16:49:24,384 INFO STORED comment_id='yt_manual_team_0011' triplets=2 partition=0 offset=2
+2026-12-06 16:49:24,429 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0004 [status:200 duration:0.025s]
+2026-12-06 16:49:24,436 INFO STORED comment_id='yt_manual_team_0004' triplets=2 partition=0 offset=3
+2026-12-06 16:49:24,478 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/yt_manual_team_0006 [status:200 duration:0.024s]
+2026-12-06 16:49:24,484 INFO STORED comment_id='yt_manual_team_0006' triplets=1 partition=0 offset=4
+2026-12-06 16:49:28,580 INFO IDLE_TIMEOUT reached seconds=4.0
+2026-12-06 16:49:29,052 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_refresh [status:200 duration:0.143s]
+2026-12-06 16:49:29,164 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_count [status:200 duration:0.111s]
+2026-12-06 16:49:29,164 INFO RECONCILIATION {"kafka_messages": 11, "postgres_comments": 11, "postgres_aspects": 17, "elasticsearch_comments": 11}
+2026-12-06 16:49:29,164 INFO SUMMARY {"total": 11, "stored": 11, "invalid": 0, "failed": 0}

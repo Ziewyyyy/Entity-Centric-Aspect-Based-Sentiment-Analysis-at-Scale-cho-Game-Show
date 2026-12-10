@@ -1,0 +1,16 @@
+2026-12-06 16:35:13,025 INFO START input=data\raw\performance topic=raw-comment bootstrap=localhost:9092
+2026-12-06 16:35:13,025 INFO READ_FILE path=data\raw\performance\qKTqFeRb43w.jsonl
+2026-12-06 16:35:13,623 WARNING GETPID [youtube-comments-producer#producer-1] [thrd:main]: Failed to acquire idempotence PID from broker 127.0.0.1:9092/1: Broker: Coordinator load in progress: retrying
+2026-12-06 16:35:14,174 INFO SEND_OK comment_id='yt_manual_team_0009' topic=raw-comment partition=2 offset=2
+2026-12-06 16:35:14,181 INFO SEND_OK comment_id='yt_manual_team_0001' topic=raw-comment partition=0 offset=1
+2026-12-06 16:35:14,181 INFO SEND_OK comment_id='yt_manual_team_0004' topic=raw-comment partition=0 offset=2
+2026-12-06 16:35:14,182 INFO SEND_OK comment_id='yt_manual_team_0006' topic=raw-comment partition=0 offset=3
+2026-12-06 16:35:14,182 INFO SEND_OK comment_id='yt_manual_team_0011' topic=raw-comment partition=0 offset=4
+2026-12-06 16:35:14,182 INFO SEND_OK comment_id='yt_edge_001' topic=raw-comment partition=0 offset=5
+2026-12-06 16:35:14,183 INFO SEND_OK comment_id='yt_edge_001' topic=raw-comment partition=0 offset=6
+2026-12-06 16:35:14,189 INFO SEND_OK comment_id='yt_manual_team_0002' topic=raw-comment partition=1 offset=0
+2026-12-06 16:35:14,189 INFO SEND_OK comment_id='yt_manual_team_0003' topic=raw-comment partition=1 offset=1
+2026-12-06 16:35:14,189 INFO SEND_OK comment_id='yt_manual_team_0008' topic=raw-comment partition=1 offset=2
+2026-12-06 16:35:14,189 INFO SEND_OK comment_id='yt_manual_team_0012' topic=raw-comment partition=1 offset=3
+2026-12-06 16:35:14,189 INFO SEND_OK comment_id='yt_manual_team_0013' topic=raw-comment partition=1 offset=4
+2026-12-06 16:35:14,190 INFO SUMMARY read=12 success=12 invalid=0 failed=0 pending=0 file_errors=0 interrupted=False

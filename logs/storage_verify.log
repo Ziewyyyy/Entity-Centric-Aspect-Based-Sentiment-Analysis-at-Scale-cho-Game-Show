@@ -1,0 +1,4 @@
+2026-12-06 16:50:01,770 INFO HEAD http://127.0.0.1:9200/absa-enriched-comments [status:200 duration:0.106s]
+2026-12-06 16:50:02,194 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_refresh [status:200 duration:0.067s]
+2026-12-06 16:50:02,270 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_count [status:200 duration:0.075s]
+2026-12-06 16:50:02,271 INFO RECONCILIATION {"kafka_messages": 11, "postgres_comments": 11, "postgres_aspects": 17, "elasticsearch_comments": 11}

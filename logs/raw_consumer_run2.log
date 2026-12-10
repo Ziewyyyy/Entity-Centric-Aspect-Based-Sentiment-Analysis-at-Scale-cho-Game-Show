@@ -1,0 +1,18 @@
+2026-12-06 16:35:24,621 INFO START topic=raw-comment group_id=test-raw-consumer-e2e bootstrap=localhost:9092 auto_offset_reset=earliest
+2026-12-06 16:35:29,802 INFO IDLE_TIMEOUT reached seconds=5.0
+2026-12-06 16:35:29,816 INFO SUMMARY total=0 valid=0 invalid=0 committed_next_offsets={}
+2026-12-06 16:35:52,948 INFO START topic=raw-comment group_id=test-raw-consumer-v2 bootstrap=localhost:9092 auto_offset_reset=earliest
+2026-12-06 16:35:56,041 INFO IDLE_TIMEOUT reached seconds=3.0
+2026-12-06 16:35:56,060 INFO SUMMARY total=0 valid=0 invalid=0 committed_next_offsets={}
+2026-12-06 16:36:08,463 INFO START topic=raw-comment group_id=test-raw-consumer-v3 bootstrap=localhost:9092 auto_offset_reset=earliest
+2026-12-06 16:36:11,612 INFO PARTITIONS_ASSIGNED partitions=[('raw-comment', 0, -1001), ('raw-comment', 1, -1001), ('raw-comment', 2, -1001)]
+2026-12-06 16:36:11,640 INFO VALID_MSG topic=raw-comment partition=1 offset=4 key='yt_manual_team_0013' comment_id='yt_manual_team_0013' video_id='48l3QNd9GFo' author='KhanGia_10' text='Team Ngạo nghễ chemistry tốt lắm, nhìn tụi nó diễn vui ghê 🎉✨'
+2026-12-06 16:36:11,654 ERROR INVALID_MSG topic=raw-comment partition=1 offset=5 key=None error=Expecting value: line 1 column 1 (char 0) payload=b'bad-not-json'
+2026-12-06 16:36:12,658 INFO VALID_MSG topic=raw-comment partition=0 offset=1 key='yt_manual_team_0001' comment_id='yt_manual_team_0001' video_id='48l3QNd9GFo' author='KhanGia_1' text='Team Ngạo nghễ thể hiện quá cháy trong Ngạo nghễ ❤️🔥'
+2026-12-06 16:36:12,668 INFO VALID_MSG topic=raw-comment partition=0 offset=2 key='yt_manual_team_0004' comment_id='yt_manual_team_0004' video_id='48l3QNd9GFo' author=None text='Mình thấy team Ngạo nghễ hơi thiếu đồng đều, Rhyder với HURRYKNG nổi hơn hẳn 🎉✨'
+2026-12-06 16:36:12,675 INFO VALID_MSG topic=raw-comment partition=0 offset=3 key='yt_manual_team_0006' comment_id='yt_manual_team_0006' video_id='48l3QNd9GFo' author='KhanGia_5' text='Đội Ngạo nghễ này mà không vào chung kết thì phí quá ❤️🔥'
+2026-12-06 16:36:12,684 INFO VALID_MSG topic=raw-comment partition=0 offset=4 key='yt_manual_team_0011' comment_id='yt_manual_team_0011' video_id='48l3QNd9GFo' author='KhanGia_8' text='team ngao nghe hôm nay trình diễn bình thường quá, không như kỳ vọng 🎉✨'
+2026-12-06 16:36:12,691 INFO VALID_MSG topic=raw-comment partition=0 offset=5 key='yt_edge_001' comment_id='yt_edge_001' video_id='qKTqFeRb43w' author='FanCung' text='RHYDER hát hayyyyy quá &amp; vũ đạo đỉnh ❤️ https://youtu.be/demo'
+2026-12-06 16:36:12,697 INFO VALID_MSG topic=raw-comment partition=0 offset=6 key='yt_edge_001' comment_id='yt_edge_001' video_id='qKTqFeRb43w' author='FanCung' text='Duplicate comment should be deduplicated by Spark'
+2026-12-06 16:36:15,775 INFO IDLE_TIMEOUT reached seconds=3.0
+2026-12-06 16:36:15,784 INFO SUMMARY total=8 valid=7 invalid=1 committed_next_offsets={1: 6, 0: 7}
