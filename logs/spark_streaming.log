@@ -33,3 +33,21 @@
 2026-12-06 16:47:31,532 INFO Received command c on object id p0
 2026-12-06 16:47:33,668 INFO SPARK_SUMMARY {"batches": 1, "rows": 11, "preprocessed": 11, "ai_ok": 11, "ai_failed": 0, "skipped_dup": 0}
 2026-12-06 16:47:33,723 INFO Closing down clientserver connection
+2026-12-10 20:48:38,085 INFO SPARK_START raw_topic=raw-comment enriched_topic=enriched-comment bootstrap=localhost:9092 ai_url=http://127.0.0.1:8001/predict watermark=30 days window=5 minutes
+2026-12-10 20:49:18,486 INFO Closing down clientserver connection
+2026-12-10 20:56:47,520 INFO SPARK_START raw_topic=raw-comment enriched_topic=enriched-comment bootstrap=127.0.0.1:19092 ai_url=http://127.0.0.1:8001 watermark=30 days window=5 minutes
+2026-12-10 20:57:01,923 INFO Closing down clientserver connection
+2026-12-10 21:09:30,508 INFO SPARK_START raw_topic=raw-comment enriched_topic=enriched-comment bootstrap=127.0.0.1:19092 ai_url=http://127.0.0.1:8001/predict watermark=30 days window=5 minutes
+2026-12-10 21:10:04,164 INFO Callback Server Starting
+2026-12-10 21:10:04,164 INFO Socket listening on ('127.0.0.1', 56821)
+2026-12-10 21:10:12,549 INFO Python Server ready to receive messages
+2026-12-10 21:10:12,549 INFO Received command c on object id p0
+2026-12-10 21:10:21,595 INFO BATCH_PREPROCESSED batch=2 rows=3 new_valid=3 window_counts={'demo-video@2026-11-20T15:00:00Z..2026-11-20T15:05:00Z': 3}
+2026-12-10 21:10:23,692 INFO AI_ENRICHED batch=2 comment_id='producer-test-001' entities=1 opinions=1
+2026-12-10 21:10:23,903 INFO ENRICHED_SEND_OK comment_id='producer-test-001' topic=enriched-comment partition=2 offset=0
+2026-12-10 21:10:23,903 INFO AI_ENRICHED batch=2 comment_id='producer-test-002' entities=0 opinions=1
+2026-12-10 21:10:23,947 INFO AI_ENRICHED batch=2 comment_id='producer-test-003' entities=0 opinions=0
+2026-12-10 21:10:23,986 INFO ENRICHED_SEND_OK comment_id='producer-test-002' topic=enriched-comment partition=2 offset=1
+2026-12-10 21:10:23,990 INFO ENRICHED_SEND_OK comment_id='producer-test-003' topic=enriched-comment partition=0 offset=0
+2026-12-10 21:10:24,555 INFO SPARK_SUMMARY {"batches": 1, "rows": 3, "preprocessed": 3, "ai_ok": 3, "ai_failed": 0, "skipped_dup": 0}
+2026-12-10 21:10:24,572 INFO Closing down clientserver connection

@@ -75,7 +75,7 @@ def main(argv=None):
         "--input", type=Path, default=ROOT / "data" / "raw" / "performance",
         help="JSONL file or directory containing JSONL files",
     )
-    parser.add_argument("--bootstrap-servers", default="localhost:9092")
+    parser.add_argument("--bootstrap-servers", default="localhost:19092")
     parser.add_argument("--topic", default="raw-comment")
     parser.add_argument("--delivery-timeout-ms", type=int, default=60000)
     parser.add_argument("--log-file", type=Path, default=ROOT / "logs" / "producer.log")

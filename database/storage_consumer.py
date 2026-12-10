@@ -269,12 +269,12 @@ def verify_counts(
 def main(argv=None):
     load_dotenv(ROOT / ".env")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--bootstrap-servers", default="localhost:9092")
+    parser.add_argument("--bootstrap-servers", default="localhost:19092")
     parser.add_argument("--topic", default="enriched-comment")
     parser.add_argument("--group-id", default="absa-result-group")
     parser.add_argument("--auto-offset-reset", choices=("earliest", "latest"), default="earliest")
     parser.add_argument("--pg-host", default=os.getenv("POSTGRES_HOST", "127.0.0.1"))
-    parser.add_argument("--pg-port", type=int, default=int(os.getenv("POSTGRES_PORT", "5432")))
+    parser.add_argument("--pg-port", type=int, default=int(os.getenv("POSTGRES_PORT", "5435")))
     parser.add_argument("--pg-db", default=os.getenv("POSTGRES_DB", "absa_gameshow"))
     parser.add_argument("--pg-user", default=os.getenv("POSTGRES_USER", "absa"))
     parser.add_argument("--pg-password", default=os.getenv("POSTGRES_PASSWORD", "absa_password"))
@@ -298,7 +298,12 @@ def main(argv=None):
     )
     ensure_postgres_schema(pg_conn)
 
-    es = Elasticsearch(args.es_url)
+    es = Elasticsearch(
+        args.es_url,
+        request_timeout=60,
+        max_retries=5,
+        retry_on_timeout=True,
+    )
     ensure_elasticsearch_index(es, args.es_index)
 
     if args.verify_only:

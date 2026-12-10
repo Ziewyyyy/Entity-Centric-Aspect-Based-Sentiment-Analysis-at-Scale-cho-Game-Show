@@ -18,6 +18,7 @@ from pathlib import Path
 
 import torch
 from transformers import (
+    AutoConfig,
     AutoTokenizer,
     AutoModelForSequenceClassification,
 )
@@ -31,7 +32,13 @@ from underthesea import word_tokenize
 
 ROOT = Path(__file__).resolve().parents[1]
 
-MODEL_DIR = ROOT / "models" / "aspect_phobert_v2" / "checkpoint-2352"
+MODEL_ROOT = ROOT / "models" / "aspect_phobert_v2"
+
+# Model cuối cùng sau training
+MODEL_DIR = MODEL_ROOT
+
+# Tokenizer nằm cùng thư mục
+TOKENIZER_DIR = MODEL_ROOT
 
 MAX_LENGTH = 256
 
@@ -66,14 +73,56 @@ class AspectPredictor:
         # Check model directory
         # ----------------------------------------------------
 
-        if not MODEL_DIR.exists():
+        if not MODEL_ROOT.exists():
             raise FileNotFoundError(
-                f"Aspect model not found: {MODEL_DIR}"
+                f"Aspect model directory not found: {MODEL_DIR}"
             )
 
-        if not (MODEL_DIR / "config.json").exists():
+        if not MODEL_DIR.exists():
             raise FileNotFoundError(
-                f"Model config not found: {MODEL_DIR}"
+                f"Aspect checkpoint not found: {MODEL_DIR}"
+            )
+
+        if not (
+            (MODEL_DIR / "model.safetensors").is_file()
+            or (MODEL_DIR / "pytorch_model.bin").is_file()
+        ):
+            raise FileNotFoundError(
+                f"Model weights not found: {MODEL_DIR}"
+            )
+        
+        self.device = torch.device(
+            device or (
+                "cuda:0" if torch.cuda.is_available() else "cpu"
+            )
+        )
+        
+        self.tokenizer = AutoTokenizer.from_pretrained(
+            TOKENIZER_DIR,
+            use_fast=False,
+        )
+        
+        self.model = AutoModelForSequenceClassification.from_pretrained(
+            MODEL_DIR
+        )
+        
+        self.model.to(self.device)
+        self.model.eval()
+
+
+        # A checkpoint must contain trained weights. Config/tokenizer files
+        # in MODEL_ROOT alone are not sufficient to run inference.
+        weight_files = (
+            "model.safetensors",
+            "pytorch_model.bin",
+            "model.safetensors.index.json",
+            "pytorch_model.bin.index.json",
+        )
+        if not any((MODEL_DIR / name).is_file() for name in weight_files):
+            raise FileNotFoundError(
+                "No model weights found in aspect checkpoint: "
+                f"{MODEL_DIR}. Expected model.safetensors or "
+                "pytorch_model.bin (or a corresponding index file)."
             )
 
         # ----------------------------------------------------
@@ -93,17 +142,17 @@ class AspectPredictor:
         # ----------------------------------------------------
 
         self.tokenizer = AutoTokenizer.from_pretrained(
-            MODEL_DIR,
+            TOKENIZER_DIR,
             use_fast=False,
         )
 
         # ----------------------------------------------------
-        # Load model
+        # Load config from the parent directory and weights from checkpoint
         # ----------------------------------------------------
 
-        self.model = (
-            AutoModelForSequenceClassification
-            .from_pretrained(MODEL_DIR)
+        model_config = AutoConfig.from_pretrained(MODEL_ROOT)
+        self.model = AutoModelForSequenceClassification.from_pretrained(
+            MODEL_DIR,
         )
 
         self.model.to(self.device)

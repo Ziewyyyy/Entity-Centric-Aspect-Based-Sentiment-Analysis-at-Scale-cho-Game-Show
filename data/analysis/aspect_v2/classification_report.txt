@@ -1,0 +1,18 @@
+              precision    recall  f1-score   support
+
+       VOCAL       0.86      0.80      0.83        30
+       DANCE       1.00      0.77      0.87        22
+ PERFORMANCE       0.47      0.69      0.56        13
+      VISUAL       0.79      0.69      0.73        16
+ PERSONALITY       0.83      0.91      0.87        11
+ INTERACTION       0.70      0.78      0.74         9
+     CONTENT       0.64      0.75      0.69        40
+  PRODUCTION       0.71      0.74      0.72        23
+     EDITING       0.00      0.00      0.00         5
+     GENERAL       0.70      0.72      0.71        72
+  POPULARITY       0.92      0.69      0.79        16
+AWARD_RESULT       0.83      0.83      0.83         6
+
+    accuracy                           0.73       263
+   macro avg       0.70      0.70      0.70       263
+weighted avg       0.74      0.73      0.73       263

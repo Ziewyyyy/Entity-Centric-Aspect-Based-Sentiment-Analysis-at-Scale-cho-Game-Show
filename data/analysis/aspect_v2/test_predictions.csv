@@ -1,0 +1,264 @@
+﻿comment_id,text,opinion,start,end,gold_aspect,predicted_aspect,correct
+manual_team_0002,team Ngạo nghễ lên sân khấu là cả khán phòng bùng nổ luôn,bùng nổ luôn,45,57,PERFORMANCE,GENERAL,False
+manual_team_0009,"Sao team Ngạo nghễ không chia line đều hơn nhỉ, xem hơi tiếc",không chia line đều hơn,19,42,CONTENT,CONTENT,True
+manual_team_0009,"Sao team Ngạo nghễ không chia line đều hơn nhỉ, xem hơi tiếc",hơi tiếc,52,60,CONTENT,CONTENT,True
+manual_team_0017,"Team Ngạo nghễ đẳng cấp thật sự, team nào đứng cạnh cũng bị lép vế",đẳng cấp,15,23,GENERAL,GENERAL,True
+manual_team_0018,"Team Secret bí ẩn đúng như tên, mê concept này quá",bí ẩn,12,17,VISUAL,GENERAL,False
+manual_team_0018,"Team Secret bí ẩn đúng như tên, mê concept này quá",mê,32,34,VISUAL,GENERAL,False
+manual_team_0030,"Secret là sân khấu hay nhất của team trong tập này, chốt",hay nhất,19,27,PRODUCTION,PERFORMANCE,False
+manual_team_0052,"Team I'M THINKING ABOUT YOU nghe ngọt như kẹo, mê mẩn luôn",ngọt như kẹo,33,45,VOCAL,VOCAL,True
+manual_team_0052,"Team I'M THINKING ABOUT YOU nghe ngọt như kẹo, mê mẩn luôn",mê mẩn luôn,47,58,GENERAL,VOCAL,False
+manual_team_0059,Hùng Huỳnh với WEAN trong team này đúng là mảnh ghép hoàn hảo,hoàn hảo,53,61,GENERAL,GENERAL,True
+manual_team_0071,Team Nỗi đau ngây dại 3 người mà sân khấu đầy ắp cảm xúc,đầy ắp cảm xúc,42,56,GENERAL,PRODUCTION,False
+manual_team_0076,"Team Nỗi đau ngây dại làm mình rơi nước mắt thật, hay quá",rơi nước mắt,31,43,GENERAL,GENERAL,True
+manual_team_0076,"Team Nỗi đau ngây dại làm mình rơi nước mắt thật, hay quá",hay quá,50,57,GENERAL,GENERAL,True
+manual_team_0087,Hiếu Thứ Hai và Isaac trong team ICON ăn ý tới lạ,ăn ý tới lạ,38,49,GENERAL,INTERACTION,False
+manual_team_0093,"Chốt, team ICON là nhóm hay nhất đêm nay",hay nhất,24,32,GENERAL,GENERAL,True
+UgwgwYRFd8sMegRwbb54AaABAg,"Bài này nghe sĩ thật sự, mỗi lần thắng một cái gì đó mà bật bài này lên thì phải gọi là sĩ vương",nghe sĩ thật sự,8,23,GENERAL,GENERAL,True
+UgwgwYRFd8sMegRwbb54AaABAg,"Bài này nghe sĩ thật sự, mỗi lần thắng một cái gì đó mà bật bài này lên thì phải gọi là sĩ vương",mỗi lần thắng một cái gì đó mà bật bài này lên thì phải gọi là sĩ vương,25,96,CONTENT,GENERAL,False
+UgzP1qYxwkLzwDGEWa14AaABAg,"Khi nào mới có D10, khi nào mới đc gặp RHYDER đây, nhớ quá 🥺",nhớ quá,51,58,INTERACTION,GENERAL,False
+UgyFo109BLJxRpvGYLZ4AaABAg,Team Ngạo Nghễ Đội Trưởng Anh Tú ATus Quá Tuyện Vời Visual Cứ Gọi Là Đỉnh Lắm Cảm Ơn Anh Tú ATus Đã Mang Bộ Môn Gáy Đến Anh Trai Say Hi❤❤❤🎉🎉🎉,Quá Tuyện Vời,38,51,GENERAL,VISUAL,False
+UgyFo109BLJxRpvGYLZ4AaABAg,Team Ngạo Nghễ Đội Trưởng Anh Tú ATus Quá Tuyện Vời Visual Cứ Gọi Là Đỉnh Lắm Cảm Ơn Anh Tú ATus Đã Mang Bộ Môn Gáy Đến Anh Trai Say Hi❤❤❤🎉🎉🎉,Đỉnh Lắm,69,77,VISUAL,VISUAL,True
+Ugx7oz115fj_h2j9vY54AaABAg,Kkk. Bài này ở conccert gáu vai,gáu vai,24,31,GENERAL,CONTENT,False
+Ugy268I-Ln4WAZ7WhS14AaABAg,1 trong những bài tui thích nhất,thích nhất,22,32,GENERAL,GENERAL,True
+UgyhxdoyW45zcuQaDtJ4AaABAg,Đỉnh quá,Đỉnh quá,0,8,GENERAL,GENERAL,True
+Ugz2IbeHUm9MSnSIPp14AaABAg,Ngay cả bài này quần áo sặc sỡ mà nó vẫn đẹp. Chứ mùa 2 sao nhìn nó sến với son phấn nhiều thế chứ!!!,vẫn đẹp,37,44,VISUAL,VISUAL,True
+Ugz2IbeHUm9MSnSIPp14AaABAg,Ngay cả bài này quần áo sặc sỡ mà nó vẫn đẹp. Chứ mùa 2 sao nhìn nó sến với son phấn nhiều thế chứ!!!,sến,68,71,VISUAL,VISUAL,True
+Ugz2IbeHUm9MSnSIPp14AaABAg,Ngay cả bài này quần áo sặc sỡ mà nó vẫn đẹp. Chứ mùa 2 sao nhìn nó sến với son phấn nhiều thế chứ!!!,son phấn nhiều,76,90,VISUAL,VISUAL,True
+UgzgFrI8v_6NLak0tJ14AaABAg,"Hài ghê nha,bài gì mà nghe sĩ quá vậy? 🐔😂",Hài ghê,0,7,GENERAL,GENERAL,True
+UgzgFrI8v_6NLak0tJ14AaABAg,"Hài ghê nha,bài gì mà nghe sĩ quá vậy? 🐔😂",nghe sĩ quá,22,33,GENERAL,GENERAL,True
+UgwfJz_IPWdevz68pPx4AaABAg,"Ngày nghỉ rảnh là vào nghe ITAY , vẫn cháy điên mỗi lần nghe",vẫn cháy điên,34,47,GENERAL,GENERAL,True
+UgyTCtfVpdbINtKWkoB4AaABAg,say hi mãi đỉnh mong có mùa 3,mãi đỉnh,7,15,GENERAL,GENERAL,True
+UgxACfexL0ZnQHfyKM94AaABAg,Hay,Hay,0,3,GENERAL,GENERAL,True
+UgwW3lHG4UigXqwr64J4AaABAg,Sắp 30tr rồi,Sắp 30tr rồi,0,12,POPULARITY,POPULARITY,True
+UgztXeZU5MTVi7jr-At4AaABAg,wow hay quá anh ơi,hay quá,4,11,GENERAL,GENERAL,True
+UgwanRI4lur1OIWD74l4AaABAg,tui bị nghiện rùi ai giống tui giở tay🙋‍♀️🙋‍♂️,bị nghiện,4,13,GENERAL,GENERAL,True
+UgwlILyKJeMQ2eMd5zh4AaABAg,Em thấy anh hùng huỳnh hát hay quá!,hay quá,27,34,VOCAL,VOCAL,True
+UgwY9tvcoiswYJ2xPyN4AaABAg,"Mấy nay như rùa bò v huhu, xem số liệu hằng ngày xót quá",xót quá,49,56,POPULARITY,GENERAL,False
+Ugyfs-PYXa-tv-HvRk94AaABAg,Hay quá chờiiii❤❤🎉🎉,Hay quá chờiiii,0,15,GENERAL,GENERAL,True
+UgzcFN49OqfVRR3QEHh4AaABAg,Mọi người đi đâu hết rồiii mà bé lên chậm vậy ủn mông cho e nó lên 21M đi nàoooooooo,lên 21M đi nàoooooooo,63,84,POPULARITY,POPULARITY,True
+UgxievXBOH8buUvS_bx4AaABAg,"Lụy nhóm này quá, ngày nào cũng phải nghe, nhạc quá hayyy",Lụy,0,3,GENERAL,GENERAL,True
+UgxievXBOH8buUvS_bx4AaABAg,"Lụy nhóm này quá, ngày nào cũng phải nghe, nhạc quá hayyy",quá hayyy,48,57,GENERAL,GENERAL,True
+Ugz0mJbT_3vgbOE_vd94AaABAg,Đoạn rap của HIEUTHUHAI hay quá,hay quá,24,31,VOCAL,VOCAL,True
+UgzdHrvLIZJVqkaza4B4AaABAg,Qua bao mấy mùa r nhưng nhạc atsh mùa 1 vẫn peak nhứt,peak nhứt,44,53,GENERAL,CONTENT,False
+UgyCuzMpQQHeY3saEap4AaABAg,Bài này hay mà nhỉ,hay,8,11,GENERAL,GENERAL,True
+Ugymip5by22q3iwmhmx4AaABAg,"Nếu thực sự có Day9-10, thì mong bài này được 1 lần được xuất hiện trên stage, nhạc hay và nguyên bài được chia đoạn rất đặc trưng và rất riêng, ko hề bị 1 màu hay bị đều đều gì luôn á.",rất đặc trưng,117,130,GENERAL,CONTENT,False
+Ugymip5by22q3iwmhmx4AaABAg,"Nếu thực sự có Day9-10, thì mong bài này được 1 lần được xuất hiện trên stage, nhạc hay và nguyên bài được chia đoạn rất đặc trưng và rất riêng, ko hề bị 1 màu hay bị đều đều gì luôn á.",rất riêng,134,143,GENERAL,CONTENT,False
+Ugymip5by22q3iwmhmx4AaABAg,"Nếu thực sự có Day9-10, thì mong bài này được 1 lần được xuất hiện trên stage, nhạc hay và nguyên bài được chia đoạn rất đặc trưng và rất riêng, ko hề bị 1 màu hay bị đều đều gì luôn á.",hay,84,87,GENERAL,GENERAL,True
+Ugymip5by22q3iwmhmx4AaABAg,"Nếu thực sự có Day9-10, thì mong bài này được 1 lần được xuất hiện trên stage, nhạc hay và nguyên bài được chia đoạn rất đặc trưng và rất riêng, ko hề bị 1 màu hay bị đều đều gì luôn á.",ko hề bị 1 màu,145,159,GENERAL,CONTENT,False
+Ugymip5by22q3iwmhmx4AaABAg,"Nếu thực sự có Day9-10, thì mong bài này được 1 lần được xuất hiện trên stage, nhạc hay và nguyên bài được chia đoạn rất đặc trưng và rất riêng, ko hề bị 1 màu hay bị đều đều gì luôn á.",bị đều đều,164,174,GENERAL,CONTENT,False
+UgxID54ONe-Q4PIFYE14AaABAg,"Ôn bài trước khi mùa 2 live 1 chiếu, live 1 mùa đầu mãi là huyền thoại, toàn nhạc catchy",catchy,82,88,PRODUCTION,CONTENT,False
+UgxmK8Qp6E77ZCpsANp4AaABAg,Tôi thấy công duong cũng ok mà loại sóm quá thật tiếc khi ko xem đc nhiều về a ấy he,ok,25,27,GENERAL,GENERAL,True
+UgxmK8Qp6E77ZCpsANp4AaABAg,Tôi thấy công duong cũng ok mà loại sóm quá thật tiếc khi ko xem đc nhiều về a ấy he,thật tiếc,44,53,CONTENT,CONTENT,True
+UgwYts0fVXEkXR79mwJ4AaABAg,"Vẫn thỉnh thoảng nghe, giọng ĐP thì hay khỏi bàn, nhưng tui mê Hiếu nhất nha. Bài này hay",hay khỏi bàn,36,48,VOCAL,VOCAL,True
+UgwYts0fVXEkXR79mwJ4AaABAg,"Vẫn thỉnh thoảng nghe, giọng ĐP thì hay khỏi bàn, nhưng tui mê Hiếu nhất nha. Bài này hay",mê,60,62,GENERAL,GENERAL,True
+UgwYts0fVXEkXR79mwJ4AaABAg,"Vẫn thỉnh thoảng nghe, giọng ĐP thì hay khỏi bàn, nhưng tui mê Hiếu nhất nha. Bài này hay",hay,86,89,GENERAL,GENERAL,True
+UgzYbnqnRT-k8Rpn-Ul4AaABAg,Bị lụy nên h sẽ cài lại từ đầu luôn 😭😭,Bị lụy,0,6,GENERAL,GENERAL,True
+UgzAUS26jxGfFHA1ppl4AaABAg,"Ver rap của Hiếu nghe cuốn quá,hay",cuốn quá,22,30,VOCAL,VOCAL,True
+UgzAUS26jxGfFHA1ppl4AaABAg,"Ver rap của Hiếu nghe cuốn quá,hay",hay,31,34,VOCAL,VOCAL,True
+UgxPzuFK534q4RZc8sR4AaABAg,"Nghe đã ghê, nghe loa hoặc tai nghe thì chỉ có mêêêêêêêêêê",đã ghê,5,11,GENERAL,GENERAL,True
+UgxPzuFK534q4RZc8sR4AaABAg,"Nghe đã ghê, nghe loa hoặc tai nghe thì chỉ có mêêêêêêêêêê",mêêêêêêêêêê,47,58,PRODUCTION,GENERAL,False
+UgwW09KQxjZUAe5OhXB4AaABAg,Như cãi nhau vậy rap k nghe gì,Như cãi nhau,0,12,VOCAL,INTERACTION,False
+UgwW09KQxjZUAe5OhXB4AaABAg,Như cãi nhau vậy rap k nghe gì,k nghe gì,21,30,VOCAL,VOCAL,True
+UgwFAGowaQ5cuWoMDld4AaABAg,a quân hát hay vãi,hay vãi,11,18,VOCAL,VOCAL,True
+Ugw7MDmrjtnHvkl6S1J4AaABAg,TRỜI ƠI ĐỈNH,ĐỈNH,8,12,GENERAL,GENERAL,True
+Ugy3Pw45XdaeIpFhOPh4AaABAg,10 ko có nhưng,10 ko có nhưng,0,14,GENERAL,GENERAL,True
+UgxI7thgWaXMbIdL2x94AaABAg,vẫnn mê mùa 1 hee,mê,5,7,GENERAL,GENERAL,True
+UgzY3xlMnuiy71e3Vax4AaABAg,Nhưng quang hùng masterD hát hay,hay,29,32,VOCAL,VOCAL,True
+UgxwU74BRSxavjRaQ6t4AaABAg,Tui vẫn thấy anh trai say hi hay hơn em xinh say hi😊😊,hay hơn,29,36,GENERAL,GENERAL,True
+UgyuOYCfVkQ6ea0Qn6V4AaABAg,hay quá đi,hay quá đi,0,10,GENERAL,GENERAL,True
+manual_performance_0003,"Ngạo nghễ phần rap hơi dồn dập, nghe không kịp lời",hơi dồn dập,19,30,VOCAL,VOCAL,True
+manual_performance_0003,"Ngạo nghễ phần rap hơi dồn dập, nghe không kịp lời",không kịp lời,37,50,VOCAL,VOCAL,True
+manual_performance_0005,"Mình thấy Ngạo Nghễ chưa xứng với kỳ vọng, hơi dễ đoán",hơi dễ đoán,43,54,GENERAL,GENERAL,True
+manual_performance_0005,"Mình thấy Ngạo Nghễ chưa xứng với kỳ vọng, hơi dễ đoán",chưa xứng với kỳ vọng,20,41,GENERAL,GENERAL,True
+manual_performance_0022,"Ca từ SECRET viết hay thật sự, nghe thấm",hay thật sự,18,29,CONTENT,CONTENT,True
+manual_performance_0022,"Ca từ SECRET viết hay thật sự, nghe thấm",thấm,36,40,CONTENT,CONTENT,True
+manual_performance_0023,"Sân khấu Secret hơi tối, nhiều lúc nhìn không rõ mặt",hơi tối,16,23,PRODUCTION,PRODUCTION,True
+manual_performance_0023,"Sân khấu Secret hơi tối, nhiều lúc nhìn không rõ mặt",không rõ mặt,40,52,PRODUCTION,PRODUCTION,True
+manual_performance_0051,Nỗi đau ngây dại nghe xong cả buổi vẫn còn vương,vẫn còn vương,35,48,GENERAL,GENERAL,True
+manual_performance_0055,Đoạn cao trào Nỗi đau ngây dại làm cả khán phòng nín thở,nín thở,49,56,CONTENT,CONTENT,True
+manual_performance_0063,ICON nghe xong thấy máu lửa hẳn lên,máu lửa hẳn lên,20,35,GENERAL,GENERAL,True
+manual_show_0011,"Vũ trụ Say Hi đang mở rộng ghê, mong chờ lắm",mở rộng,19,26,POPULARITY,GENERAL,False
+manual_show_0019,"Chương trình Anh trai chia vòng hơi rối, nhiều khi không hiểu luật",hơi rối,32,39,CONTENT,CONTENT,True
+manual_show_0019,"Chương trình Anh trai chia vòng hơi rối, nhiều khi không hiểu luật",không hiểu luật,51,66,CONTENT,CONTENT,True
+manual_show_0025,"Say hi giúp mấy nghệ sĩ underground được biết đến nhiều hơn, quá hay",quá hay,61,68,GENERAL,GENERAL,True
+manual_show_0026,Mùa 2 hay thật nhưng mình vẫn nhớ Anh Trai Say Hi mùa 1,hay thật,6,14,GENERAL,GENERAL,True
+manual_show_0028,Show Say Hi đúng là sân chơi lớn cho nghệ sĩ trẻ,sân chơi lớn,20,32,POPULARITY,GENERAL,False
+manual_show_0032,"Em xinh say hi đang làm rất tốt, mong có mùa tiếp theo",rất tốt,24,31,GENERAL,GENERAL,True
+manual_show_0043,"Mùa 2 làm hơi quá, hiệu ứng nhiều hơn nội dung",hơi quá,10,17,PRODUCTION,CONTENT,False
+manual_show_0043,"Mùa 2 làm hơi quá, hiệu ứng nhiều hơn nội dung",hiệu ứng nhiều hơn nội dung,19,46,PRODUCTION,CONTENT,False
+manual_show_0049,"Em xinh say hi và Anh Trai Say Hi cùng chung vũ trụ, nghĩ thôi là mê",mê,66,68,GENERAL,GENERAL,True
+manual_show_0050,Tlinh trong Anh Trai Say Hi đúng là đáng xem nhất tập này,đáng xem nhất,36,49,GENERAL,GENERAL,True
+manual_show_0060,Anh Trai Say Hi tạo ra hiện tượng văn hóa thật sự,hiện tượng văn hóa,23,41,POPULARITY,GENERAL,False
+manual_show_0062,"THSH nghe tên là đã thấy thú vị rồi, chờ lên sóng",thấy thú vị,20,31,CONTENT,GENERAL,False
+manual_show_0063,Anh Trai Say Hi là show khiến mình vừa cười vừa khóc,vừa cười vừa khóc,35,52,CONTENT,GENERAL,False
+manual_show_0066,Em xinh say hi mà chọn nhạc đa dạng hơn thì tuyệt,tuyệt,44,49,CONTENT,CONTENT,True
+manual_show_0066,Em xinh say hi mà chọn nhạc đa dạng hơn thì tuyệt,đa dạng hơn,28,39,CONTENT,CONTENT,True
+manual_artist_0020,Bùi Trường Linh phối giọng ngọt như đường luôn,ngọt như đường luôn,27,46,VOCAL,VOCAL,True
+manual_artist_0027,"Isaac hôm nay nhìn ngầu thật sự, tạo hình quá hợp",ngầu thật sự,19,31,VISUAL,VISUAL,True
+manual_artist_0027,"Isaac hôm nay nhìn ngầu thật sự, tạo hình quá hợp",quá hợp,42,49,VISUAL,VISUAL,True
+manual_artist_0031,"RHYDER nhảy cực cuốn, nhìn mà muốn nhảy theo",cực cuốn,12,20,DANCE,DANCE,True
+manual_artist_0070,"Quân hôm nay hơi run ở đoạn đầu, nhưng sau đó vào phom lại ngay",hơi run,13,20,PERFORMANCE,PERFORMANCE,True
+manual_artist_0070,"Quân hôm nay hơi run ở đoạn đầu, nhưng sau đó vào phom lại ngay",vào phom,46,54,PERFORMANCE,PERFORMANCE,True
+manual_artist_0075,HTH hôm nay nhìn lạ mà hợp ghê,lạ mà hợp ghê,17,30,VISUAL,VISUAL,True
+manual_artist_0076,"Mê rap của anh Hiếu, nghe hoài không chán",không chán,31,41,VOCAL,GENERAL,False
+manual_artist_0076,"Mê rap của anh Hiếu, nghe hoài không chán",Mê,0,2,VOCAL,VOCAL,True
+manual_artist_0077,Hiếu Thứ Hai vừa dẫn dắt vừa diễn mà vẫn giữ được chất,vẫn giữ được chất,37,54,PERFORMANCE,PERFORMANCE,True
+manual_artist_0088,Lê Trung Thành hát mà rưng rưng luôn,rưng rưng luôn,22,36,VOCAL,VOCAL,True
+manual_artist_0101,"TLINH xử lý đoạn hook rất khéo, mượt như nhung",rất khéo,22,30,GENERAL,PERFORMANCE,False
+manual_artist_0101,"TLINH xử lý đoạn hook rất khéo, mượt như nhung",mượt như nhung,32,46,GENERAL,PERFORMANCE,False
+manual_artist_0108,"Wean hát mà lòng mình dịu lại, hay quá",dịu lại,22,29,GENERAL,VOCAL,False
+manual_artist_0108,"Wean hát mà lòng mình dịu lại, hay quá",hay quá,31,38,GENERAL,VOCAL,False
+manual_artist_0130,Mình thích cách Pháp Kiều xử lý giọng ở đoạn cao trào,thích,5,10,VOCAL,VOCAL,True
+manual_artist_0135,"Trúc Nhân có phong thái nghệ sĩ lão luyện, nhìn là thấy khác",nghệ sĩ lão luyện,24,41,VISUAL,PERSONALITY,False
+manual_artist_0139,Hùng Huỳnh rap đoạn này đỉnh thật sự,đỉnh thật sự,24,36,VOCAL,CONTENT,False
+manual_opinion_0002,Beat Secret trầm cực kỳ sang,trầm cực kỳ sang,12,28,CONTENT,PRODUCTION,False
+manual_opinion_0021,Bản live của I'M THINKING ABOUT YOU có hồn hơn bản thu,có hồn hơn,36,46,GENERAL,CONTENT,False
+manual_opinion_0058,Nỗi đau ngây dại thấm nhưng hơi dài,thấm,17,21,GENERAL,GENERAL,True
+manual_opinion_0058,Nỗi đau ngây dại thấm nhưng hơi dài,hơi dài,28,35,CONTENT,CONTENT,True
+manual_opinion_0063,Ngáo Ngơ vui hơn nhiều so với tập trước,vui hơn nhiều,9,22,GENERAL,GENERAL,True
+manual_opinion_0085,Cody Nam Võ cười một cái là mình tan chảy hết cả ruột gan,tan chảy hết cả ruột gan,33,57,INTERACTION,PERFORMANCE,False
+manual_opinion_0088,Hùng Huỳnh rap rất có lửa,rất có lửa,15,25,VOCAL,VOCAL,True
+manual_opinion_0102,Nỗi đau ngây dại hát đủ cảm xúc nhưng cách dàn dựng hơi đơn điệu,đủ cảm xúc,21,31,VOCAL,VOCAL,True
+manual_opinion_0102,Nỗi đau ngây dại hát đủ cảm xúc nhưng cách dàn dựng hơi đơn điệu,hơi đơn điệu,52,64,PRODUCTION,PRODUCTION,True
+manual_opinion_0106,Công Dương lên cao không tới nốt,không tới nốt,19,32,VOCAL,PERFORMANCE,False
+manual_opinion_0122,Erik cất giọng lên là cả căn phòng như dịu hẳn xuống,cả căn phòng như dịu hẳn xuống,22,52,VOCAL,VOCAL,True
+manual_opinion_0143,Tiết mục I'M THINKING ABOUT YOU chưa đủ cuốn,chưa đủ cuốn,32,44,GENERAL,GENERAL,True
+manual_opinion_0146,Isaac nhảy sắc nhưng hát lại hụt hơi,sắc,11,14,DANCE,DANCE,True
+manual_opinion_0146,Isaac nhảy sắc nhưng hát lại hụt hơi,hụt hơi,29,36,VOCAL,VOCAL,True
+manual_opinion_0149,Nỗi đau ngây dại nghe mà muốn khóc huhu,muốn khóc huhu,25,39,GENERAL,GENERAL,True
+manual_opinion_0153,Tiết mục Nỗi đau ngây dại chẳng hề dở,chẳng hề dở,26,37,GENERAL,GENERAL,True
+manual_opinion_0156,"Đức Phúc hát rất đầy đặn, Công Dương thì hơi lạc tông ở cuối",rất đầy đặn,13,24,VOCAL,VOCAL,True
+manual_opinion_0156,"Đức Phúc hát rất đầy đặn, Công Dương thì hơi lạc tông ở cuối",hơi lạc tông,41,53,VOCAL,VOCAL,True
+manual_opinion_0161,Cody hát chưa thật sự rõ lời ở đoạn điệp khúc,chưa thật sự rõ lời,9,28,VOCAL,VOCAL,True
+manual_opinion_0162,Erik hát mà lụy ghê á,lụy ghê á,12,21,VOCAL,VOCAL,True
+manual_opinion_0166,Beat Ngạo Nghễ cực bắt tai nhưng âm lượng vocal quá nhỏ,cực bắt tai,15,26,PRODUCTION,PRODUCTION,True
+manual_opinion_0166,Beat Ngạo Nghễ cực bắt tai nhưng âm lượng vocal quá nhỏ,quá nhỏ,48,55,PRODUCTION,PRODUCTION,True
+manual_opinion_0167,Nỗi đau ngây dại không bằng bản thu về độ mượt,không bằng bản thu về độ mượt,17,46,EDITING,GENERAL,False
+manual_opinion_0179,Secret lôi cuốn hơn hẳn mong đợi,lôi cuốn,7,15,GENERAL,GENERAL,True
+manual_opinion_0193,Hiếu Thứ Hai rap đoạn giữa nhanh mà vẫn rõ từng chữ một,nhanh,27,32,VOCAL,VOCAL,True
+manual_opinion_0193,Hiếu Thứ Hai rap đoạn giữa nhanh mà vẫn rõ từng chữ một,vẫn rõ từng chữ một,36,55,VOCAL,CONTENT,False
+manual_opinion_0196,"Rhyder ngọt còn tlinh sắc, hai người cân nhau thật",ngọt,7,11,GENERAL,VOCAL,False
+manual_opinion_0196,"Rhyder ngọt còn tlinh sắc, hai người cân nhau thật",sắc,22,25,GENERAL,VISUAL,False
+manual_opinion_0196,"Rhyder ngọt còn tlinh sắc, hai người cân nhau thật",cân nhau thật,37,50,INTERACTION,INTERACTION,True
+aspect_0003,Nhảy của RHYDER mượt như nước chảy,mượt như nước chảy,16,34,DANCE,DANCE,True
+aspect_0012,Màn song ca của Đức Phúc và Pháp Kiều hòa hợp tuyệt vời,hòa hợp tuyệt vời,38,55,PERFORMANCE,PERFORMANCE,True
+aspect_0024,Kết quả bình chọn lần này không công bằng chút nào,không công bằng chút nào,26,50,AWARD_RESULT,AWARD_RESULT,True
+aspect_0045,"Isaac vào beat chậm, bước nhảy chưa đều",chậm,15,19,PERFORMANCE,PRODUCTION,False
+aspect_0045,"Isaac vào beat chậm, bước nhảy chưa đều",chưa đều,31,39,DANCE,DANCE,True
+aspect_0058,"Màu phim hơi tối, khó nhìn rõ mặt",hơi tối,9,16,EDITING,PRODUCTION,False
+aspect_0058,"Màu phim hơi tối, khó nhìn rõ mặt",khó nhìn rõ mặt,18,33,EDITING,PRODUCTION,False
+aspect_0060,Màn đối đáp rap giữa Wren Evans và JSOL cực kỳ ăn nhập,cực kỳ ăn nhập,40,54,INTERACTION,INTERACTION,True
+aspect_0067,"tlinh giờ nổi quá, đi đâu cũng thấy nhạc cô ấy",nổi quá,10,17,POPULARITY,POPULARITY,True
+aspect_0068,Cho Negav thắng thì nhà đài thiên vị quá rồi,thiên vị quá rồi,28,44,AWARD_RESULT,AWARD_RESULT,True
+aspect_0069,"Thần thái của RHYDER trên sân khấu đỉnh thật, át cả dàn",đỉnh thật,35,44,VISUAL,VISUAL,True
+aspect_0069,"Thần thái của RHYDER trên sân khấu đỉnh thật, át cả dàn",át cả dàn,46,55,VISUAL,VISUAL,True
+aspect_0072,"Tiếng bass quá to, nghe tai nghe muốn thủng màng nhĩ",quá to,11,17,PRODUCTION,PRODUCTION,True
+aspect_0072,"Tiếng bass quá to, nghe tai nghe muốn thủng màng nhĩ",muốn thủng màng nhĩ,33,52,PRODUCTION,PRODUCTION,True
+aspect_0083,"Cody Nam Võ vào bài hơi run, thần thái chưa vững",hơi run,20,27,PERFORMANCE,PERFORMANCE,True
+aspect_0083,"Cody Nam Võ vào bài hơi run, thần thái chưa vững",chưa vững,39,48,VISUAL,PERFORMANCE,False
+aspect_0084,Quang Hùng MasterD tuy không phải dancer nhưng nhảy cũng ổn,cũng ổn,52,59,DANCE,DANCE,True
+aspect_0089,"Ca từ chạm tới trái tim thật sự, nghe mà nhớ người cũ",chạm tới trái tim thật sự,6,31,CONTENT,CONTENT,True
+aspect_0089,"Ca từ chạm tới trái tim thật sự, nghe mà nhớ người cũ",nhớ người cũ,41,53,CONTENT,GENERAL,False
+aspect_0095,"Mic bị rè đoạn đầu, chán thật",chán thật,20,29,PRODUCTION,PRODUCTION,True
+aspect_0095,"Mic bị rè đoạn đầu, chán thật",rè,7,9,PRODUCTION,PRODUCTION,True
+aspect_0099,"Hiệu ứng pyro cuối bài I'M THINKING ABOUT YOU đúng lúc, nổi hết da gà",đúng lúc,46,54,CONTENT,CONTENT,True
+aspect_0099,"Hiệu ứng pyro cuối bài I'M THINKING ABOUT YOU đúng lúc, nổi hết da gà",nổi hết da gà,56,69,CONTENT,CONTENT,True
+aspect_0105,"Vũ đạo ICON sắc nét, nhảy đều tăm tắp",sắc nét,12,19,DANCE,DANCE,True
+aspect_0105,"Vũ đạo ICON sắc nét, nhảy đều tăm tắp",đều tăm tắp,26,37,DANCE,DANCE,True
+aspect_0110,Ekip Em Xinh Say Hi tương tác giữa các thành viên khá bình thường,khá bình thường,50,65,INTERACTION,INTERACTION,True
+aspect_0129,"Quang Hùng MasterD hài hước tự nhiên, lúc nào cũng pha trò",hài hước tự nhiên,19,36,PERSONALITY,PERSONALITY,True
+aspect_0143,Phần breakdance của Negav làm khán giả hét vang,khán giả hét vang,30,47,DANCE,DANCE,True
+aspect_0148,Gương mặt JSOL góc nào cũng ăn ảnh,cũng ăn ảnh,23,34,VISUAL,VISUAL,True
+aspect_0150,"Vũ đạo của Ngáo Ngơ vui vẻ dễ thương, đơn giản mà bắt mắt",bắt mắt,50,57,DANCE,DANCE,True
+aspect_0150,"Vũ đạo của Ngáo Ngơ vui vẻ dễ thương, đơn giản mà bắt mắt",đơn giản,38,46,DANCE,DANCE,True
+aspect_0150,"Vũ đạo của Ngáo Ngơ vui vẻ dễ thương, đơn giản mà bắt mắt",vui vẻ dễ thương,20,36,DANCE,DANCE,True
+aspect_0155,Anh Trai Say Hi mà ra khỏi bong bóng fan thì có ai biết đâu,ra khỏi bong bóng fan thì có ai biết đâu,19,59,POPULARITY,POPULARITY,True
+aspect_0163,Nghe lời Ngạo Nghễ mà thấy được truyền cảm hứng ghê,được truyền cảm hứng ghê,27,51,CONTENT,CONTENT,True
+aspect_0164,RHYDER sau show này lượng fan tăng chóng mặt,lượng fan tăng chóng mặt,20,44,POPULARITY,POPULARITY,True
+aspect_0196,"Đội chiến thắng ICON đúng là đáng nể, thắng áp đảo phiếu",đúng là đáng nể,21,36,GENERAL,AWARD_RESULT,False
+aspect_0196,"Đội chiến thắng ICON đúng là đáng nể, thắng áp đảo phiếu",áp đảo phiếu,44,56,AWARD_RESULT,AWARD_RESULT,True
+aspect_0197,Thiết kế sân khấu Nỗi đau ngây dại tối giản mà đầy cảm xúc,tối giản,35,43,PRODUCTION,PRODUCTION,True
+aspect_0197,Thiết kế sân khấu Nỗi đau ngây dại tối giản mà đầy cảm xúc,đầy cảm xúc,47,58,PRODUCTION,PRODUCTION,True
+aspect_0198,Biểu cảm Negav lúc diễn Nỗi đau ngây dại làm mình nổi da gà,nổi da gà,50,59,PERFORMANCE,CONTENT,False
+aspect_0200,"RHYDER với Negav phối hợp gượng gạo, thiếu kết nối",gượng gạo,26,35,PERFORMANCE,PERFORMANCE,True
+aspect_0200,"RHYDER với Negav phối hợp gượng gạo, thiếu kết nối",thiếu kết nối,37,50,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0004,Lời rap của tlinh sâu hơn hẳn tập trước,sâu hơn hẳn tập trước,18,39,CONTENT,CONTENT,True
+manual_aspect_0015,Đức Phúc bình thản mà làm cả khán phòng nín thở,bình thản,9,18,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0015,Đức Phúc bình thản mà làm cả khán phòng nín thở,làm cả khán phòng nín thở,22,47,PERFORMANCE,PERSONALITY,False
+manual_aspect_0018,Bass bài I'M THINKING ABOUT YOU đủ dày mà không bị đục,đủ dày,32,38,CONTENT,CONTENT,True
+manual_aspect_0018,Bass bài I'M THINKING ABOUT YOU đủ dày mà không bị đục,không bị đục,42,54,CONTENT,CONTENT,True
+manual_aspect_0030,"team I'M THINKING ABOUT YOU hơi tách rời, không thấy sự gắn kết",hơi tách rời,28,40,INTERACTION,INTERACTION,True
+manual_aspect_0030,"team I'M THINKING ABOUT YOU hơi tách rời, không thấy sự gắn kết",không thấy sự gắn kết,42,63,INTERACTION,INTERACTION,True
+manual_aspect_0039,Hải Đăng uyển chuyển hết nấc,uyển chuyển hết nấc,9,28,DANCE,PERFORMANCE,False
+manual_aspect_0042,WEAN trầm tính mà ấm áp,trầm tính,5,14,PERSONALITY,PERSONALITY,True
+manual_aspect_0042,WEAN trầm tính mà ấm áp,ấm áp,18,23,PERSONALITY,PERSONALITY,True
+manual_aspect_0060,Negav viết lời mà câu nào thấm câu đó 🥲,câu nào thấm câu đó,18,37,CONTENT,CONTENT,True
+manual_aspect_0063,Pháp Kiều chiếm trọn sân khấu bằng ánh mắt,chiếm trọn sân khấu bằng ánh mắt,10,42,VISUAL,PERFORMANCE,False
+manual_aspect_0073,Đội hình nhảy team Ngáo ngơ hơi lộn xộn ở đoạn chuyển,hơi lộn xộn,28,39,DANCE,CONTENT,False
+manual_aspect_0081,Lời bài Wren Evans hơi đơn giản nhưng dễ nhớ,hơi đơn giản,19,31,CONTENT,CONTENT,True
+manual_aspect_0081,Lời bài Wren Evans hơi đơn giản nhưng dễ nhớ,dễ nhớ,38,44,CONTENT,CONTENT,True
+manual_aspect_0084,Hiếu Thứ Hai biết cách chăm anh em trong đội,biết cách chăm,13,27,PERSONALITY,PERSONALITY,True
+manual_aspect_0087,CONGB nhiệt huyết và chịu khó học hỏi,nhiệt huyết,6,17,PERSONALITY,PERSONALITY,True
+manual_aspect_0087,CONGB nhiệt huyết và chịu khó học hỏi,chịu khó học hỏi,21,37,PERSONALITY,PERSONALITY,True
+manual_aspect_0090,"Pháp Kiều cá tính mạnh, dám nói dám làm",mạnh,18,22,PERSONALITY,PERSONALITY,True
+manual_aspect_0090,"Pháp Kiều cá tính mạnh, dám nói dám làm",dám nói dám làm,24,39,PERSONALITY,PERSONALITY,True
+manual_aspect_0097,"Xuân Ca nhẹ nhàng, nói chuyện như thủ thỉ",nhẹ nhàng,8,17,PERSONALITY,PERSONALITY,True
+manual_aspect_0097,"Xuân Ca nhẹ nhàng, nói chuyện như thủ thỉ",như thủ thỉ,30,41,PERSONALITY,INTERACTION,False
+manual_aspect_0100,team Ngáo ngơ đối đáp với khán giả rất duyên,rất duyên,35,44,INTERACTION,INTERACTION,True
+manual_aspect_0117,RHYDER nhảy dẻo và sắc từng động tác,dẻo,12,15,DANCE,DANCE,True
+manual_aspect_0117,RHYDER nhảy dẻo và sắc từng động tác,sắc từng động tác,19,36,DANCE,DANCE,True
+manual_aspect_0124,QuânAP còn hơi rụt rè khi nói trước đám đông,còn hơi rụt rè,7,21,PERSONALITY,PERSONALITY,True
+manual_aspect_0125,Phụ đề tiếng Anh của ATSH1 dịch sát và dễ đọc,sát,32,35,CONTENT,CONTENT,True
+manual_aspect_0125,Phụ đề tiếng Anh của ATSH1 dịch sát và dễ đọc,dễ đọc,39,45,CONTENT,CONTENT,True
+manual_aspect_0130,"Vũ đạo Ngạo nghễ gọn, sạch, bắt nhịp rất chuẩn",gọn,17,20,DANCE,DANCE,True
+manual_aspect_0130,"Vũ đạo Ngạo nghễ gọn, sạch, bắt nhịp rất chuẩn",sạch,22,26,DANCE,DANCE,True
+manual_aspect_0130,"Vũ đạo Ngạo nghễ gọn, sạch, bắt nhịp rất chuẩn",rất chuẩn,37,46,DANCE,DANCE,True
+manual_aspect_0137,Công Dương diễn chưa hết sức ở đoạn cao trào,chưa hết sức,16,28,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0148,"Nội dung bài Ngạo nghễ khá chung chung, chưa có câu nào đọng lại",khá chung chung,23,38,CONTENT,CONTENT,True
+manual_aspect_0148,"Nội dung bài Ngạo nghễ khá chung chung, chưa có câu nào đọng lại",chưa có câu nào đọng lại,40,64,CONTENT,CONTENT,True
+manual_aspect_0154,Năng lượng Ngáo Ngơ lan sang cả khán giả,lan sang cả khán giả,20,40,GENERAL,CONTENT,False
+manual_aspect_0158,Phần mix của Secret làm vocal chìm hẳn xuống,chìm hẳn xuống,30,44,EDITING,PRODUCTION,False
+manual_aspect_0161,Slow motion cho Atus đặt đúng khoảnh khắc đắt giá,đắt giá,42,49,EDITING,CONTENT,False
+manual_aspect_0164,Sân khấu Nỗi đau ngây dại tối giản mà đúng cảm xúc,tối giản,26,34,PRODUCTION,PRODUCTION,True
+manual_aspect_0164,Sân khấu Nỗi đau ngây dại tối giản mà đúng cảm xúc,đúng cảm xúc,38,50,PRODUCTION,PRODUCTION,True
+manual_aspect_0166,Ai đọc lyric Nỗi đau ngây dại chưa? Thấm lắm luôn,Thấm lắm luôn,36,49,CONTENT,CONTENT,True
+UgzKopoQ2BCj0lhJMJh4AaABAg,"mục tiêu 5tr trước concert Tinh Hà nào, nghe hoài không chán lun",nghe hoài không chán lun,40,64,GENERAL,POPULARITY,False
+UgxYHGre75UQaSnahHV4AaABAg,cảm mơn mọi người đã iu thương CONGB,iu thương,21,30,GENERAL,GENERAL,True
+UgzOxodC7S7df-lmKod4AaABAg,Tui phải nghe mỗi ngày vì không dứt đượt í,không dứt đượt í,26,42,GENERAL,GENERAL,True
+UgyoSbP_G1rCXx8I5zp4AaABAg,Uiii đã 4M8 rồi nhà mình gắn tên lửa hả:)),gắn tên lửa,25,36,POPULARITY,POPULARITY,True
+UgxGFZeGsd5AUAjRGPV4AaABAg,"Lên 5tr trước thềm concert là có thật , cả nhà yêu em thật nhiều nhé !",yêu em thật nhiều nhé,47,68,POPULARITY,POPULARITY,True
+UgyKNEpQ9qx82a0b_-h4AaABAg,Nay tăng chậm phải không nhỉ,tăng chậm,4,13,POPULARITY,GENERAL,False
+UgwPVcq-r7neM-3MmYR4AaABAg,"quá đã, 4tr8 nhanh hơn dự kiến, vậy chắc rạng sáng 4tr9:)))",quá đã,0,6,POPULARITY,POPULARITY,True
+UgwPVcq-r7neM-3MmYR4AaABAg,"quá đã, 4tr8 nhanh hơn dự kiến, vậy chắc rạng sáng 4tr9:)))",nhanh hơn dự kiến,13,30,POPULARITY,POPULARITY,True
+UgwHAJKlgwlPbzFVPCl4AaABAg,Hay quáaaaa điiiii CONGB ơi,Hay quáaaaa điiiii,0,18,GENERAL,GENERAL,True
+UgzbIoS3hhyeUXdjd-B4AaABAg,hay quá,hay quá,0,7,GENERAL,GENERAL,True
+UgzF6SW8X0GVLVCRI5d4AaABAg,Múa gì èo uột Waa. Nam tính chút cũng được?,Nam tính chút,19,32,DANCE,VISUAL,False
+UgzF6SW8X0GVLVCRI5d4AaABAg,Múa gì èo uột Waa. Nam tính chút cũng được?,èo uột Waa,7,17,DANCE,PERFORMANCE,False
+UgxJIuxyXluPBqTZF8N4AaABAg,"Quanh đi quẩn lại thì 4 quàng tử rất ư thế giới, nghe quài mà vẫn mê. Nhất là vài nốt đầu cất lên, hông nỡ bấm qua bài khác. Phải chi ko phải nghe tiện ích đỉnh sống đỉnh là video perfect :)))",Phải chi ko phải nghe tiện ích đỉnh sống đỉnh là video perfect,125,187,CONTENT,GENERAL,False
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,cuốn dã man,35,46,CONTENT,GENERAL,False
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,đã cuốn rồi,65,76,GENERAL,GENERAL,True
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,vừa hoài cổ,114,125,CONTENT,CONTENT,True
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,vừa hiện đại,126,138,CONTENT,GENERAL,False
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,cứ phải nghe đi nghe lại suốt thôi,139,173,CONTENT,GENERAL,False
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,hợp làm nhạc cưới,176,193,CONTENT,GENERAL,False
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,kiểu màu của nhạc xưa,8,29,CONTENT,CONTENT,True
+UgwnNNNgGdN7RXA1MTd4AaABAg,Bài hát kiểu màu của nhạc xưa nghe cuốn dã man . Nhạc lên cái là đã cuốn rồi ❤đoạn này cũng hay thêm đoạn rap nữa vừa hoài cổ vừa hiện đại cứ phải nghe đi nghe lại suốt thôi 🥰 hợp làm nhạc cưới nữa nha,cũng hay,87,95,CONTENT,CONTENT,True
+Ugz4NEVLtWaRifmpsuN4AaABAg,"12M r, tuyệt vời, uống nào","tuyệt vời, uống nào",7,26,POPULARITY,POPULARITY,True
+UgykEnwA_JRM-Rl8hkJ4AaABAg,"bài này hay mà tiếc không được giải nào, buồn quá",hay,8,11,GENERAL,GENERAL,True
+UgykEnwA_JRM-Rl8hkJ4AaABAg,"bài này hay mà tiếc không được giải nào, buồn quá",tiếc không được giải nào,15,39,AWARD_RESULT,AWARD_RESULT,True
+UgykEnwA_JRM-Rl8hkJ4AaABAg,"bài này hay mà tiếc không được giải nào, buồn quá",buồn quá,41,49,AWARD_RESULT,GENERAL,False
+UgyXgtlVE7HUUZQX3lJ4AaABAg,Bài hát hay lắm luôn❤,hay lắm luôn,8,20,GENERAL,GENERAL,True
+manual_neutral_0007,Ánh sáng của Nỗi đau ngây dại ở tông ấm như các tiết mục ballad khác,ở tông ấm như các tiết mục ballad khác,30,68,PRODUCTION,PRODUCTION,True
+manual_neutral_0008,Thứ hạng của team Secret tập này giữ nguyên như tuần trước,giữ nguyên như tuần trước,33,58,AWARD_RESULT,AWARD_RESULT,True
+manual_neutral_0016,Âm thanh phần biểu diễn của Đội Secret ở mức tương đương các tập trước,ở mức tương đương các tập trước,39,70,PRODUCTION,PRODUCTION,True
+manual_neutral_0019,Sân khấu Ngạo nghễ bố trí gần giống vòng trước,bố trí gần giống vòng trước,19,46,PRODUCTION,PRODUCTION,True
+manual_neutral_0023,Orange trả lời phỏng vấn theo cách khá ngắn gọn,theo cách khá ngắn gọn,25,47,INTERACTION,INTERACTION,True
+manual_neutral_0025,Đội hình nhảy team Ngạo nghễ giống bố cục của tiết mục trước,giống bố cục của tiết mục trước,29,60,DANCE,PRODUCTION,False
+manual_neutral_0026,Hải Đăng Doo giữ phong cách nhảy như các lần trước,phong cách nhảy như các lần trước,17,50,DANCE,DANCE,True
+manual_neutral_0030,Bản phối ICON giữ nguyên cấu trúc của bản gốc,giữ nguyên cấu trúc của bản gốc,14,45,PRODUCTION,CONTENT,False
+manual_neutral_0034,Tạo hình I'M THINKING ABOUT YOU thiên về tông màu trung tính,thiên về tông màu trung tính,32,60,VISUAL,VISUAL,True
+manual_neutral_0035,Ngáo Ngơ có lượng tương tác tương đương mấy tiết mục cùng tập,tương đương mấy tiết mục cùng tập,28,61,POPULARITY,POPULARITY,True
+manual_neutral_0038,Góc máy của Ngạo Nghễ không có nhiều thay đổi so với bản trước,không có nhiều thay đổi so với bản trước,22,62,PRODUCTION,PRODUCTION,True
+manual_neutral_0041,Wren Evans xử lý đoạn hook theo hướng nhẹ nhàng như thường lệ,theo hướng nhẹ nhàng như thường lệ,27,61,VOCAL,PERFORMANCE,False
+manual_neutral_0043,Concept ICON giống với nhiều tiết mục cùng thể loại,giống với nhiều tiết mục cùng thể loại,13,51,CONTENT,CONTENT,True

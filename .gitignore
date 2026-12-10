@@ -1,24 +1,47 @@
+# Environment
 .env
+.env.*
+!.env.example
 .venv/
-__pycache__/
-*.pyc
-data/raw/
-data/cleaned/
-entity_tokenizer.py/
-# AI model weights
-models/**/*.safetensors
-models/**/*.bin
-models/**/*.pt
-
-# Training checkpoints
-models/**/checkpoint-*/
-models/**/checkpoints/
+venv/
 
 # Python
 __pycache__/
 *.pyc
-.venv/
-venv/
+.pytest_cache/
 
-# Cache
-.cache/
+# React / Vite
+node_modules/
+dashboard/frontend/dist/
+dashboard/frontend/.vite/
+
+# Spark
+state/spark_checkpoints/
+spark-warehouse/
+.metals/
+
+# Runtime
+logs/
+*.log
+
+# Crawling state
+state/*.json
+
+# Data
+data/raw/
+data/cleaned/
+
+# AI model weights
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/checkpoint-*/
+models/**/checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

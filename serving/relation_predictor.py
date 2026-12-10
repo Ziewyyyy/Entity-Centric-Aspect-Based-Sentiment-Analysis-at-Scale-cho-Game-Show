@@ -235,14 +235,17 @@ class RelationPredictor:
             "pairs": pairs,
             "relations": [
                 {
+                    "entity_index": result["entity_index"],
+                    "opinion_index": result["opinion_index"],
                     "entity": result["entity"],
                     "entity_type": result["entity_type"],
                     "opinion": result["opinion"],
+                    "relation": result["relation"],
                     "probability": result["probability"],
                 }
-                for result in pairs
-                if result["relation"] == "HAS_OPINION"
-            ],
+            for result in pairs
+            if result["relation"] == "HAS_OPINION"
+        ],
             "grouped_by_opinion": grouped,
         }
 

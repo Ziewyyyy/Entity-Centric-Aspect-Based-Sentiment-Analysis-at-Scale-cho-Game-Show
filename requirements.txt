@@ -1,9 +1,18 @@
-
+```txt
+# YouTube API
 google-api-python-client
 python-dotenv
+
+# Kafka
 confluent-kafka>=2.6,<3
+kafka-python
+
+# Data Processing
 pandas
 tqdm
+
+# Spark Structured Streaming
+pyspark==4.2.0
 
 # Deep Learning
 torch
@@ -17,24 +26,18 @@ sentencepiece
 # Vietnamese NLP
 underthesea
 
-# Kafka
-kafka-python
-
-# Spark Streaming
-pyspark
-
-# AI Service
+# FastAPI / AI Service / Dashboard Backend
 fastapi
 uvicorn[standard]
 pydantic
 
-# Database
+# PostgreSQL
 psycopg2-binary
 sqlalchemy
 
 # Elasticsearch
 elasticsearch>=8.15,<9
 
-# HTTP requests
+# HTTP
 requests
-underthesea
+```
