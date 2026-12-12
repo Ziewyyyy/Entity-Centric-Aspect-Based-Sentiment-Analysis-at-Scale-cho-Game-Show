@@ -110,11 +110,11 @@ def build_record(top_comment, video_id, info, meta):
 # FETCH NEW COMMENTS
 # ==========================
 
-def fetch_new(youtube, video_id, cutoff, seen, limit=None):
-    """Return top-level comments newer than cutoff and not in seen (newest first).
+def fetch_new(youtube, video_id, cutoff, seen, limit=None, order="time"):
+    """Fetch top-level comments using YouTube order="time" or order="relevance".
 
-    order="time" is newest-first, so we stop paging as soon as we reach comments
-    older than cutoff. Normally this is exactly one API request (1 quota unit).
+    The cutoff optimization is valid for time order only, because relevance order
+    is not chronological. Relevance backfill therefore scans pages until limit.
     """
     found = []
     page_token = None
@@ -123,7 +123,7 @@ def fetch_new(youtube, video_id, cutoff, seen, limit=None):
             "part": "snippet",
             "videoId": video_id,
             "maxResults": 100,
-            "order": "time",
+            "order": order,
             "textFormat": "plainText",
         }
         if page_token:
@@ -133,7 +133,7 @@ def fetch_new(youtube, video_id, cutoff, seen, limit=None):
         reached_old = False
         for item in response.get("items", []):
             top = item["snippet"]["topLevelComment"]
-            if parse_time(top["snippet"]["publishedAt"]) < cutoff:
+            if order == "time" and parse_time(top["snippet"]["publishedAt"]) < cutoff:
                 reached_old = True
                 break
             if top["id"] not in seen:
@@ -156,11 +156,20 @@ def poll_video(youtube, producer, args, video_id, video_state, info, meta):
 
     if video_state["watermark"] is None:
         # First run: either backfill N latest comments, or just mark the current ones as known.
-        comments = fetch_new(youtube, video_id, MIN_TIME, seen, limit=args.backfill or 100)
+        initial_order = args.backfill_order if args.backfill else "time"
+        comments = fetch_new(
+            youtube, video_id, MIN_TIME, seen,
+            limit=args.backfill or 100, order=initial_order,
+        )
         to_send = comments if args.backfill else []
         newest = max((parse_time(c["snippet"]["publishedAt"]) for c in comments),
                      default=datetime.now(timezone.utc))
-        video_state["watermark"] = newest.isoformat()
+        # For a relevance backfill, start live polling from now; relevance results
+        # are not chronological and must not define the live-poll watermark.
+        watermark = (datetime.now(timezone.utc)
+                     if args.backfill and initial_order == "relevance"
+                     else newest)
+        video_state["watermark"] = watermark.isoformat()
         video_state["seen"] = [c["id"] for c in comments][-MAX_SEEN:]
         LOGGER.info("INIT video=%s known=%s backfill=%s", video_id, len(comments), len(to_send))
         comments = to_send
@@ -227,7 +236,10 @@ def main(argv=None):
     parser.add_argument("--interval", type=float, default=30,
                         help="Seconds between polls (default 30; keep <= 45 for <1 min latency)")
     parser.add_argument("--backfill", type=int, default=0,
-                        help="On first run, also send the N latest existing comments (default 0)")
+                        help="On first run, also send N existing comments (default 0)")
+    parser.add_argument("--backfill-order", choices=("relevance", "time"),
+                        default="relevance",
+                        help="Order for initial backfill only: relevance=top comments, time=newest comments (default relevance)")
     parser.add_argument("--bootstrap-servers", default="localhost:9092")
     parser.add_argument("--topic", default="raw-comment")
     parser.add_argument("--video-config", type=Path,

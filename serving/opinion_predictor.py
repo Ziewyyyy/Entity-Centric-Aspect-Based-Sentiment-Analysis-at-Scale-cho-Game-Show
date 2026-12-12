@@ -21,12 +21,7 @@ from transformers import (
 
 ROOT = Path(__file__).resolve().parents[1]
 
-MODEL_DIR = (
-    ROOT
-    / "models"
-    / "opinion_phobert"
-    / "checkpoint-330"
-)
+MODEL_DIR = ROOT / "models" / "opinion_phobert_v4"
 
 MAX_LENGTH = 256
 

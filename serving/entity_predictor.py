@@ -10,7 +10,7 @@ from transformers import AutoModelForTokenClassification, AutoTokenizer
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_DIR = ROOT / "models" / "entity_phobert"
+MODEL_DIR = ROOT / "models" / "entity_phobert_v4"
 DICTIONARY_PATH = ROOT / "annotation" / "entity_dictionary.json"
 
 MAX_LENGTH = 256
@@ -48,13 +48,39 @@ class EntityPredictor:
             str(MODEL_DIR)
         )
 
+        # Ensure labels in labels.json and model config describe the same BIO schema.
+        config_labels = {
+            int(index): label
+            for index, label in self.model.config.id2label.items()
+        }
+        expected_labels = {index: label for index, label in enumerate(self.labels)}
+        if config_labels != expected_labels:
+            raise ValueError(
+                "Entity V3 label mismatch between labels.json and model config. "
+                f"labels.json={expected_labels}; config={config_labels}"
+            )
+
+        expected_entity_types = {"ARTIST", "TEAM", "PERFORMANCE", "SHOW"}
+        actual_entity_types = {
+            label.split("-", 1)[1]
+            for label in self.labels
+            if label != "O" and "-" in label
+        }
+        if actual_entity_types != expected_entity_types:
+            raise ValueError(
+                "Unexpected Entity V3 types: "
+                f"{sorted(actual_entity_types)}"
+            )
+
         self.model.to(self.device)
         self.model.eval()
 
         self.aliases = self._load_aliases()
 
         print("Entity model loaded:", MODEL_DIR)
+        print("Entity model version: V4")
         print("Device:", self.device)
+        print("Labels:", self.labels)
 
     def _load_aliases(self):
         if not DICTIONARY_PATH.exists():
@@ -218,9 +244,9 @@ class EntityPredictor:
 
         # Reconstruct text directly from original offsets.
         for entity in entities:
-            entity["text"] = entity_text = (
-                self._last_text[entity["start"]:entity["end"]]
-            )
+            entity["text"] = self._last_text[
+                entity["start"]:entity["end"]
+            ]
 
         return entities
 

@@ -185,8 +185,9 @@ def main(argv=None):
         .filter(F.length(F.trim(F.col("cleaned_text"))) >= 2)
         .withColumn("event_time", F.to_timestamp(F.col("published_at")))
         .filter(F.col("event_time").isNotNull())
-        .withWatermark("event_time", args.watermark_delay)
-        .dropDuplicates(["comment_id"])
+        .withColumn("ingestion_time", F.current_timestamp())
+        .withWatermark("ingestion_time", args.watermark_delay)
+        .dropDuplicatesWithinWatermark(["comment_id"])
         .withColumn("time_window", F.window(F.col("event_time"), args.window_duration))
         .withColumn("window_start", F.date_format(F.col("time_window.start"), "yyyy-MM-dd'T'HH:mm:ss'Z'"))
         .withColumn("window_end", F.date_format(F.col("time_window.end"), "yyyy-MM-dd'T'HH:mm:ss'Z'"))
@@ -268,7 +269,10 @@ def main(argv=None):
                         },
                         timeout=60,
                     )
-                    resp.raise_for_status()
+                    if not resp.ok:
+                        raise RuntimeError(
+                            f"AI HTTP {resp.status_code}: {resp.text}"
+                        )
                     ai_result = resp.json()
                     enriched_producer.publish_from_ai_result(
                         comment_id=rec["comment_id"],

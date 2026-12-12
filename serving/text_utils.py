@@ -12,6 +12,11 @@ RELATION_MARKERS = [
     "</op>",
 ]
 
+def spans_overlap(entity: Dict, opinion: Dict) -> bool:
+    return (
+        max(entity["start"], opinion["start"])
+        < min(entity["end"], opinion["end"])
+    )
 
 def build_relation_input(
     text: str,

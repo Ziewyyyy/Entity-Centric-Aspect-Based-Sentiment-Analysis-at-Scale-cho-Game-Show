@@ -1,47 +1,119 @@
-# Environment
+
+# =========================
+# Environment & Secrets
+# =========================
 .env
 .env.*
 !.env.example
 .venv/
 venv/
+env/
 
+# =========================
 # Python
+# =========================
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
 
+# =========================
 # React / Vite
+# =========================
 node_modules/
 dashboard/frontend/dist/
 dashboard/frontend/.vite/
+coverage/
 
+# =========================
 # Spark
+# =========================
 state/spark_checkpoints/
 spark-warehouse/
 .metals/
+.derby/
+derby.log
 
-# Runtime
+# =========================
+# Runtime & Logs
+# =========================
 logs/
 *.log
+*.log.*
+tmp/
+temp/
+*.tmp
+*.pid
 
-# Crawling state
+# =========================
+# Crawling State
+# =========================
 state/*.json
+state/*.jsonl
+state/*backup*/
 
-# Data
+# =========================
+# Generated Data
+# =========================
 data/raw/
 data/cleaned/
+data/analysis/
+data/processed/
+data/cache/
+data/repaired/
+data/repaired_v3/
+data/repaired_v4/
+data/reviewed_v4/
 
-# AI model weights
-models/**/*.safetensors
-models/**/*.bin
-models/**/*.pt
-models/**/checkpoint-*/
-models/**/checkpoints/
+# Dataset backups
+data/**/*backup*/
+data/**/*_backup.*
+data/**/*.bak
 
+# =========================
+# Training Reports
+# =========================
+reports/
+runs/
+wandb/
+lightning_logs/
+**/events.out.tfevents.*
+
+# =========================
+# AI Models
+# =========================
+models/
+!models/
+models/*
+!models/README.md
+!models/.gitkeep
+
+# =========================
+# Compressed Files
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# =========================
 # IDE
+# =========================
 .vscode/
 .idea/
 
-# OS
+# =========================
+# Operating System
+# =========================
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+*.log.*

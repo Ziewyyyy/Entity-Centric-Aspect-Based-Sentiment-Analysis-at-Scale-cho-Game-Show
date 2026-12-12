@@ -18,7 +18,7 @@ if str(ROOT) not in sys.path:
 
 from serving import text_utils as tu
 
-MODEL_DIR = ROOT / "models" / "relation_phobert"
+MODEL_DIR = ROOT / "models" / "relation_phobert_v4"
 
 LABELS = ["NO_RELATION", "HAS_OPINION"]
 MAX_LENGTH = 256
@@ -207,6 +207,12 @@ class RelationPredictor:
             opinion_results = []
 
             for entity_index, entity in enumerate(entities):
+
+                # Skip overlapping entity-opinion spans.
+                if max(entity["start"], opinion["start"]) < min(
+                    entity["end"], opinion["end"]
+                ):
+                    continue
 
                 result = self.predict_pair(
                     text,

@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / '.env')
 
 app = FastAPI(title='Game Show ABSA Dashboard API', version='2.0.0')
-app.add_middleware(CORSMiddleware, allow_origins=['http://localhost:5173', 'http://127.0.0.1:5173'], allow_methods=['GET'], allow_headers=['*'])
+app.add_middleware(CORSMiddleware, allow_origins=['http://localhost:5173', 'http://127.0.0.1:5173'], allow_methods=['GET', 'POST'], allow_headers=['*'])
 
 @contextmanager
 def db_cursor():
@@ -43,9 +43,57 @@ def query_all(sql, params=None):
     except psycopg2.Error as exc:
         raise HTTPException(status_code=503, detail='Database query failed') from exc
 
+import json
+from functools import lru_cache
+
+GROUPS = {'artists': 'ARTIST', 'teams': 'TEAM', 'performances': 'PERFORMANCE', 'shows': 'SHOW'}
+DICTIONARY = ROOT / 'annotation' / 'entity_dictionary.json'
+
+def normalize_key(value):
+    return ' '.join(value.strip().lower().split())
+
+@lru_cache(maxsize=4)
+def load_dictionary(version):
+    data = json.loads(DICTIONARY.read_text(encoding='utf-8-sig'))
+    candidates = {}
+    catalog = []
+    for group, kind in GROUPS.items():
+        for item in data[group]:
+            name = item['canonical_name']
+            catalog.append({'value': name, 'label': name, 'entity_type': kind})
+            for alias in [name, *item.get('aliases', [])]:
+                key = (kind, normalize_key(alias))
+                if key[1]:
+                    candidates.setdefault(key, set()).add(name)
+    mapping = [{'kind': kind, 'alias': alias, 'canonical': next(iter(names))}
+               for (kind, alias), names in candidates.items() if len(names) == 1]
+    return mapping, catalog
+
+def dictionary_data():
+    return load_dictionary(DICTIONARY.stat().st_mtime_ns)
+
+def analytics_query(sql, params=None):
+    mapping, _ = dictionary_data()
+    prefix = """WITH dictionary_map AS (
+        SELECT * FROM jsonb_to_recordset(%s::jsonb)
+        AS m(kind text, alias text, canonical text)
+    ), normalized_aspects AS (
+        SELECT a.comment_id, a.video_id, a.published_at, a.aspect, a.sentiment,
+               COALESCE(m.canonical, a.entity) AS entity,
+               a.entity_type,
+               CASE WHEN m.canonical IS NULL THEN 'UNKNOWN' ELSE a.entity_type END AS entity_group
+        FROM absa_aspects a LEFT JOIN dictionary_map m
+          ON m.kind = a.entity_type
+         AND m.alias = lower(btrim(regexp_replace(a.entity, '[[:space:]]+', ' ', 'g')))
+    ) """
+    sql = sql.replace('absa_aspects', 'normalized_aspects')
+    if sql.lstrip().upper().startswith('WITH '):
+        sql = ', ' + sql.lstrip()[5:]
+    return query_all(prefix + sql, [json.dumps(mapping, ensure_ascii=False)] + list(params or []))
+
 # Filters are defined on comments, with EXISTS for triplet filters to avoid
 # multiplying comment counts when one comment contains several ABSA triplets.
-def where_comments(video_id=None, entity=None, aspect=None, sentiment=None, start_date=None, end_date=None, search=None):
+def where_comments(video_id=None, entity=None, aspect=None, sentiment=None, start_date=None, end_date=None, search=None, entity_group=None):
     clauses = ['TRUE']
     params = []
     if video_id:
@@ -60,8 +108,11 @@ def where_comments(video_id=None, entity=None, aspect=None, sentiment=None, star
     if search:
         clauses.append("(COALESCE(c.raw_text, '') ILIKE %s OR COALESCE(c.cleaned_text, '') ILIKE %s OR COALESCE(c.author, '') ILIKE %s OR c.video_id ILIKE %s)")
         params.extend([f'%{search}%'] * 4)
-    if entity or aspect or sentiment:
+    if entity or aspect or sentiment or entity_group:
         parts = ['a.comment_id = c.comment_id']
+        if entity_group:
+            parts.append('a.entity_group = %s')
+            params.append(entity_group)
         if entity:
             parts.append('a.entity = %s')
             params.append(entity)
@@ -75,10 +126,10 @@ def where_comments(video_id=None, entity=None, aspect=None, sentiment=None, star
     return ' AND '.join(clauses), params
 
 # For ABSA charts, apply the selected triplet filters to the same triplet.
-def where_triplets(entity=None, aspect=None, sentiment=None):
+def where_triplets(entity=None, aspect=None, sentiment=None, entity_group=None):
     clauses = ['TRUE']
     params = []
-    for column, value in [('entity', entity), ('aspect', aspect), ('sentiment', sentiment)]:
+    for column, value in [('entity', entity), ('aspect', aspect), ('sentiment', sentiment), ('entity_group', entity_group)]:
         if value:
             clauses.append(f'a.{column} = %s')
             params.append(value)
@@ -90,6 +141,7 @@ from pydantic import BaseModel
 class Filters(BaseModel):
     video_id: str | None = None
     entity: str | None = None
+    entity_group: str | None = None
     aspect: str | None = None
     sentiment: str | None = None
     start_date: date | None = None
@@ -99,12 +151,13 @@ class Filters(BaseModel):
 def get_filters(
     video_id: str | None = None, entity: str | None = None,
     aspect: str | None = None, sentiment: str | None = None,
+    entity_group: str | None = None,
     start_date: date | None = None, end_date: date | None = None,
     search: str | None = Query(default=None, max_length=200),
 ):
     if start_date and end_date and start_date > end_date:
         raise HTTPException(status_code=422, detail='start_date must not exceed end_date')
-    return Filters(video_id=video_id, entity=entity, aspect=aspect, sentiment=sentiment,
+    return Filters(video_id=video_id, entity=entity, entity_group=entity_group, aspect=aspect, sentiment=sentiment,
                    start_date=start_date, end_date=end_date, search=search)
 
 def base_comments(f):
@@ -113,7 +166,7 @@ def base_comments(f):
 def base_triplets(f):
     # Restrict to the selected comment universe, plus filters on the ABSA rows.
     comment_where, cp = base_comments(f)
-    triplet_where, ap = where_triplets(f.entity, f.aspect, f.sentiment)
+    triplet_where, ap = where_triplets(f.entity, f.aspect, f.sentiment, f.entity_group)
     return f'JOIN enriched_comments c ON c.comment_id = a.comment_id WHERE ({comment_where}) AND ({triplet_where})', cp + ap
 
 @app.get('/health')
@@ -122,51 +175,58 @@ def health():
 
 @app.get('/api/dashboard/options')
 def options():
+    _, catalog = dictionary_data()
+    observed = analytics_query("""SELECT entity AS value, entity AS label, entity_group AS entity_type,
+                                    COUNT(*) AS count FROM absa_aspects
+                                    GROUP BY entity, entity_group""")
+    counts = {(r['entity_type'], r['value']): r['count'] for r in observed}
+    entities = [{**r, 'count': counts.get((r['entity_type'], r['value']), 0)} for r in catalog]
+    entities.extend(r for r in observed if r['entity_type'] == 'UNKNOWN')
     return {
         'videos': query_all('SELECT video_id AS value, video_id AS label FROM enriched_comments GROUP BY video_id ORDER BY video_id'),
-        'entities': query_all('SELECT entity AS value, entity AS label FROM absa_aspects WHERE entity IS NOT NULL AND entity <> \'\' GROUP BY entity ORDER BY COUNT(*) DESC, entity LIMIT 300'),
+        'entities': sorted(entities, key=lambda r: (r['entity_type'], -r['count'], r['label'].lower())),
         'aspects': query_all('SELECT aspect AS value, aspect AS label FROM absa_aspects WHERE aspect IS NOT NULL GROUP BY aspect ORDER BY COUNT(*) DESC, aspect'),
     }
 
 @app.get('/api/dashboard/overview')
 def overview(f: Filters = Depends(get_filters)):
     where, params = base_comments(f)
-    result = query_all(f'''SELECT COUNT(*) AS total_comments, COUNT(DISTINCT c.video_id) AS total_videos
+    result = analytics_query(f'''SELECT COUNT(*) AS total_comments, COUNT(DISTINCT c.video_id) AS total_videos
                             FROM enriched_comments c WHERE {where}''', params)[0]
     join, p = base_triplets(f)
-    absa = query_all(f'''SELECT COUNT(*) AS total_aspects, COUNT(DISTINCT a.entity) AS total_entities
+    absa = analytics_query(f'''SELECT COUNT(*) AS total_aspects, COUNT(DISTINCT (a.entity_group, a.entity)) AS total_entities
                          FROM absa_aspects a {join}''', p)[0]
     return {**result, **absa}
 
 @app.get('/api/dashboard/sentiments')
 def sentiments(f: Filters = Depends(get_filters)):
     join, p = base_triplets(f)
-    return query_all(f'''SELECT a.sentiment AS sentiment, COUNT(*) AS count FROM absa_aspects a {join}
+    return analytics_query(f'''SELECT a.sentiment AS sentiment, COUNT(*) AS count FROM absa_aspects a {join}
                          GROUP BY a.sentiment ORDER BY count DESC''', p)
 
 @app.get('/api/dashboard/aspects')
 def aspects(f: Filters = Depends(get_filters)):
     join, p = base_triplets(f)
-    return query_all(f'''SELECT a.aspect AS aspect, COUNT(*) AS count FROM absa_aspects a {join}
+    return analytics_query(f'''SELECT a.aspect AS aspect, COUNT(*) AS count FROM absa_aspects a {join}
                          GROUP BY a.aspect ORDER BY count DESC LIMIT 20''', p)
 
 @app.get('/api/dashboard/entities')
 def entities(f: Filters = Depends(get_filters)):
     join, p = base_triplets(f)
-    return query_all(f'''SELECT a.entity AS entity, COUNT(*) AS count FROM absa_aspects a {join}
-                         AND a.entity IS NOT NULL GROUP BY a.entity ORDER BY count DESC LIMIT 20''', p)
+    return analytics_query(f'''SELECT a.entity AS entity, a.entity_group AS entity_type, COUNT(*) AS count FROM absa_aspects a {join}
+                         AND a.entity IS NOT NULL GROUP BY a.entity, a.entity_group ORDER BY count DESC LIMIT 20''', p)
 
 @app.get('/api/dashboard/trends')
 def trends(f: Filters = Depends(get_filters)):
     where, p = base_comments(f)
-    return query_all(f'''SELECT DATE(c.published_at) AS date, COUNT(*) AS count FROM enriched_comments c
+    return analytics_query(f'''SELECT DATE(c.published_at) AS date, COUNT(*) AS count FROM enriched_comments c
                          WHERE {where} AND c.published_at IS NOT NULL
                          GROUP BY DATE(c.published_at) ORDER BY date''', p)
 
 @app.get('/api/dashboard/sentiment-timeline')
 def sentiment_timeline(f: Filters = Depends(get_filters)):
     join, p = base_triplets(f)
-    return query_all(f'''SELECT DATE(a.published_at) AS date,
+    return analytics_query(f'''SELECT DATE(a.published_at) AS date,
                          COUNT(*) FILTER (WHERE a.sentiment = 'POS') AS "POS",
                          COUNT(*) FILTER (WHERE a.sentiment = 'NEG') AS "NEG",
                          COUNT(*) FILTER (WHERE a.sentiment = 'NEU') AS "NEU"
@@ -176,17 +236,17 @@ def sentiment_timeline(f: Filters = Depends(get_filters)):
 @app.get('/api/dashboard/entity-sentiments')
 def entity_sentiments(f: Filters = Depends(get_filters)):
     join, p = base_triplets(f)
-    return query_all(f'''SELECT a.entity AS name,
+    return analytics_query(f'''SELECT a.entity AS name, a.entity_group AS entity_type,
                          COUNT(*) FILTER (WHERE a.sentiment = 'POS') AS "POS",
                          COUNT(*) FILTER (WHERE a.sentiment = 'NEG') AS "NEG",
                          COUNT(*) FILTER (WHERE a.sentiment = 'NEU') AS "NEU",
                          COUNT(*) AS total FROM absa_aspects a {join} AND a.entity IS NOT NULL
-                         GROUP BY a.entity ORDER BY total DESC LIMIT 12''', p)
+                         GROUP BY a.entity, a.entity_group ORDER BY total DESC LIMIT 12''', p)
 
 @app.get('/api/dashboard/aspect-sentiments')
 def aspect_sentiments(f: Filters = Depends(get_filters)):
     join, p = base_triplets(f)
-    return query_all(f'''SELECT a.aspect AS name,
+    return analytics_query(f'''SELECT a.aspect AS name,
                          COUNT(*) FILTER (WHERE a.sentiment = 'POS') AS "POS",
                          COUNT(*) FILTER (WHERE a.sentiment = 'NEG') AS "NEG",
                          COUNT(*) FILTER (WHERE a.sentiment = 'NEU') AS "NEU",
@@ -197,8 +257,8 @@ def aspect_sentiments(f: Filters = Depends(get_filters)):
 def video_comparison(f: Filters = Depends(get_filters)):
     where, p = base_comments(f)
     # Aggregate comments and triplets independently to prevent double counting.
-    triplet_where, tp = where_triplets(f.entity, f.aspect, f.sentiment)
-    return query_all(f'''WITH filtered AS (
+    triplet_where, tp = where_triplets(f.entity, f.aspect, f.sentiment, f.entity_group)
+    return analytics_query(f'''WITH filtered AS (
                             SELECT c.comment_id, c.video_id FROM enriched_comments c WHERE {where}
                          ), counts AS (
                             SELECT video_id, COUNT(*) AS comments FROM filtered GROUP BY video_id
@@ -221,13 +281,325 @@ def comments(f: Filters = Depends(get_filters), limit: int = Query(20, ge=1, le=
     # Preserve the original array response for older clients.
     return comments_page(f, limit, offset)['items']
 
+@app.get('/api/dashboard/comments/{comment_id}')
+def comment_detail(comment_id: str):
+    """Return the stored AI extraction and normalized ABSA triplets for one comment."""
+    rows = query_all("""SELECT comment_id, video_id, author, published_at,
+                       raw_text, cleaned_text, entities_json, opinions_json,
+                       relations_json, processed_at, window_start, window_end
+                       FROM enriched_comments WHERE comment_id = %s LIMIT 1""", [comment_id])
+    if not rows:
+        raise HTTPException(status_code=404, detail='Không tìm thấy bình luận')
+    triplets = query_all("""SELECT entity, entity_type, aspect, aspect_confidence,
+                          opinion_span, sentiment, sentiment_confidence,
+                          relation_confidence, entity_start, entity_end,
+                          opinion_start, opinion_end
+                          FROM absa_aspects WHERE comment_id = %s
+                          ORDER BY entity_start, opinion_start, aspect""", [comment_id])
+    return {**rows[0], 'absa_triplets': triplets}
+
+
 @app.get('/api/dashboard/comments-page')
 def comments_page(f: Filters = Depends(get_filters), limit: int = Query(20, ge=1, le=100), offset: int = Query(0, ge=0)):
     where, p = base_comments(f)
-    total = query_all(f'SELECT COUNT(*) AS total FROM enriched_comments c WHERE {where}', p)[0]['total']
-    items = query_all(f'''SELECT c.comment_id, c.video_id, c.author, c.published_at,
+    total = analytics_query(f'SELECT COUNT(*) AS total FROM enriched_comments c WHERE {where}', p)[0]['total']
+    items = analytics_query(f'''SELECT c.comment_id, c.video_id, c.author, c.published_at,
                            c.raw_text, c.cleaned_text, c.entities_json, c.opinions_json,
                            c.relations_json FROM enriched_comments c WHERE {where}
                            ORDER BY c.published_at DESC NULLS LAST, c.comment_id
                            LIMIT %s OFFSET %s''', p + [limit, offset])
     return {'items': items, 'total': total, 'limit': limit, 'offset': offset}
+
+
+# Local-only crawler control. Only a validated YouTube video ID is passed to
+# subprocess; never execute user input through a shell.
+import re
+import subprocess
+import signal
+import sys
+import threading
+from urllib.parse import urlparse, parse_qs
+from fastapi import Request
+
+_crawler_lock = threading.Lock()
+_crawler_process = None
+_crawler_log_handle = None
+_crawler_video = None
+_crawler_started_at = None
+_pipeline_processes = {}
+_pipeline_log_handles = {}
+_run_state = None
+
+def _read_log(path: Path) -> str:
+    try:
+        return path.read_text(encoding='utf-8', errors='replace') if path.exists() else ''
+    except OSError:
+        return ''
+
+def _count_matches(text: str, pattern: str) -> int:
+    return len(re.findall(pattern, text))
+
+def _pipeline_run_status():
+    """Derive progress from this run's crawler, Spark and storage logs."""
+    global _run_state
+    if not _run_state:
+        return None
+    crawler_log = _read_log(ROOT / 'logs' / 'dashboard_crawler_internal.log')
+    spark_log = _read_log(ROOT / 'logs' / 'dashboard_spark.log')
+    storage_log = _read_log(ROOT / 'logs' / 'dashboard_storage.log')
+
+    # The first successful backfill POLL is the finite collection target.
+    poll_matches = re.findall(r'POLL video=.*? new=(\d+) sent=(\d+) failed=(\d+) pending=(\d+)', crawler_log)
+    crawler_sent = int(poll_matches[0][1]) if poll_matches else 0
+    crawler_failed = int(poll_matches[0][2]) if poll_matches else 0
+    spark_done = _count_matches(spark_log, r'AI_ENRICHED batch=')
+    spark_failed = _count_matches(spark_log, r'AI_OR_PUBLISH_FAILED batch=')
+    stored = _count_matches(storage_log, r'\bSTORED comment_id=')
+    storage_failed = _count_matches(storage_log, r'\bSTORAGE_FAILED comment_id=|\bINVALID_ENRICHED_MSG')
+    target = int(_run_state.get('requested', 0))
+    crawler_ready = bool(poll_matches)
+    # Use actual successfully sent records as the downstream target; YouTube may return fewer than requested.
+    downstream_target = crawler_sent
+    spark_terminal = spark_done + spark_failed
+    storage_terminal = stored + storage_failed
+    # Every successfully enriched message must reach a terminal storage outcome.
+    complete = (crawler_ready and crawler_sent > 0
+                and spark_terminal >= downstream_target
+                and storage_terminal >= spark_done)
+    failed = bool(crawler_failed or spark_failed or storage_failed)
+    if complete and not failed:
+        phase = 'completed'
+    elif complete and failed:
+        phase = 'warning'
+    elif failed:
+        phase = 'warning'
+    elif not crawler_ready:
+        phase = 'crawling'
+    elif spark_done < downstream_target:
+        phase = 'analyzing'
+    else:
+        phase = 'saving'
+    return {
+        **_run_state,
+        'phase': phase,
+        'crawler_sent': crawler_sent,
+        'spark_processed': spark_done,
+        'spark_failed': spark_failed,
+        'stored': stored,
+        'storage_failed': storage_failed,
+        'target': target,
+        'downstream_target': downstream_target,
+        'completed': complete and not failed,
+        'finished': complete,
+        'has_warning': failed,
+    }
+
+class CrawlRequest(BaseModel):
+    url: str
+    backfill: int = 100
+    interval: int = 60
+    automate_pipeline: bool = True
+
+def parse_video_id(value: str) -> str:
+    value = value.strip()
+    if re.fullmatch(r'[A-Za-z0-9_-]{11}', value):
+        return value
+    if len(value) > 2048:
+        raise HTTPException(422, 'Link quá dài')
+    parsed = urlparse(value)
+    host = (parsed.hostname or '').lower()
+    if parsed.scheme not in ('http', 'https') or parsed.username or parsed.password:
+        raise HTTPException(422, 'Chỉ chấp nhận link YouTube HTTPS/HTTP')
+    if host in ('youtube.com', 'www.youtube.com', 'm.youtube.com'):
+        if parsed.path == '/watch':
+            candidate = parse_qs(parsed.query).get('v', [''])[0]
+        elif parsed.path.startswith(('/shorts/', '/live/', '/embed/')):
+            candidate = parsed.path.split('/')[2]
+        else:
+            candidate = ''
+    elif host in ('youtu.be', 'www.youtu.be'):
+        candidate = parsed.path.strip('/').split('/')[0]
+    else:
+        candidate = ''
+    if not re.fullmatch(r'[A-Za-z0-9_-]{11}', candidate):
+        raise HTTPException(422, 'Link hoặc video ID YouTube không hợp lệ')
+    return candidate
+
+def crawler_status():
+    with _crawler_lock:
+        process = _crawler_process
+        return {
+            'running': process is not None and process.poll() is None,
+            'video_id': _crawler_video,
+            'started_at': _crawler_started_at,
+            'exit_code': process.poll() if process is not None else None,
+            'pipeline': {name: {'running': proc.poll() is None, 'exit_code': proc.poll()} for name, proc in _pipeline_processes.items()},
+        }
+
+@app.get('/api/dashboard/crawler/status')
+def get_crawler_status():
+    status = crawler_status()
+    path = ROOT / 'logs' / 'dashboard_crawler.log'
+    if path.exists():
+        with path.open('rb') as f:
+            f.seek(0, 2)
+            f.seek(max(0, f.tell() - 12000))
+            tail = f.read().decode('utf-8', errors='replace')
+        status['log_tail'] = '\n'.join(tail.splitlines()[-25:])
+    else:
+        status['log_tail'] = ''
+    status['run'] = _pipeline_run_status()
+    return status
+
+def _start_pipeline_process(name: str, command: list[str], log_name: str):
+    """Start a long-running local pipeline component once; keep its log open."""
+    existing = _pipeline_processes.get(name)
+    if existing is not None and existing.poll() is None:
+        return existing
+    (ROOT / 'logs').mkdir(exist_ok=True)
+    handle = (ROOT / 'logs' / log_name).open('a', encoding='utf-8')
+    flags = subprocess.CREATE_NEW_PROCESS_GROUP if os.name == 'nt' else 0
+    try:
+        proc = subprocess.Popen(command, cwd=ROOT, stdin=subprocess.DEVNULL,
+                                stdout=handle, stderr=subprocess.STDOUT,
+                                creationflags=flags)
+    except OSError:
+        handle.close()
+        raise
+    _pipeline_processes[name] = proc
+    _pipeline_log_handles[name] = handle
+    return proc
+
+
+def _start_downstream_pipeline():
+    """Start storage first, then continuous Spark, before starting the crawler."""
+    py = sys.executable
+    bootstrap = os.getenv('KAFKA_BOOTSTRAP_SERVERS', '127.0.0.1:19092')
+    pg_port = os.getenv('POSTGRES_PORT', '5435')
+    es_url = os.getenv('ELASTICSEARCH_URL', 'http://127.0.0.1:9200')
+    storage = [py, '-X', 'utf8', str(ROOT / 'database' / 'storage_consumer.py'),
+               '--pg-host', os.getenv('POSTGRES_HOST', '127.0.0.1'), '--pg-port', pg_port,
+               '--pg-db', os.getenv('POSTGRES_DB', 'absa_gameshow'),
+               '--pg-user', os.getenv('POSTGRES_USER', 'absa'),
+               '--pg-password', os.getenv('POSTGRES_PASSWORD', 'absa_password'),
+               '--bootstrap-servers', bootstrap, '--topic', 'enriched-comment',
+               '--es-url', es_url, '--log-file', str(ROOT / 'logs' / 'dashboard_storage.log')]
+    spark = [py, '-X', 'utf8', str(ROOT / 'streaming' / 'spark_streaming_absa.py'),
+             '--bootstrap-servers', bootstrap, '--raw-topic', 'raw-comment',
+             '--enriched-topic', 'enriched-comment', '--starting-offsets', 'earliest',
+             '--ai-url', 'http://127.0.0.1:8001/predict',
+             '--checkpoint-dir', str(ROOT / 'state' / 'spark_checkpoints' / 'dashboard_live'),
+             '--preprocessed-output', str(ROOT / 'data' / 'cleaned' / 'dashboard_live.jsonl'),
+             '--log-file', str(ROOT / 'logs' / 'dashboard_spark.log')]
+    try:
+        # Fresh per-run logs make progress counters attributable to this crawl.
+        for log_name in ('dashboard_storage.log', 'dashboard_spark.log'):
+            existing = _pipeline_processes.get('storage' if 'storage' in log_name else 'spark')
+            if existing is None or existing.poll() is not None:
+                (ROOT / 'logs' / log_name).write_text('', encoding='utf-8')
+        _start_pipeline_process('storage', storage, 'dashboard_storage_process.log')
+        # Give the consumer a moment to initialize its Kafka subscription before Spark emits.
+        import time
+        time.sleep(2)
+        _start_pipeline_process('spark', spark, 'dashboard_spark_process.log')
+    except OSError as exc:
+        raise HTTPException(500, f'Không khởi động được pipeline downstream: {exc}') from exc
+
+
+@app.post('/api/dashboard/crawler/start', status_code=202)
+def start_crawler(body: CrawlRequest, request: Request):
+    if request.client is None or request.client.host not in ('127.0.0.1', '::1'):
+        raise HTTPException(403, 'Crawler control is available only from localhost')
+    video_id = parse_video_id(body.url)
+    if not (1 <= body.backfill <= 10000):
+        raise HTTPException(422, 'Số bình luận phải từ 1 đến 10000')
+    if not (30 <= body.interval <= 3600):
+        raise HTTPException(422, 'Chu kỳ phải từ 30 đến 3600 giây')
+    if not os.getenv('YOUTUBE_API_KEY'):
+        raise HTTPException(400, 'Thiếu YOUTUBE_API_KEY trong file .env')
+    script = ROOT / 'crawler' / 'youtube_stream_crawler.py'
+    if not script.is_file():
+        raise HTTPException(500, 'Không tìm thấy crawler/youtube_stream_crawler.py')
+    global _crawler_process, _crawler_log_handle, _crawler_video, _crawler_started_at, _run_state
+    from datetime import datetime, timezone
+    run_started = datetime.now(timezone.utc).isoformat()
+    _run_state = {
+        'video_id': video_id,
+        'requested': body.backfill,
+        'started_at': run_started,
+        'run_id': run_started,
+    }
+    if body.automate_pipeline:
+        _start_downstream_pipeline()
+    with _crawler_lock:
+        if _crawler_process is not None and _crawler_process.poll() is None:
+            raise HTTPException(409, 'Đang thu thập một video khác. Hãy dừng trước khi chạy tác vụ mới.')
+        if _crawler_log_handle is not None:
+            _crawler_log_handle.close()
+            _crawler_log_handle = None
+        (ROOT / 'logs').mkdir(exist_ok=True)
+        (ROOT / 'state').mkdir(exist_ok=True)
+        log_path = ROOT / 'logs' / 'dashboard_crawler.log'
+        log_path.write_text('', encoding='utf-8')
+        (ROOT / 'logs' / 'dashboard_crawler_internal.log').write_text('', encoding='utf-8')
+        _crawler_log_handle = log_path.open('a', encoding='utf-8')
+        cmd = [sys.executable, '-X', 'utf8', str(script), '--video-id', video_id,
+               '--backfill', str(body.backfill), '--interval', str(body.interval),
+               '--bootstrap-servers', os.getenv('KAFKA_BOOTSTRAP_SERVERS', '127.0.0.1:19092'),
+               '--state-file', str(ROOT / 'state' / 'dashboard_crawler_state.json'),
+               '--log-file', str(ROOT / 'logs' / 'dashboard_crawler_internal.log')]
+        flags = subprocess.CREATE_NEW_PROCESS_GROUP if os.name == 'nt' else 0
+        try:
+            _crawler_process = subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.DEVNULL,
+                                                stdout=_crawler_log_handle, stderr=subprocess.STDOUT,
+                                                creationflags=flags)
+        except OSError as exc:
+            _crawler_log_handle.close()
+            _crawler_log_handle = None
+            raise HTTPException(500, f'Không khởi động được Crawler: {exc}') from exc
+        _crawler_video = video_id
+        _crawler_started_at = datetime.now(timezone.utc).isoformat()
+    return crawler_status()
+
+@app.post('/api/dashboard/crawler/stop')
+def stop_crawler(request: Request):
+    if request.client is None or request.client.host not in ('127.0.0.1', '::1'):
+        raise HTTPException(403, 'Crawler control is available only from localhost')
+    with _crawler_lock:
+        process = _crawler_process
+        if process is None or process.poll() is not None:
+            return {'running': False, 'message': 'Không có Crawler đang chạy'}
+        try:
+            if os.name == 'nt':
+                import signal
+                process.send_signal(signal.CTRL_BREAK_EVENT)
+            else:
+                process.terminate()
+        except (OSError, ValueError):
+            process.terminate()
+    return {'running': False, 'message': 'Đã gửi yêu cầu dừng; chờ Crawler lưu trạng thái'}
+
+
+@app.post('/api/dashboard/pipeline/stop')
+def stop_pipeline(request: Request):
+    if request.client is None or request.client.host not in ('127.0.0.1', '::1'):
+        raise HTTPException(403, 'Pipeline control is available only from localhost')
+    stopped = []
+    # Stop crawler first, then Spark and Storage Consumer.
+    with _crawler_lock:
+        proc = _crawler_process
+        if proc is not None and proc.poll() is None:
+            try:
+                if os.name == 'nt':
+                    proc.send_signal(signal.CTRL_BREAK_EVENT)
+                else:
+                    proc.terminate()
+                stopped.append('crawler')
+            except Exception:
+                proc.terminate()
+    for name in ('spark', 'storage'):
+        proc = _pipeline_processes.get(name)
+        if proc is not None and proc.poll() is None:
+            proc.terminate()
+            stopped.append(name)
+    return {'stopped': stopped, 'message': 'Đã gửi yêu cầu dừng các tiến trình pipeline'}

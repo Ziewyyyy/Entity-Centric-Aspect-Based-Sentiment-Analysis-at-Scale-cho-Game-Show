@@ -29,7 +29,8 @@
       "canonical_name": "Bùi Trường Linh",
       "aliases": [
         "buitruonglinh",
-        "Bui truong linh"
+        "Bui truong linh",
+        "bui trường linh"
       ]
     },
     {
@@ -49,7 +50,10 @@
         "Quang Anh",
         "Qa",
         "Qaaaaaaaaaaaaaaaaaa",
-        "Rai đơ"
+        "Rai đơ",
+        "Nguyễn Quang Anh",
+        "Rhy",
+        "Ryder"
       ]
     },
     {
@@ -222,7 +226,7 @@
         "Dương",
         "duong domic",
         "dương dmic"
-      ] 
+      ]
     },
     {
       "canonical_name": "Trúc Nhân",
@@ -283,6 +287,13 @@
       "aliases": []
     },
     {
+      "canonical_name": "Team Hào Quang",
+      "aliases": [
+        "Team Negav",
+        "Team tiểu học"
+      ]
+    },
+    {
       "canonical_name": "team Secret",
       "aliases": [
         "team trái câyy",
@@ -295,8 +306,6 @@
     {
       "canonical_name": "SECRET",
       "aliases": [
-        "SECRET",
-        "Secret",
         "bé rịt",
         "vườn trái cây",
         "trái cây"
@@ -306,46 +315,37 @@
     {
       "canonical_name": "I'M THINKING ABOUT YOU",
       "aliases": [
-        "I'M THINKING ABOUT YOU",
-        "I'm Thinking About You",
-        "I'm thingking about you"
+        "I'm thingking about you",
+        "I am Thinking About You"
       ],
       "video_id": "o7X2VnPcufU"
     },
     {
       "canonical_name": "NGẠO NGHỄ",
       "aliases": [
-        "NGẠO NGHỄ",
-        "Ngạo Nghễ",
         "Ngạo Nghêc",
-        "ngạo nghễ"
+        "Ngao nghe"
       ],
       "video_id": "48l3QNd9GFo"
     },
     {
       "canonical_name": "ICON",
-      "aliases": [
-        "ICON",
-        "Icon"
-      ],
+      "aliases": [],
       "video_id": "IkEQEdqsgeQ"
     },
     {
       "canonical_name": "Nỗi đau ngây dại",
       "aliases": [
-        "Nỗi đau ngây dại",
-        "Nỗi đau ngây dại",
         "Nỗi Đau Ngay Dại",
-        "Nỗi Đau Ngây Dạiiiiii"
+        "Nỗi Đau Ngây Dạiiiiii",
+        "Noi dau ngay dai"
       ],
       "video_id": "gZwfL-2hslU"
-    },{
+    },
+    {
       "canonical_name": "Chờ chút",
       "aliases": [
-        "bé chờ",
-        "Chờ chút",
-        "Chờ Chút",
-        "Chờ Chút"
+        "bé chờ"
       ],
       "video_id": "gZwfL-2hslU"
     },
@@ -353,10 +353,621 @@
       "canonical_name": "Ngáo Ngơ",
       "aliases": [
         "Ngao Ngo",
-        "Ngáo Ngơ",
         "nhà ngáo"
       ],
       "video_id": "TM9SGdrOMsk"
+    },
+    {
+      "canonical_name": "I.C.O.N",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Bảnh",
+      "aliases": [
+        "Banh"
+      ]
+    },
+    {
+      "canonical_name": "Hút",
+      "aliases": [
+        "Hut"
+      ]
+    },
+    {
+      "canonical_name": "No Far, No Star",
+      "aliases": []
+    },
+    {
+      "canonical_name": "10/10",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Sóng vỗ vỡ bờ",
+      "aliases": [
+        "Song vo vo bo"
+      ]
+    },
+    {
+      "canonical_name": "Don't Care",
+      "aliases": []
+    },
+    {
+      "canonical_name": "The Star",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Love Sand",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Catch Me If You Can",
+      "aliases": ["CMIYC"]
+    },
+    {
+      "canonical_name": "Thi sĩ",
+      "aliases": [
+        "Thi si"
+      ]
+    },
+    {
+      "canonical_name": "Hít 'Drama'",
+      "aliases": [
+        "Hit 'Drama'"
+      ]
+    },
+    {
+      "canonical_name": "You Had Me at Hello",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Hào quang",
+      "aliases": [
+        "Hao quang",
+        "HQ",
+        "hq"
+      ]
+    },
+    {
+      "canonical_name": "You",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Đầu đội sừng",
+      "aliases": [
+        "Dau doi sung"
+      ]
+    },
+    {
+      "canonical_name": "Regret",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Ngân nga",
+      "aliases": [
+        "Ngan nga"
+      ]
+    },
+    {
+      "canonical_name": "Cứ để anh ta rời đi",
+      "aliases": [
+        "Cu de anh ta roi di"
+      ]
+    },
+    {
+      "canonical_name": "Người tình của nắng",
+      "aliases": [
+        "Nguoi tinh cua nang"
+      ]
+    },
+    {
+      "canonical_name": "Anh trai nước Việt",
+      "aliases": [
+        "Anh trai nuoc Viet"
+      ]
+    },
+    {
+      "canonical_name": "Bao lời con chưa nói",
+      "aliases": [
+        "Bao loi con chua noi"
+      ]
+    },
+    {
+      "canonical_name": "Chân thành",
+      "aliases": [
+        "Chan thanh"
+      ]
+    },
+    {
+      "canonical_name": "Walk",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Sau đêm nay",
+      "aliases": [
+        "Sau dem nay"
+      ]
+    },
+    {
+      "canonical_name": "SOS",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Kim phút kim giờ",
+      "aliases": [
+        "Kim phut kim gio"
+      ]
+    },
+    {
+      "canonical_name": "Đều là của em",
+      "aliases": [
+        "Deu la cua em"
+      ]
+    },
+    {
+      "canonical_name": "Anh biết rồi",
+      "aliases": [
+        "Anh biet roi"
+      ]
+    },
+    {
+      "canonical_name": "Cứ mỗi sáng anh lại...",
+      "aliases": [
+        "Cu moi sang anh lai..."
+      ]
+    },
+    {
+      "canonical_name": "Kim tự tháp",
+      "aliases": [
+        "Kim tu thap"
+      ]
+    },
+    {
+      "canonical_name": "Lâu không gặp",
+      "aliases": [
+        "Lau khong gap"
+      ]
+    },
+    {
+      "canonical_name": "Khiêu vũ dưới trăng",
+      "aliases": [
+        "Khieu vu duoi trang"
+      ]
+    },
+    {
+      "canonical_name": "Quay đi quay lại",
+      "aliases": [
+        "Quay di quay lai"
+      ]
+    },
+    {
+      "canonical_name": "Em không muốn một mình",
+      "aliases": [
+        "Em khong muon mot minh"
+      ]
+    },
+    {
+      "canonical_name": "Chàng khờ thủy cung",
+      "aliases": [
+        "Chang kho thuy cung"
+      ]
+    },
+    {
+      "canonical_name": "Đóa phù dung cuối cùng",
+      "aliases": [
+        "Doa phu dung cuoi cung"
+      ]
+    },
+    {
+      "canonical_name": "Tràn bộ nhớ",
+      "aliases": [
+        "Tran bo nho"
+      ]
+    },
+    {
+      "canonical_name": "Colors",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Gọi cho anh",
+      "aliases": [
+        "Goi cho anh"
+      ]
+    },
+    {
+      "canonical_name": "Tình cuối cùng",
+      "aliases": [
+        "Tinh cuoi cung"
+      ]
+    },
+    {
+      "canonical_name": "Đóa hồng chơi vơi",
+      "aliases": [
+        "Doa hong choi voi"
+      ]
+    },
+    {
+      "canonical_name": "Trói em lại",
+      "aliases": [
+        "Troi em lai"
+      ]
+    },
+    {
+      "canonical_name": "Airplane Mode",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Tình đầu quá chén",
+      "aliases": [
+        "Tinh dau qua chen"
+      ]
+    },
+    {
+      "canonical_name": "Anh em gọi là có mặt ngay",
+      "aliases": [
+        "Anh em goi la co mat ngay"
+      ]
+    },
+    {
+      "canonical_name": "Sao hạng A",
+      "aliases": [
+        "Sao hang A"
+      ]
+    },
+    {
+      "canonical_name": "The Spectre",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Who I Am",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Alone",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Fire!",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Mình anh thôi",
+      "aliases": [
+        "Minh anh thoi"
+      ]
+    },
+    {
+      "canonical_name": "Laviu",
+      "aliases": []
+    },
+    {
+      "canonical_name": "The Stars",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Chill Guys ngon zai",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Độc nhất vô nhị",
+      "aliases": [
+        "Doc nhat vo nhi"
+      ]
+    },
+    {
+      "canonical_name": "So Good",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Chạm",
+      "aliases": [
+        "Cham"
+      ]
+    },
+    {
+      "canonical_name": "Người yêu chưa sinh ra",
+      "aliases": [
+        "Nguoi yeu chua sinh ra"
+      ]
+    },
+    {
+      "canonical_name": "Hermosa",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Thiêu thân",
+      "aliases": [
+        "Thieu than"
+      ]
+    },
+    {
+      "canonical_name": "Người như anh xứng đáng cô đơn",
+      "aliases": [
+        "Nguoi nhu anh xung dang co don"
+      ]
+    },
+    {
+      "canonical_name": "Dẫu có đến đâu",
+      "aliases": [
+        "Dau co den dau"
+      ]
+    },
+    {
+      "canonical_name": "Like a Horse",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Đa nghi",
+      "aliases": [
+        "Da nghi"
+      ]
+    },
+    {
+      "canonical_name": "Ba chìm bảy nổi",
+      "aliases": [
+        "Ba chim bay noi"
+      ]
+    },
+    {
+      "canonical_name": "Thoát ra khỏi em",
+      "aliases": [
+        "Thoat ra khoi em"
+      ]
+    },
+    {
+      "canonical_name": "Ảo ảnh",
+      "aliases": [
+        "Ao anh"
+      ]
+    },
+    {
+      "canonical_name": "Crazy",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Đã từng",
+      "aliases": [
+        "Da tung"
+      ]
+    },
+    {
+      "canonical_name": "Đoạn kịch câm",
+      "aliases": [
+        "Doan kich cam"
+      ]
+    },
+    {
+      "canonical_name": "Em đã chờ anh bao lâu?",
+      "aliases": [
+        "Em da cho anh bao lau?"
+      ]
+    },
+    {
+      "canonical_name": "Make Up",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Hơn là bạn",
+      "aliases": [
+        "Hon la ban"
+      ]
+    },
+    {
+      "canonical_name": "To Your Ex",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Sớm muộn thì",
+      "aliases": [
+        "Som muon thi"
+      ]
+    },
+    {
+      "canonical_name": "Vô số lần tình cờ",
+      "aliases": [
+        "Vo so lan tinh co"
+      ]
+    },
+    {
+      "canonical_name": "Đêm Giáng sinh mùa hạ",
+      "aliases": [
+        "Dem Giang sinh mua ha"
+      ]
+    },
+    {
+      "canonical_name": "Can I Get Your Love?",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Thức",
+      "aliases": [
+        "Thuc"
+      ]
+    },
+    {
+      "canonical_name": "Cũng may là ế",
+      "aliases": [
+        "Cung may la e"
+      ]
+    },
+    {
+      "canonical_name": "Kẻ hai lời",
+      "aliases": [
+        "Ke hai loi"
+      ]
+    },
+    {
+      "canonical_name": "Ở đây ai cũng thương con",
+      "aliases": [
+        "O day ai cung thuong con"
+      ]
+    },
+    {
+      "canonical_name": "Trực giác",
+      "aliases": [
+        "Truc giac"
+      ]
+    },
+    {
+      "canonical_name": "Nỡ lòng đồng ý",
+      "aliases": [
+        "No long dong y"
+      ]
+    },
+    {
+      "canonical_name": "Bounce",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Đừng biến mất hôm nay",
+      "aliases": [
+        "Dung bien mat hom nay"
+      ]
+    },
+    {
+      "canonical_name": "Anh không đến để rời đi",
+      "aliases": [
+        "Anh khong den de roi di"
+      ]
+    },
+    {
+      "canonical_name": "Trở thành người em muốn?!",
+      "aliases": [
+        "Tro thanh nguoi em muon?!"
+      ]
+    },
+    {
+      "canonical_name": "Một tâm hồn bình thản",
+      "aliases": [
+        "Mot tam hon binh than"
+      ]
+    },
+    {
+      "canonical_name": "Nhìn về phía anh",
+      "aliases": [
+        "Nhin ve phia anh"
+      ]
+    },
+    {
+      "canonical_name": "Đường chân trời",
+      "aliases": [
+        "Duong chan troi"
+      ]
+    },
+    {
+      "canonical_name": "Bí mật nhỏ",
+      "aliases": [
+        "Bi mat nho"
+      ]
+    },
+    {
+      "canonical_name": "It's Gon' Be Alright",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Vạn lý độc hành",
+      "aliases": [
+        "Van ly doc hanh"
+      ]
+    },
+    {
+      "canonical_name": "Ngôi sao hy vọng",
+      "aliases": [
+        "Ngoi sao hy vong"
+      ]
+    },
+    {
+      "canonical_name": "Anh cảm giác mình sắp chia tay",
+      "aliases": [
+        "Anh cam giac minh sap chia tay"
+      ]
+    },
+    {
+      "canonical_name": "Yêu yêu yêu, thương thương thương",
+      "aliases": [
+        "Yeu yeu yeu, thuong thuong thuong"
+      ]
+    },
+    {
+      "canonical_name": "Giấc mộng vỡ",
+      "aliases": [
+        "Giac mong vo"
+      ]
+    },
+    {
+      "canonical_name": "Tiệc vui có bạn hiền",
+      "aliases": [
+        "Tiec vui co ban hien"
+      ]
+    },
+    {
+      "canonical_name": "Không biết phải nói gì, không biết phải làm sao",
+      "aliases": [
+        "Khong biet phai noi gi, khong biet phai lam sao"
+      ]
+    },
+    {
+      "canonical_name": "Chờ anh về",
+      "aliases": [
+        "Cho anh ve"
+      ]
+    },
+    {
+      "canonical_name": "Illusion",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Mời đoàn mình lên sàn",
+      "aliases": [
+        "Moi doan minh len san"
+      ]
+    },
+    {
+      "canonical_name": "Ai yêu anh nhất?",
+      "aliases": [
+        "Ai yeu anh nhat?"
+      ]
+    },
+    {
+      "canonical_name": "Đắm chìm",
+      "aliases": [
+        "Dam chim"
+      ]
+    },
+    {
+      "canonical_name": "Ngất ngây con gà tây",
+      "aliases": [
+        "Ngat ngay con ga tay"
+      ]
+    },
+    {
+      "canonical_name": "Đoán xem",
+      "aliases": [
+        "Doan xem"
+      ]
+    },
+    {
+      "canonical_name": "All Eyes On Us",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Sau cơn suy",
+      "aliases": [
+        "Sau con suy"
+      ]
+    },
+    {
+      "canonical_name": "Kiệt tác",
+      "aliases": [
+        "Kiet tac"
+      ]
+    },
+    {
+      "canonical_name": "Tadida",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Forever Say Hi",
+      "aliases": []
     }
   ],
   "shows": [
@@ -408,7 +1019,8 @@
         "Anh Trai Say Hi mùa 2",
         "Anhtraisayhi mùa 2",
         "Mua 2",
-        "Second"
+        "Second",
+        "Ats2"
       ]
     }
   ],
