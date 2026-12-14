@@ -162,6 +162,7 @@ def upsert_postgres(conn, message: EnrichedCommentMessage, topic: str, partition
             ),
         )
 
+        cur.execute("DELETE FROM absa_aspects WHERE comment_id = %s", (message.comment_id,))
         for triplet in message.absa_triplets:
             cur.execute(
                 """
@@ -381,15 +382,17 @@ def main(argv=None):
                     msg.offset(),
                     error,
                 )
-                consumer.commit(message=msg, asynchronous=False)
-                continue
+                # Stop before advancing past an invalid record.
+                counts["failed"] += 1
+                break
 
             try:
                 def write_pg():
                     nonlocal pg_conn
                     try:
                         upsert_postgres(pg_conn, enriched, msg.topic(), msg.partition(), msg.offset())
-                    except psycopg2.InterfaceError:
+                    except (psycopg2.InterfaceError, psycopg2.OperationalError):
+                        pg_conn.close()
                         pg_conn = psycopg2.connect(
                             host=args.pg_host,
                             port=args.pg_port,
@@ -398,6 +401,9 @@ def main(argv=None):
                             password=args.pg_password,
                         )
                         upsert_postgres(pg_conn, enriched, msg.topic(), msg.partition(), msg.offset())
+                    except psycopg2.Error:
+                        pg_conn.rollback()
+                        raise
 
                 retry_operation("postgres_upsert", write_pg, max_retries=args.max_retries)
                 retry_operation(
@@ -414,7 +420,7 @@ def main(argv=None):
                     msg.partition(),
                     msg.offset(),
                 )
-            except (psycopg2.Error, es_exceptions.ElasticsearchException, Exception) as error:
+            except Exception as error:
                 try:
                     pg_conn.rollback()
                 except Exception:
@@ -427,6 +433,7 @@ def main(argv=None):
                     msg.offset(),
                     error,
                 )
+                break  # Never commit a later offset past this failure.
 
             if args.max_messages > 0 and counts["total"] >= args.max_messages:
                 LOGGER.info("MAX_MESSAGES reached count=%s", counts["total"])

@@ -2,6 +2,8 @@ import json
 import logging
 import os
 import sys
+import re
+import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Optional, Union
@@ -47,6 +49,52 @@ class SentimentAnalysisPipeline:
         print("All models loaded successfully.")
 
     def predict(self, text):
+        if not isinstance(text, str) or not text.strip():
+            raise ValueError("Input comment must be a non-empty string.")
+        # Keep full original text; only split when a model rejects its length.
+        parts = []
+        def analyze(start, end):
+            fragment = text[start:end]
+            if not fragment.strip():
+                return
+            try:
+                result = self._predict_segment(fragment)
+            except ValueError as error:
+                message = str(error).lower()
+                if not any(key in message for key in (
+                    "too long", "lost markers", "maximum allowed",
+                )) or end - start <= 1:
+                    raise
+                middle = len(fragment) // 2
+                boundaries = [m.end() for m in re.finditer(r"[.!?;\n]+\s*", fragment)
+                              if len(fragment) // 4 <= m.end() <= 3 * len(fragment) // 4]
+                if not boundaries:
+                    boundaries = [m.end() for m in re.finditer(r"\s+", fragment)
+                                  if 0 < m.end() < len(fragment)]
+                cut = min(boundaries, key=lambda x: abs(x-middle)) if boundaries else middle
+                analyze(start, start + cut)
+                analyze(start + cut, end)
+                return
+            parts.append((start, result))
+        analyze(0, len(text))
+        merged = {"text": text, "entities": [], "opinions": [], "relations": []}
+        for base, result in parts:
+            ei, oi = len(merged["entities"]), len(merged["opinions"])
+            for entity in result["entities"]:
+                entity = dict(entity)
+                entity["start"] += base
+                entity["end"] += base
+                entity["opinions"] = [dict(op, start=op["start"]+base, end=op["end"]+base)
+                                      for op in entity["opinions"]]
+                merged["entities"].append(entity)
+            merged["opinions"].extend(dict(op, start=op["start"]+base, end=op["end"]+base)
+                                      for op in result["opinions"])
+            merged["relations"].extend(dict(r, entity_index=r["entity_index"]+ei,
+                                            opinion_index=r["opinion_index"]+oi)
+                                       for r in result["relations"])
+        return merged
+
+    def _predict_segment(self, text):
         if not isinstance(text, str) or not text.strip():
             raise ValueError("Input comment must be a non-empty string.")
 
@@ -140,6 +188,7 @@ class SentimentAnalysisPipeline:
 
 _pipeline: Optional[Union[SentimentAnalysisPipeline, FallbackABSAEngine]] = None
 _pipeline_mode: str = "uninitialized"
+_inference_lock = threading.RLock()
 
 
 def get_pipeline() -> Union[SentimentAnalysisPipeline, FallbackABSAEngine]:
@@ -187,9 +236,9 @@ def health_check():
 @app.post("/predict", response_model=AnalyzeResponse)
 @app.post("/analyze", response_model=AnalyzeResponse)
 def predict_comment(request: AnalyzeRequest):
-    pipeline = get_pipeline()
     try:
-        result = pipeline.predict(request.text)
+        with _inference_lock:
+            result = get_pipeline().predict(request.text)
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from error
     return AnalyzeResponse(
@@ -201,12 +250,12 @@ def predict_comment(request: AnalyzeRequest):
 
 @app.post("/predict/batch")
 def predict_batch(request: AnalyzeBatchRequest):
-    pipeline = get_pipeline()
     results = []
     errors = []
     for item in request.items:
         try:
-            result = pipeline.predict(item.text)
+            with _inference_lock:
+                result = get_pipeline().predict(item.text)
             results.append(
                 AnalyzeResponse(
                     comment_id=item.comment_id,

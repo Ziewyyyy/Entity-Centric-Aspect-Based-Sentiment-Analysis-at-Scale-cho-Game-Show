@@ -1,5 +1,7 @@
 """Read-only analytics API for the Game Show Entity-Centric ABSA dashboard."""
 import os
+import logging
+from elasticsearch import Elasticsearch
 from contextlib import contextmanager
 from datetime import date
 from pathlib import Path
@@ -91,6 +93,55 @@ def analytics_query(sql, params=None):
         sql = ', ' + sql.lstrip()[5:]
     return query_all(prefix + sql, [json.dumps(mapping, ensure_ascii=False)] + list(params or []))
 
+# Elasticsearch resolves full-text matches; PostgreSQL retains canonical filters.
+ES_INDEX = os.getenv('ELASTICSEARCH_INDEX', 'absa-enriched-comments')
+es = Elasticsearch(os.getenv('ELASTICSEARCH_URL', 'http://127.0.0.1:9200'), request_timeout=15)
+search_logger = logging.getLogger('uvicorn.error')
+
+@lru_cache(maxsize=128)
+def search_comment_ids(search, cache_bucket):
+    # Short-lived shared cache for the parallel dashboard analytics requests.
+    query = {'bool': {'should': [
+        {'multi_match': {'query': search, 'fields': ['raw_text', 'cleaned_text', 'author'], 'operator': 'and'}},
+        {'term': {'video_id': search}},
+        {'term': {'comment_id': search}}
+    ], 'minimum_should_match': 1}}
+    ids = []
+    scroll_id = None
+    try:
+        response = es.search(index=ES_INDEX, query=query, source=False,
+                             size=1000, scroll='30s', sort=['_doc'])
+        while True:
+            scroll_id = response.get('_scroll_id', scroll_id)
+            hits = response['hits']['hits']
+            if not hits:
+                break
+            ids.extend(hit['_id'] for hit in hits)
+            if len(ids) > 50000:
+                raise HTTPException(422, 'Qua nhieu ket qua tim kiem; hay nhap tu khoa cu the hon')
+            response = es.scroll(scroll_id=scroll_id, scroll='30s')
+        search_logger.info('ES_SEARCH matches=%s index=%s', len(ids), ES_INDEX)
+        return tuple(ids)
+    except HTTPException:
+        raise
+    except Exception as exc:
+        search_logger.exception('Elasticsearch search failed')
+        raise HTTPException(503, 'Elasticsearch search unavailable') from exc
+    finally:
+        if scroll_id:
+            try:
+                es.clear_scroll(scroll_id=scroll_id)
+            except Exception:
+                search_logger.warning('Cannot clear Elasticsearch scroll')
+
+@app.get('/api/dashboard/search-health')
+def search_health():
+    try:
+        return {'status': 'ok', 'backend': 'elasticsearch', 'index': ES_INDEX,
+                'documents': es.count(index=ES_INDEX)['count']}
+    except Exception as exc:
+        raise HTTPException(503, 'Elasticsearch index unavailable') from exc
+
 # Filters are defined on comments, with EXISTS for triplet filters to avoid
 # multiplying comment counts when one comment contains several ABSA triplets.
 def where_comments(video_id=None, entity=None, aspect=None, sentiment=None, start_date=None, end_date=None, search=None, entity_group=None):
@@ -105,9 +156,11 @@ def where_comments(video_id=None, entity=None, aspect=None, sentiment=None, star
     if end_date:
         clauses.append('c.published_at < (%s::date + INTERVAL \'1 day\')')
         params.append(end_date)
-    if search:
-        clauses.append("(COALESCE(c.raw_text, '') ILIKE %s OR COALESCE(c.cleaned_text, '') ILIKE %s OR COALESCE(c.author, '') ILIKE %s OR c.video_id ILIKE %s)")
-        params.extend([f'%{search}%'] * 4)
+    if search and search.strip():
+        import time
+        ids = search_comment_ids(search.strip(), int(time.time() // 5))
+        clauses.append('c.comment_id = ANY(%s::text[])')
+        params.append(list(ids))
     if entity or aspect or sentiment or entity_group:
         parts = ['a.comment_id = c.comment_id']
         if entity_group:
@@ -308,7 +361,7 @@ def comments_page(f: Filters = Depends(get_filters), limit: int = Query(20, ge=1
                            c.relations_json FROM enriched_comments c WHERE {where}
                            ORDER BY c.published_at DESC NULLS LAST, c.comment_id
                            LIMIT %s OFFSET %s''', p + [limit, offset])
-    return {'items': items, 'total': total, 'limit': limit, 'offset': offset}
+    return {'items': items, 'total': total, 'limit': limit, 'offset': offset, 'search_backend': 'elasticsearch' if f.search and f.search.strip() else 'postgresql'}
 
 
 # Local-only crawler control. Only a validated YouTube video ID is passed to
@@ -348,24 +401,46 @@ def _pipeline_run_status():
     spark_log = _read_log(ROOT / 'logs' / 'dashboard_spark.log')
     storage_log = _read_log(ROOT / 'logs' / 'dashboard_storage.log')
 
-    # The first successful backfill POLL is the finite collection target.
-    poll_matches = re.findall(r'POLL video=.*? new=(\d+) sent=(\d+) failed=(\d+) pending=(\d+)', crawler_log)
-    crawler_sent = int(poll_matches[0][1]) if poll_matches else 0
-    crawler_failed = int(poll_matches[0][2]) if poll_matches else 0
-    spark_done = _count_matches(spark_log, r'AI_ENRICHED batch=')
-    spark_failed = _count_matches(spark_log, r'AI_OR_PUBLISH_FAILED batch=')
-    stored = _count_matches(storage_log, r'\bSTORED comment_id=')
-    storage_failed = _count_matches(storage_log, r'\bSTORAGE_FAILED comment_id=|\bINVALID_ENRICHED_MSG')
+    # Log timestamps are local time; run timestamps are UTC.
+    from datetime import datetime
+    cutoff = datetime.fromisoformat(_run_state['started_at']).astimezone().replace(tzinfo=None)
+    def current_lines(text):
+        lines = []
+        for line in text.splitlines():
+            try:
+                stamp = datetime.strptime(line[:23], '%Y-%m-%d %H:%M:%S,%f')
+            except ValueError:
+                continue
+            if stamp >= cutoff:
+                lines.append(line)
+        return '\n'.join(lines)
+    spark_log = current_lines(spark_log)
+    storage_log = current_lines(storage_log)
+    # Only acknowledged IDs from the first finite crawler poll count.
+    first_poll = re.search(r'POLL video=.*? new=(\d+) sent=(\d+) failed=(\d+) pending=(\d+)', crawler_log)
+    prefix = crawler_log[:first_poll.start()] if first_poll else ''
+    def ids(text, marker):
+        return set(re.findall(r'\b' + marker + r"[^\n]*?comment_id='([^']+)'", text))
+    expected = ids(prefix, 'CRAWLER_ACK')
+    filtered_ids = ids(spark_log, 'FILTERED_COMMENT') & expected
+    skipped_ids = ids(spark_log, 'DEDUP_SKIP') & expected
+    done_ids = ids(spark_log, 'AI_ENRICHED') & expected
+    stored_ids = ids(storage_log, 'STORED') & expected
+    failed_ids = (ids(spark_log, 'AI_OR_PUBLISH_FAILED') & expected) - done_ids - stored_ids
+    storage_failed_ids = (ids(storage_log, 'STORAGE_FAILED') & expected) - stored_ids
+    done_ids |= stored_ids
+    skipped_ids -= done_ids | filtered_ids | failed_ids
+    filtered_ids -= done_ids | failed_ids
+    filtered, skipped = len(filtered_ids), len(skipped_ids)
+    crawler_sent = len(expected)
+    crawler_failed = int(first_poll[3]) if first_poll else 0
+    spark_done, spark_failed = len(done_ids), len(failed_ids)
+    stored, storage_failed = len(stored_ids), len(storage_failed_ids)
     target = int(_run_state.get('requested', 0))
-    crawler_ready = bool(poll_matches)
-    # Use actual successfully sent records as the downstream target; YouTube may return fewer than requested.
-    downstream_target = crawler_sent
-    spark_terminal = spark_done + spark_failed
-    storage_terminal = stored + storage_failed
-    # Every successfully enriched message must reach a terminal storage outcome.
-    complete = (crawler_ready and crawler_sent > 0
-                and spark_terminal >= downstream_target
-                and storage_terminal >= spark_done)
+    crawler_ready = first_poll is not None and crawler_sent == int(first_poll[2])
+    downstream_target = max(0, crawler_sent - filtered - skipped)
+    complete = (crawler_ready and int(first_poll[4]) == 0
+                and expected <= (filtered_ids | skipped_ids | failed_ids | stored_ids | storage_failed_ids))
     failed = bool(crawler_failed or spark_failed or storage_failed)
     if complete and not failed:
         phase = 'completed'
@@ -384,6 +459,8 @@ def _pipeline_run_status():
         'phase': phase,
         'crawler_sent': crawler_sent,
         'spark_processed': spark_done,
+        'filtered_count': filtered,
+        'skipped_duplicate_count': skipped,
         'spark_failed': spark_failed,
         'stored': stored,
         'storage_failed': storage_failed,
@@ -483,7 +560,7 @@ def _start_downstream_pipeline():
                '--pg-user', os.getenv('POSTGRES_USER', 'absa'),
                '--pg-password', os.getenv('POSTGRES_PASSWORD', 'absa_password'),
                '--bootstrap-servers', bootstrap, '--topic', 'enriched-comment',
-               '--es-url', es_url, '--log-file', str(ROOT / 'logs' / 'dashboard_storage.log')]
+               '--es-url', es_url, '--es-index', ES_INDEX, '--log-file', str(ROOT / 'logs' / 'dashboard_storage.log')]
     spark = [py, '-X', 'utf8', str(ROOT / 'streaming' / 'spark_streaming_absa.py'),
              '--bootstrap-servers', bootstrap, '--raw-topic', 'raw-comment',
              '--enriched-topic', 'enriched-comment', '--starting-offsets', 'earliest',
@@ -521,6 +598,9 @@ def start_crawler(body: CrawlRequest, request: Request):
     if not script.is_file():
         raise HTTPException(500, 'Không tìm thấy crawler/youtube_stream_crawler.py')
     global _crawler_process, _crawler_log_handle, _crawler_video, _crawler_started_at, _run_state
+    with _crawler_lock:
+        if _crawler_process is not None and _crawler_process.poll() is None:
+            raise HTTPException(409, 'Đang thu thập một video khác. Hãy dừng trước khi chạy tác vụ mới.')
     from datetime import datetime, timezone
     run_started = datetime.now(timezone.utc).isoformat()
     _run_state = {

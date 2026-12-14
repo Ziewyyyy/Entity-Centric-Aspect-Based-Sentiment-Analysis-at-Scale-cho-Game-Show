@@ -33,7 +33,7 @@ LOGGER = logging.getLogger("youtube-stream")
 MIN_TIME = datetime.min.replace(tzinfo=timezone.utc)
 LOOKBACK = timedelta(minutes=2)   # re-check a small window: late-surfacing comments
 MAX_SEEN = 2000                   # comment_ids remembered per video
-MAX_PAGES = 50                    # safety cap per poll
+MAX_PAGES = 100                    # safety cap per poll
 QUOTA_BACKOFF_SECONDS = 600
 stop_event = threading.Event()
 
@@ -154,7 +154,8 @@ def fetch_new(youtube, video_id, cutoff, seen, limit=None, order="time"):
 def poll_video(youtube, producer, args, video_id, video_state, info, meta):
     seen = set(video_state["seen"])
 
-    if video_state["watermark"] is None:
+    initial = video_state["watermark"] is None
+    if initial:
         # First run: either backfill N latest comments, or just mark the current ones as known.
         initial_order = args.backfill_order if args.backfill else "time"
         comments = fetch_new(
@@ -170,7 +171,7 @@ def poll_video(youtube, producer, args, video_id, video_state, info, meta):
                      if args.backfill and initial_order == "relevance"
                      else newest)
         video_state["watermark"] = watermark.isoformat()
-        video_state["seen"] = [c["id"] for c in comments][-MAX_SEEN:]
+        video_state["seen"] = [] if args.backfill else [c["id"] for c in comments][-MAX_SEEN:]
         LOGGER.info("INIT video=%s known=%s backfill=%s", video_id, len(comments), len(to_send))
         comments = to_send
     else:
@@ -219,8 +220,12 @@ def poll_video(youtube, producer, args, video_id, video_state, info, meta):
         current = parse_time(video_state["watermark"])
         video_state["watermark"] = max(newest, current).isoformat()
 
+    for cid in ok_ids:
+        LOGGER.info("CRAWLER_ACK comment_id=%r video_id=%s", cid, video_id)
+    if initial and args.backfill and len(ok_ids) != len(comments):
+        video_state["watermark"] = None
     LOGGER.info("POLL video=%s new=%s sent=%s failed=%s pending=%s",
-                video_id, len(comments), len(ok_ids), len(failed_ids), pending)
+                video_id, len(comments), len(ok_ids), max(0, len(comments) - len(ok_ids) - pending), pending)
     return len(ok_ids)
 
 

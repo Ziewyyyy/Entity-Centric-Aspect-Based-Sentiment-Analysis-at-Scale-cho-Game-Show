@@ -1057,3 +1057,1094 @@
 2026-12-10 23:28:11,276 INFO PARTITIONS_ASSIGNED partitions=[('enriched-comment', 0), ('enriched-comment', 1), ('enriched-comment', 2)]
 2026-12-10 23:28:54,680 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy98R-kNQCG66O0dW54AaABAg [status:201 duration:0.869s]
 2026-12-10 23:28:54,744 INFO STORED comment_id='Ugy98R-kNQCG66O0dW54AaABAg' triplets=0 partition=1 offset=158
+2026-12-11 14:02:02,648 INFO HEAD http://127.0.0.1:9200/absa-enriched-comments [status:200 duration:0.422s]
+2026-12-11 14:02:02,671 INFO START topic=enriched-comment group_id=absa-result-group pg=127.0.0.1:5435/absa_gameshow es=http://127.0.0.1:9200 index=absa-enriched-comments
+2026-12-11 14:02:06,028 INFO PARTITIONS_ASSIGNED partitions=[('enriched-comment', 0), ('enriched-comment', 1), ('enriched-comment', 2)]
+2026-12-11 14:12:43,062 INFO STOP_SIGNAL signal=2
+2026-12-11 14:12:43,682 INFO STOP_SIGNAL signal=2
+2026-12-11 14:12:43,980 INFO STOP_SIGNAL signal=2
+2026-12-11 14:12:44,280 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_refresh [status:200 duration:0.263s]
+2026-12-11 14:12:45,340 INFO STOP_SIGNAL signal=2
+2026-12-11 14:12:45,340 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_count [status:200 duration:1.059s]
+2026-12-11 14:12:45,341 INFO RECONCILIATION {"kafka_messages": 492, "postgres_comments": 486, "postgres_aspects": 110, "elasticsearch_comments": 486}
+2026-12-11 14:12:45,341 INFO SUMMARY {"total": 0, "stored": 0, "invalid": 0, "failed": 0}
+2026-12-11 14:13:05,360 INFO HEAD http://127.0.0.1:9200/absa-enriched-comments [status:200 duration:0.013s]
+2026-12-11 14:13:05,384 INFO START topic=enriched-comment group_id=absa-result-group pg=127.0.0.1:5435/absa_gameshow es=http://127.0.0.1:9200 index=absa-enriched-comments
+2026-12-11 14:13:08,464 INFO PARTITIONS_ASSIGNED partitions=[('enriched-comment', 0), ('enriched-comment', 1), ('enriched-comment', 2)]
+2026-12-11 14:13:50,615 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/producer-test-001 [status:200 duration:0.840s]
+2026-12-11 14:13:50,649 INFO STORED comment_id='producer-test-001' triplets=1 partition=2 offset=160
+2026-12-11 14:13:50,689 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/producer-test-002 [status:200 duration:0.036s]
+2026-12-11 14:13:50,693 INFO STORED comment_id='producer-test-002' triplets=0 partition=2 offset=161
+2026-12-11 14:13:50,718 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwhHmEQ-HDdE7tFxel4AaABAg [status:200 duration:0.018s]
+2026-12-11 14:13:50,723 INFO STORED comment_id='UgwhHmEQ-HDdE7tFxel4AaABAg' triplets=0 partition=2 offset=162
+2026-12-11 14:13:50,751 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzf5I6b2hXXZflnFAZ4AaABAg [status:200 duration:0.024s]
+2026-12-11 14:13:50,755 INFO STORED comment_id='Ugzf5I6b2hXXZflnFAZ4AaABAg' triplets=0 partition=2 offset=163
+2026-12-11 14:13:50,788 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxPx_h5Ih8QBsut7IN4AaABAg [status:200 duration:0.025s]
+2026-12-11 14:13:50,792 INFO STORED comment_id='UgxPx_h5Ih8QBsut7IN4AaABAg' triplets=1 partition=2 offset=164
+2026-12-11 14:13:50,812 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyhsx-wJX3L0iVpQKp4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:50,816 INFO STORED comment_id='Ugyhsx-wJX3L0iVpQKp4AaABAg' triplets=0 partition=2 offset=165
+2026-12-11 14:13:50,834 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy7GYjKvVlGrQ6-75F4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:50,838 INFO STORED comment_id='Ugy7GYjKvVlGrQ6-75F4AaABAg' triplets=0 partition=2 offset=166
+2026-12-11 14:13:50,859 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxwx1T-79JIpQ4mhbt4AaABAg [status:200 duration:0.017s]
+2026-12-11 14:13:50,868 INFO STORED comment_id='Ugxwx1T-79JIpQ4mhbt4AaABAg' triplets=0 partition=2 offset=167
+2026-12-11 14:13:50,895 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw5W3oABmJYMDj2W9R4AaABAg [status:200 duration:0.021s]
+2026-12-11 14:13:50,901 INFO STORED comment_id='Ugw5W3oABmJYMDj2W9R4AaABAg' triplets=0 partition=2 offset=168
+2026-12-11 14:13:50,920 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwjuTwpaF_mMUk7Zq54AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:50,924 INFO STORED comment_id='UgwjuTwpaF_mMUk7Zq54AaABAg' triplets=0 partition=2 offset=169
+2026-12-11 14:13:50,948 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyyy2Hvx4x71d0TbNF4AaABAg [status:200 duration:0.019s]
+2026-12-11 14:13:50,952 INFO STORED comment_id='Ugyyy2Hvx4x71d0TbNF4AaABAg' triplets=0 partition=2 offset=170
+2026-12-11 14:13:50,972 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxJg3x7_HRobUSvrdB4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:50,976 INFO STORED comment_id='UgxJg3x7_HRobUSvrdB4AaABAg' triplets=0 partition=2 offset=171
+2026-12-11 14:13:50,994 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzNXRL8XdAvlCrsqEd4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:50,998 INFO STORED comment_id='UgzNXRL8XdAvlCrsqEd4AaABAg' triplets=0 partition=2 offset=172
+2026-12-11 14:13:51,017 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwBTijBxoqguGTCG1B4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:51,020 INFO STORED comment_id='UgwBTijBxoqguGTCG1B4AaABAg' triplets=0 partition=2 offset=173
+2026-12-11 14:13:51,040 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy-oJ7a2_mkI6ygXSF4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:13:51,044 INFO STORED comment_id='Ugy-oJ7a2_mkI6ygXSF4AaABAg' triplets=0 partition=2 offset=174
+2026-12-11 14:13:51,062 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzOSKd1KAc9msGsfvF4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:51,067 INFO STORED comment_id='UgzOSKd1KAc9msGsfvF4AaABAg' triplets=0 partition=2 offset=175
+2026-12-11 14:13:51,095 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxq-gnIt6-exQqtmkZ4AaABAg [status:200 duration:0.024s]
+2026-12-11 14:13:51,099 INFO STORED comment_id='Ugxq-gnIt6-exQqtmkZ4AaABAg' triplets=0 partition=2 offset=176
+2026-12-11 14:13:51,121 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxVbhPzDrXBm2FE3h54AaABAg [status:200 duration:0.017s]
+2026-12-11 14:13:51,125 INFO STORED comment_id='UgxVbhPzDrXBm2FE3h54AaABAg' triplets=0 partition=2 offset=177
+2026-12-11 14:13:51,142 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwUSUXoIexSLX-tHoF4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:51,146 INFO STORED comment_id='UgwUSUXoIexSLX-tHoF4AaABAg' triplets=0 partition=2 offset=178
+2026-12-11 14:13:51,166 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwV7-oLSmH3m4HtwlN4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:51,170 INFO STORED comment_id='UgwV7-oLSmH3m4HtwlN4AaABAg' triplets=0 partition=2 offset=179
+2026-12-11 14:13:51,189 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyY6BWEO0PEcrZKDv14AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:51,194 INFO STORED comment_id='UgyY6BWEO0PEcrZKDv14AaABAg' triplets=0 partition=2 offset=180
+2026-12-11 14:13:51,215 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw0zPIPXJA0kGnQPEJ4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:13:51,218 INFO STORED comment_id='Ugw0zPIPXJA0kGnQPEJ4AaABAg' triplets=0 partition=2 offset=181
+2026-12-11 14:13:51,237 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy0zmfLn0HblOLN7sx4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:51,241 INFO STORED comment_id='Ugy0zmfLn0HblOLN7sx4AaABAg' triplets=0 partition=2 offset=182
+2026-12-11 14:13:51,257 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz-dd4LBBKqGsnHKMV4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:51,261 INFO STORED comment_id='Ugz-dd4LBBKqGsnHKMV4AaABAg' triplets=0 partition=2 offset=183
+2026-12-11 14:13:51,277 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyaGUC3nBf--skiKzF4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:51,280 INFO STORED comment_id='UgyaGUC3nBf--skiKzF4AaABAg' triplets=0 partition=2 offset=184
+2026-12-11 14:13:51,299 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwndYfbkUkMmzj75Yh4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:51,304 INFO STORED comment_id='UgwndYfbkUkMmzj75Yh4AaABAg' triplets=0 partition=2 offset=185
+2026-12-11 14:13:51,319 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxIJ_OISLaYWyo9IOR4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:51,325 INFO STORED comment_id='UgxIJ_OISLaYWyo9IOR4AaABAg' triplets=0 partition=2 offset=186
+2026-12-11 14:13:51,341 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxDZPDNnFCc3DymMyF4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:51,345 INFO STORED comment_id='UgxDZPDNnFCc3DymMyF4AaABAg' triplets=0 partition=2 offset=187
+2026-12-11 14:13:51,360 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyXcRMqe8JyZJQx5iB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:51,364 INFO STORED comment_id='UgyXcRMqe8JyZJQx5iB4AaABAg' triplets=0 partition=2 offset=188
+2026-12-11 14:13:51,381 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw4gKJABUu0e4JfIqt4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:51,387 INFO STORED comment_id='Ugw4gKJABUu0e4JfIqt4AaABAg' triplets=0 partition=2 offset=189
+2026-12-11 14:13:51,418 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy5eIUTFfClNmm3lVp4AaABAg [status:200 duration:0.019s]
+2026-12-11 14:13:51,423 INFO STORED comment_id='Ugy5eIUTFfClNmm3lVp4AaABAg' triplets=0 partition=2 offset=190
+2026-12-11 14:13:51,496 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwYhbQ16GG-SQNHr8l4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:51,499 INFO STORED comment_id='UgwYhbQ16GG-SQNHr8l4AaABAg' triplets=0 partition=2 offset=191
+2026-12-11 14:13:51,541 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyHSpW8SZynY15p93h4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:51,545 INFO STORED comment_id='UgyHSpW8SZynY15p93h4AaABAg' triplets=0 partition=2 offset=192
+2026-12-11 14:13:51,560 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzfKLedm0axaGWJU814AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:51,563 INFO STORED comment_id='UgzfKLedm0axaGWJU814AaABAg' triplets=0 partition=2 offset=193
+2026-12-11 14:13:51,628 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxdSbxQrwzovnRHDch4AaABAg [status:200 duration:0.020s]
+2026-12-11 14:13:51,634 INFO STORED comment_id='UgxdSbxQrwzovnRHDch4AaABAg' triplets=1 partition=2 offset=194
+2026-12-11 14:13:51,649 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzccYTxQxHobfhlGmN4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:51,652 INFO STORED comment_id='UgzccYTxQxHobfhlGmN4AaABAg' triplets=0 partition=2 offset=195
+2026-12-11 14:13:51,826 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyUaM-opWFUKyvl_fp4AaABAg [status:200 duration:0.017s]
+2026-12-11 14:13:51,831 INFO STORED comment_id='UgyUaM-opWFUKyvl_fp4AaABAg' triplets=2 partition=2 offset=196
+2026-12-11 14:13:51,846 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz7tX-N_1GDxW1d8Tt4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:51,849 INFO STORED comment_id='Ugz7tX-N_1GDxW1d8Tt4AaABAg' triplets=0 partition=2 offset=197
+2026-12-11 14:13:51,894 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwKD58-lH7IpSuTHUZ4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:51,898 INFO STORED comment_id='UgwKD58-lH7IpSuTHUZ4AaABAg' triplets=0 partition=2 offset=198
+2026-12-11 14:13:51,940 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw3b15V0qn2WkapFup4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:51,943 INFO STORED comment_id='Ugw3b15V0qn2WkapFup4AaABAg' triplets=0 partition=2 offset=199
+2026-12-11 14:13:52,018 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxgz-YZhs1JaWxTWix4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:52,023 INFO STORED comment_id='Ugxgz-YZhs1JaWxTWix4AaABAg' triplets=0 partition=2 offset=200
+2026-12-11 14:13:52,063 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxboQmp2xc9w9VEIGt4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:52,067 INFO STORED comment_id='UgxboQmp2xc9w9VEIGt4AaABAg' triplets=0 partition=2 offset=201
+2026-12-11 14:13:52,111 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzMZ4AWXn3qoiLkLLl4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:52,115 INFO STORED comment_id='UgzMZ4AWXn3qoiLkLLl4AaABAg' triplets=0 partition=2 offset=202
+2026-12-11 14:13:52,186 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyxu3DuyXNZLbPzkzB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:52,191 INFO STORED comment_id='Ugyxu3DuyXNZLbPzkzB4AaABAg' triplets=0 partition=2 offset=203
+2026-12-11 14:13:52,216 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw0qjAd6sPFFm8XQt94AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:52,221 INFO STORED comment_id='Ugw0qjAd6sPFFm8XQt94AaABAg' triplets=0 partition=2 offset=204
+2026-12-11 14:13:52,236 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzMxuJryuIbys9QOrB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:52,240 INFO STORED comment_id='UgzMxuJryuIbys9QOrB4AaABAg' triplets=0 partition=2 offset=205
+2026-12-11 14:13:52,263 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwvvW4LqaLKtMBw8Y14AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:52,266 INFO STORED comment_id='UgwvvW4LqaLKtMBw8Y14AaABAg' triplets=0 partition=2 offset=206
+2026-12-11 14:13:52,292 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzgJnX5zl-RJM3kYQZ4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:52,297 INFO STORED comment_id='UgzgJnX5zl-RJM3kYQZ4AaABAg' triplets=0 partition=2 offset=207
+2026-12-11 14:13:52,311 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzi6kvBHqYrSLBoUrp4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:52,315 INFO STORED comment_id='Ugzi6kvBHqYrSLBoUrp4AaABAg' triplets=0 partition=2 offset=208
+2026-12-11 14:13:52,393 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwbvyeiueHYV3K9I6R4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:52,396 INFO STORED comment_id='UgwbvyeiueHYV3K9I6R4AaABAg' triplets=1 partition=2 offset=209
+2026-12-11 14:13:52,478 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzQfZpqt_Mu1t563rR4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:52,481 INFO STORED comment_id='UgzQfZpqt_Mu1t563rR4AaABAg' triplets=0 partition=2 offset=210
+2026-12-11 14:13:52,642 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxDzwkmqYkrJbOhNY54AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:52,646 INFO STORED comment_id='UgxDzwkmqYkrJbOhNY54AaABAg' triplets=4 partition=2 offset=211
+2026-12-11 14:13:52,679 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzinJiicBifEvEk2_N4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:52,682 INFO STORED comment_id='UgzinJiicBifEvEk2_N4AaABAg' triplets=0 partition=2 offset=212
+2026-12-11 14:13:52,743 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwrR8Jr9fw-Obf7scB4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:52,747 INFO STORED comment_id='UgwrR8Jr9fw-Obf7scB4AaABAg' triplets=1 partition=2 offset=213
+2026-12-11 14:13:52,778 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwJAjMBV5dx9jajifx4AaABAg [status:201 duration:0.018s]
+2026-12-11 14:13:52,782 INFO STORED comment_id='UgwJAjMBV5dx9jajifx4AaABAg' triplets=0 partition=2 offset=214
+2026-12-11 14:13:52,816 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx17cbTMjGn9g7nTvx4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:13:52,818 INFO STORED comment_id='Ugx17cbTMjGn9g7nTvx4AaABAg' triplets=0 partition=2 offset=215
+2026-12-11 14:13:52,865 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw82vz70KdrZzZqFvR4AaABAg [status:201 duration:0.012s]
+2026-12-11 14:13:52,869 INFO STORED comment_id='Ugw82vz70KdrZzZqFvR4AaABAg' triplets=0 partition=2 offset=216
+2026-12-11 14:13:52,900 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwAPtW_82dexHfcxOR4AaABAg [status:201 duration:0.015s]
+2026-12-11 14:13:52,904 INFO STORED comment_id='UgwAPtW_82dexHfcxOR4AaABAg' triplets=0 partition=2 offset=217
+2026-12-11 14:13:52,942 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxrfrb2_SFkMQoYOY14AaABAg [status:201 duration:0.012s]
+2026-12-11 14:13:52,947 INFO STORED comment_id='Ugxrfrb2_SFkMQoYOY14AaABAg' triplets=0 partition=2 offset=218
+2026-12-11 14:13:52,964 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgywZYFanJ6_MWRMQrZ4AaABAg [status:201 duration:0.012s]
+2026-12-11 14:13:52,968 INFO STORED comment_id='UgywZYFanJ6_MWRMQrZ4AaABAg' triplets=0 partition=2 offset=219
+2026-12-11 14:13:52,994 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzE0Vp5alNkvJrngbd4AaABAg [status:201 duration:0.016s]
+2026-12-11 14:13:52,998 INFO STORED comment_id='UgzE0Vp5alNkvJrngbd4AaABAg' triplets=0 partition=2 offset=220
+2026-12-11 14:13:53,052 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzNG9blhqHIZEYQ39d4AaABAg [status:201 duration:0.014s]
+2026-12-11 14:13:53,056 INFO STORED comment_id='UgzNG9blhqHIZEYQ39d4AaABAg' triplets=0 partition=2 offset=221
+2026-12-11 14:13:53,193 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzgm3l4S5C_Z4CVTTN4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:53,197 INFO STORED comment_id='Ugzgm3l4S5C_Z4CVTTN4AaABAg' triplets=0 partition=0 offset=173
+2026-12-11 14:13:53,220 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy_wn6K9Plq-1TjxPV4AaABAg [status:200 duration:0.020s]
+2026-12-11 14:13:53,226 INFO STORED comment_id='Ugy_wn6K9Plq-1TjxPV4AaABAg' triplets=0 partition=0 offset=174
+2026-12-11 14:13:53,341 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyv_l2hlH6vdZp9Mzp4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:53,345 INFO STORED comment_id='Ugyv_l2hlH6vdZp9Mzp4AaABAg' triplets=0 partition=0 offset=175
+2026-12-11 14:13:53,386 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy6O646CX-f1PIoHZ54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:53,388 INFO STORED comment_id='Ugy6O646CX-f1PIoHZ54AaABAg' triplets=0 partition=0 offset=176
+2026-12-11 14:13:53,450 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwZlA7uhnvtF08NQ914AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:53,453 INFO STORED comment_id='UgwZlA7uhnvtF08NQ914AaABAg' triplets=1 partition=0 offset=177
+2026-12-11 14:13:53,511 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyp1xI6YOPa_oofJwV4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:53,514 INFO STORED comment_id='Ugyp1xI6YOPa_oofJwV4AaABAg' triplets=0 partition=0 offset=178
+2026-12-11 14:13:53,591 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxQFWHFfBXgzYAxmAJ4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:53,595 INFO STORED comment_id='UgxQFWHFfBXgzYAxmAJ4AaABAg' triplets=0 partition=0 offset=179
+2026-12-11 14:13:53,857 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzRGsvXLA_3aK0ztot4AaABAg [status:200 duration:0.220s]
+2026-12-11 14:13:53,865 INFO STORED comment_id='UgzRGsvXLA_3aK0ztot4AaABAg' triplets=0 partition=0 offset=180
+2026-12-11 14:13:53,889 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgysYyNMEjs-dl3UUv94AaABAg [status:200 duration:0.016s]
+2026-12-11 14:13:53,894 INFO STORED comment_id='UgysYyNMEjs-dl3UUv94AaABAg' triplets=0 partition=0 offset=181
+2026-12-11 14:13:53,915 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx9_fekOGr_u2rTRzB4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:53,919 INFO STORED comment_id='Ugx9_fekOGr_u2rTRzB4AaABAg' triplets=0 partition=0 offset=182
+2026-12-11 14:13:53,940 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy88Kp-DkIyNWkckEJ4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:53,945 INFO STORED comment_id='Ugy88Kp-DkIyNWkckEJ4AaABAg' triplets=0 partition=0 offset=183
+2026-12-11 14:13:53,962 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwR9HtW1tJU-hrFaGl4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:53,966 INFO STORED comment_id='UgwR9HtW1tJU-hrFaGl4AaABAg' triplets=0 partition=0 offset=184
+2026-12-11 14:13:53,982 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyrLVDC9yXpwDQFawd4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:53,986 INFO STORED comment_id='UgyrLVDC9yXpwDQFawd4AaABAg' triplets=0 partition=0 offset=185
+2026-12-11 14:13:54,018 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzFbUDU9OufE0RF16N4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:54,022 INFO STORED comment_id='UgzFbUDU9OufE0RF16N4AaABAg' triplets=0 partition=0 offset=186
+2026-12-11 14:13:54,068 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgziPWvKd0cUk9mlx3p4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:54,071 INFO STORED comment_id='UgziPWvKd0cUk9mlx3p4AaABAg' triplets=0 partition=0 offset=187
+2026-12-11 14:13:54,096 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyM1mkCrPLskw_NkrR4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:54,101 INFO STORED comment_id='UgyM1mkCrPLskw_NkrR4AaABAg' triplets=0 partition=0 offset=188
+2026-12-11 14:13:54,218 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyK4UnsWaglVn0Ygh94AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:54,221 INFO STORED comment_id='UgyK4UnsWaglVn0Ygh94AaABAg' triplets=0 partition=0 offset=189
+2026-12-11 14:13:54,292 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwmQBn8u0Rz6QbpPx94AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:54,296 INFO STORED comment_id='UgwmQBn8u0Rz6QbpPx94AaABAg' triplets=0 partition=0 offset=190
+2026-12-11 14:13:54,325 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwgkf4-WZSQa4T2CwB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:54,328 INFO STORED comment_id='Ugwgkf4-WZSQa4T2CwB4AaABAg' triplets=0 partition=0 offset=191
+2026-12-11 14:13:54,353 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxZJ-xLkL8ZKI6Im5N4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:54,356 INFO STORED comment_id='UgxZJ-xLkL8ZKI6Im5N4AaABAg' triplets=0 partition=0 offset=192
+2026-12-11 14:13:54,384 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxYWrTkttdsn1yIB0t4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:54,389 INFO STORED comment_id='UgxYWrTkttdsn1yIB0t4AaABAg' triplets=0 partition=0 offset=193
+2026-12-11 14:13:54,404 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzjd66lfsItgaevLep4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:54,408 INFO STORED comment_id='Ugzjd66lfsItgaevLep4AaABAg' triplets=0 partition=0 offset=194
+2026-12-11 14:13:54,466 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy4pZ0-63Oe14N660J4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:13:54,471 INFO STORED comment_id='Ugy4pZ0-63Oe14N660J4AaABAg' triplets=0 partition=0 offset=195
+2026-12-11 14:13:54,496 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxi9U4BrbTXDw5s-E54AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:54,499 INFO STORED comment_id='Ugxi9U4BrbTXDw5s-E54AaABAg' triplets=0 partition=0 offset=196
+2026-12-11 14:13:54,524 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxjTNJXnL10ofs-aJZ4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:54,528 INFO STORED comment_id='UgxjTNJXnL10ofs-aJZ4AaABAg' triplets=0 partition=0 offset=197
+2026-12-11 14:13:54,638 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyeEc6AlMNuvsnZ0ZN4AaABAg [status:200 duration:0.017s]
+2026-12-11 14:13:54,641 INFO STORED comment_id='UgyeEc6AlMNuvsnZ0ZN4AaABAg' triplets=2 partition=0 offset=198
+2026-12-11 14:13:54,677 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwCf1jWMECXsAvYeE54AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:54,680 INFO STORED comment_id='UgwCf1jWMECXsAvYeE54AaABAg' triplets=0 partition=0 offset=199
+2026-12-11 14:13:54,700 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw---4mOZHLjwMS-WZ4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:13:54,703 INFO STORED comment_id='Ugw---4mOZHLjwMS-WZ4AaABAg' triplets=0 partition=0 offset=200
+2026-12-11 14:13:54,752 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwp5OBLQaNl1YkrZaN4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:54,757 INFO STORED comment_id='Ugwp5OBLQaNl1YkrZaN4AaABAg' triplets=0 partition=0 offset=201
+2026-12-11 14:13:54,801 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwe-bQ3ezmjh2M1yiV4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:54,807 INFO STORED comment_id='Ugwe-bQ3ezmjh2M1yiV4AaABAg' triplets=0 partition=0 offset=202
+2026-12-11 14:13:54,878 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx1h_qhBYDip1NlT3x4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:54,882 INFO STORED comment_id='Ugx1h_qhBYDip1NlT3x4AaABAg' triplets=0 partition=0 offset=203
+2026-12-11 14:13:54,925 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwVCjGwS4Hcg217zI14AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:54,929 INFO STORED comment_id='UgwVCjGwS4Hcg217zI14AaABAg' triplets=0 partition=0 offset=204
+2026-12-11 14:13:55,039 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgybJeViNUl5AdqVBtx4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:55,043 INFO STORED comment_id='UgybJeViNUl5AdqVBtx4AaABAg' triplets=2 partition=0 offset=205
+2026-12-11 14:13:55,076 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyyNkIPnZ3jojxFmcp4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:55,082 INFO STORED comment_id='UgyyNkIPnZ3jojxFmcp4AaABAg' triplets=0 partition=0 offset=206
+2026-12-11 14:13:55,188 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz-gHb3cNLbWVzxWXZ4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,192 INFO STORED comment_id='Ugz-gHb3cNLbWVzxWXZ4AaABAg' triplets=2 partition=0 offset=207
+2026-12-11 14:13:55,247 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwCpnAmslA19PfzUNh4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:55,251 INFO STORED comment_id='UgwCpnAmslA19PfzUNh4AaABAg' triplets=0 partition=0 offset=208
+2026-12-11 14:13:55,309 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzHAVcsH9kQ-ipivoF4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:55,312 INFO STORED comment_id='UgzHAVcsH9kQ-ipivoF4AaABAg' triplets=0 partition=0 offset=209
+2026-12-11 14:13:55,371 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzLuoCHDonimJM4U4N4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:55,375 INFO STORED comment_id='UgzLuoCHDonimJM4U4N4AaABAg' triplets=0 partition=0 offset=210
+2026-12-11 14:13:55,399 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxHz-NrYB6gl09UGqZ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:55,403 INFO STORED comment_id='UgxHz-NrYB6gl09UGqZ4AaABAg' triplets=0 partition=0 offset=211
+2026-12-11 14:13:55,446 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxPj3QP8HDUIYTWbv54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:55,448 INFO STORED comment_id='UgxPj3QP8HDUIYTWbv54AaABAg' triplets=0 partition=0 offset=212
+2026-12-11 14:13:55,554 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwtZKzRGwutHX328o54AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,557 INFO STORED comment_id='UgwtZKzRGwutHX328o54AaABAg' triplets=0 partition=0 offset=213
+2026-12-11 14:13:55,583 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz44YIU60kSuGT5RKt4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,586 INFO STORED comment_id='Ugz44YIU60kSuGT5RKt4AaABAg' triplets=0 partition=0 offset=214
+2026-12-11 14:13:55,630 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwmKSumsuLT0vr_Xjx4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,634 INFO STORED comment_id='UgwmKSumsuLT0vr_Xjx4AaABAg' triplets=0 partition=0 offset=215
+2026-12-11 14:13:55,675 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugza5gvMqJ60gxZ-btR4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,678 INFO STORED comment_id='Ugza5gvMqJ60gxZ-btR4AaABAg' triplets=0 partition=0 offset=216
+2026-12-11 14:13:55,696 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzBVUkQBLfTKmkNBoJ4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:55,699 INFO STORED comment_id='UgzBVUkQBLfTKmkNBoJ4AaABAg' triplets=0 partition=0 offset=217
+2026-12-11 14:13:55,721 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwqMhRaoKbop5w79kV4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,726 INFO STORED comment_id='UgwqMhRaoKbop5w79kV4AaABAg' triplets=0 partition=0 offset=218
+2026-12-11 14:13:55,753 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzTysnX-Q5Hr2UtTdV4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:55,758 INFO STORED comment_id='UgzTysnX-Q5Hr2UtTdV4AaABAg' triplets=0 partition=0 offset=219
+2026-12-11 14:13:55,780 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgySUUSaHJtjh9Rwf5J4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:55,784 INFO STORED comment_id='UgySUUSaHJtjh9Rwf5J4AaABAg' triplets=0 partition=0 offset=220
+2026-12-11 14:13:55,850 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz9WldDRGIJ-JGNKvp4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:55,853 INFO STORED comment_id='Ugz9WldDRGIJ-JGNKvp4AaABAg' triplets=1 partition=0 offset=221
+2026-12-11 14:13:55,876 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzMn099gCqv0Lm6TuB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:55,879 INFO STORED comment_id='UgzMn099gCqv0Lm6TuB4AaABAg' triplets=0 partition=0 offset=222
+2026-12-11 14:13:55,907 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzTu3nq4kmAeWffOkp4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,910 INFO STORED comment_id='UgzTu3nq4kmAeWffOkp4AaABAg' triplets=0 partition=0 offset=223
+2026-12-11 14:13:55,937 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy64XqPJD3AfBEigW94AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:55,940 INFO STORED comment_id='Ugy64XqPJD3AfBEigW94AaABAg' triplets=0 partition=0 offset=224
+2026-12-11 14:13:55,954 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyCgWdyAjBT4v6Xq6V4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:55,957 INFO STORED comment_id='UgyCgWdyAjBT4v6Xq6V4AaABAg' triplets=0 partition=0 offset=225
+2026-12-11 14:13:55,985 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxupSVlkEUpoOjfB7h4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:55,991 INFO STORED comment_id='UgxupSVlkEUpoOjfB7h4AaABAg' triplets=0 partition=0 offset=226
+2026-12-11 14:13:56,044 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyrg4XN7to50F1EWEt4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:56,047 INFO STORED comment_id='Ugyrg4XN7to50F1EWEt4AaABAg' triplets=0 partition=0 offset=227
+2026-12-11 14:13:56,091 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxPuGTJ2_aGf1F-JYd4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:56,095 INFO STORED comment_id='UgxPuGTJ2_aGf1F-JYd4AaABAg' triplets=0 partition=0 offset=228
+2026-12-11 14:13:56,122 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw8LVXJvuAUhePvcY54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:56,126 INFO STORED comment_id='Ugw8LVXJvuAUhePvcY54AaABAg' triplets=0 partition=0 offset=229
+2026-12-11 14:13:56,204 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyg_tv8GK3wIuBSHUt4AaABAg [status:201 duration:0.014s]
+2026-12-11 14:13:56,207 INFO STORED comment_id='Ugyg_tv8GK3wIuBSHUt4AaABAg' triplets=1 partition=0 offset=230
+2026-12-11 14:13:56,261 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzrwufutW5qUu7_Lv94AaABAg [status:201 duration:0.012s]
+2026-12-11 14:13:56,264 INFO STORED comment_id='UgzrwufutW5qUu7_Lv94AaABAg' triplets=1 partition=0 offset=231
+2026-12-11 14:13:56,323 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxaqtO52SEqvn61ARV4AaABAg [status:201 duration:0.015s]
+2026-12-11 14:13:56,327 INFO STORED comment_id='UgxaqtO52SEqvn61ARV4AaABAg' triplets=0 partition=0 offset=232
+2026-12-11 14:13:56,414 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxagSQhyuiLybfqYT94AaABAg [status:201 duration:0.011s]
+2026-12-11 14:13:56,418 INFO STORED comment_id='UgxagSQhyuiLybfqYT94AaABAg' triplets=0 partition=0 offset=233
+2026-12-11 14:13:56,451 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz8Ye7EOwSDLgRaE8N4AaABAg [status:201 duration:0.015s]
+2026-12-11 14:13:56,456 INFO STORED comment_id='Ugz8Ye7EOwSDLgRaE8N4AaABAg' triplets=0 partition=0 offset=234
+2026-12-11 14:13:56,491 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyNNJlCELhEH692udp4AaABAg [status:201 duration:0.012s]
+2026-12-11 14:13:56,496 INFO STORED comment_id='UgyNNJlCELhEH692udp4AaABAg' triplets=0 partition=0 offset=235
+2026-12-11 14:13:56,521 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz0r7_O6M98wGhhqaF4AaABAg [status:201 duration:0.012s]
+2026-12-11 14:13:56,523 INFO STORED comment_id='Ugz0r7_O6M98wGhhqaF4AaABAg' triplets=0 partition=0 offset=236
+2026-12-11 14:13:56,554 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyszcGyU2IKj5tqnep4AaABAg [status:201 duration:0.014s]
+2026-12-11 14:13:56,558 INFO STORED comment_id='UgyszcGyU2IKj5tqnep4AaABAg' triplets=0 partition=0 offset=237
+2026-12-11 14:13:56,621 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzpf57h1kJGmDHcOd94AaABAg [status:200 duration:0.016s]
+2026-12-11 14:13:56,625 INFO STORED comment_id='Ugzpf57h1kJGmDHcOd94AaABAg' triplets=0 partition=1 offset=159
+2026-12-11 14:13:56,692 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy1Qi_YDhwbp7AA4B54AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:56,696 INFO STORED comment_id='Ugy1Qi_YDhwbp7AA4B54AaABAg' triplets=0 partition=1 offset=160
+2026-12-11 14:13:56,736 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzw3qzw-hVvMXYeshd4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:56,739 INFO STORED comment_id='Ugzw3qzw-hVvMXYeshd4AaABAg' triplets=0 partition=1 offset=161
+2026-12-11 14:13:56,799 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzid9mha25aROOJ0yt4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:56,802 INFO STORED comment_id='Ugzid9mha25aROOJ0yt4AaABAg' triplets=0 partition=1 offset=162
+2026-12-11 14:13:56,858 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxNA0cACpSNXtZ9Jtx4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:56,861 INFO STORED comment_id='UgxNA0cACpSNXtZ9Jtx4AaABAg' triplets=0 partition=1 offset=163
+2026-12-11 14:13:56,904 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzAMAsrB4xiwUJgONJ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:56,908 INFO STORED comment_id='UgzAMAsrB4xiwUJgONJ4AaABAg' triplets=0 partition=1 offset=164
+2026-12-11 14:13:56,954 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxhGbh0ITFU9ZTciaJ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:56,957 INFO STORED comment_id='UgxhGbh0ITFU9ZTciaJ4AaABAg' triplets=0 partition=1 offset=165
+2026-12-11 14:13:57,012 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz1dhut_mNCy8XRpIB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:57,015 INFO STORED comment_id='Ugz1dhut_mNCy8XRpIB4AaABAg' triplets=0 partition=1 offset=166
+2026-12-11 14:13:57,075 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxsFfc2qPDRRQGKbE14AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:57,078 INFO STORED comment_id='UgxsFfc2qPDRRQGKbE14AaABAg' triplets=0 partition=1 offset=167
+2026-12-11 14:13:57,120 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyusWFbnJgoGhZLlFt4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:57,123 INFO STORED comment_id='UgyusWFbnJgoGhZLlFt4AaABAg' triplets=0 partition=1 offset=168
+2026-12-11 14:13:57,226 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz1qSemuyYF_SMcI8h4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:57,231 INFO STORED comment_id='Ugz1qSemuyYF_SMcI8h4AaABAg' triplets=0 partition=1 offset=169
+2026-12-11 14:13:57,260 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgysPO7usZ-2PFWSDcx4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:57,263 INFO STORED comment_id='UgysPO7usZ-2PFWSDcx4AaABAg' triplets=0 partition=1 offset=170
+2026-12-11 14:13:57,277 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwy68RMjszRMVnnn8x4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:57,280 INFO STORED comment_id='Ugwy68RMjszRMVnnn8x4AaABAg' triplets=0 partition=1 offset=171
+2026-12-11 14:13:57,332 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx-Ro1ai0yblZNDbaJ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:57,335 INFO STORED comment_id='Ugx-Ro1ai0yblZNDbaJ4AaABAg' triplets=1 partition=1 offset=172
+2026-12-11 14:13:57,410 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyNY4t9xWp0pTh75jt4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:57,414 INFO STORED comment_id='UgyNY4t9xWp0pTh75jt4AaABAg' triplets=0 partition=1 offset=173
+2026-12-11 14:13:57,506 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwT766KkAKycLBoHI54AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:57,510 INFO STORED comment_id='UgwT766KkAKycLBoHI54AaABAg' triplets=2 partition=1 offset=174
+2026-12-11 14:13:57,531 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzJnyqOyxMIWaIYi2Z4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:57,534 INFO STORED comment_id='UgzJnyqOyxMIWaIYi2Z4AaABAg' triplets=0 partition=1 offset=175
+2026-12-11 14:13:57,561 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwIki3qWQwYYMXttfZ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:57,564 INFO STORED comment_id='UgwIki3qWQwYYMXttfZ4AaABAg' triplets=0 partition=1 offset=176
+2026-12-11 14:13:57,609 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzdmI0imUcpqJ6XIwt4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:57,611 INFO STORED comment_id='UgzdmI0imUcpqJ6XIwt4AaABAg' triplets=0 partition=1 offset=177
+2026-12-11 14:13:57,624 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwL5V0ZwPWWUJTyAMp4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:13:57,627 INFO STORED comment_id='UgwL5V0ZwPWWUJTyAMp4AaABAg' triplets=0 partition=1 offset=178
+2026-12-11 14:13:57,685 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxFygIVYygaoZeUcn94AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:57,688 INFO STORED comment_id='UgxFygIVYygaoZeUcn94AaABAg' triplets=0 partition=1 offset=179
+2026-12-11 14:13:57,734 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwrb0IFcvuGtayVrah4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:57,738 INFO STORED comment_id='Ugwrb0IFcvuGtayVrah4AaABAg' triplets=0 partition=1 offset=180
+2026-12-11 14:13:57,778 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxNWXLGLWWNqMhgIn54AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:57,781 INFO STORED comment_id='UgxNWXLGLWWNqMhgIn54AaABAg' triplets=0 partition=1 offset=181
+2026-12-11 14:13:57,841 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx-NKKwWKBfBWGOEZh4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:57,844 INFO STORED comment_id='Ugx-NKKwWKBfBWGOEZh4AaABAg' triplets=0 partition=1 offset=182
+2026-12-11 14:13:57,917 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwybO80g4JaQ092oTp4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:57,920 INFO STORED comment_id='UgwybO80g4JaQ092oTp4AaABAg' triplets=0 partition=1 offset=183
+2026-12-11 14:13:57,967 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyyvPF-nh4k0A_0M614AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:57,969 INFO STORED comment_id='UgyyvPF-nh4k0A_0M614AaABAg' triplets=0 partition=1 offset=184
+2026-12-11 14:13:58,090 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxDMCl1X6JlRQ2StuN4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:58,094 INFO STORED comment_id='UgxDMCl1X6JlRQ2StuN4AaABAg' triplets=0 partition=1 offset=185
+2026-12-11 14:13:58,132 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw5IIIODhuFliS_wjF4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:58,136 INFO STORED comment_id='Ugw5IIIODhuFliS_wjF4AaABAg' triplets=0 partition=1 offset=186
+2026-12-11 14:13:58,163 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxhu3mvTLjLkjw0Hpd4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:58,166 INFO STORED comment_id='Ugxhu3mvTLjLkjw0Hpd4AaABAg' triplets=0 partition=1 offset=187
+2026-12-11 14:13:58,406 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzsR4SQthSm_BJ3CsV4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:13:58,410 INFO STORED comment_id='UgzsR4SQthSm_BJ3CsV4AaABAg' triplets=7 partition=1 offset=188
+2026-12-11 14:13:58,439 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz7ciP6KLPTU36_8zJ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:58,442 INFO STORED comment_id='Ugz7ciP6KLPTU36_8zJ4AaABAg' triplets=0 partition=1 offset=189
+2026-12-11 14:13:58,486 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxVsv-JESbX578SDmx4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:58,489 INFO STORED comment_id='UgxVsv-JESbX578SDmx4AaABAg' triplets=0 partition=1 offset=190
+2026-12-11 14:13:58,549 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw2OAp6VL2AyeLlaEd4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:58,552 INFO STORED comment_id='Ugw2OAp6VL2AyeLlaEd4AaABAg' triplets=1 partition=1 offset=191
+2026-12-11 14:13:58,592 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyp_c7_Hin2Adz_M2l4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:58,595 INFO STORED comment_id='Ugyp_c7_Hin2Adz_M2l4AaABAg' triplets=0 partition=1 offset=192
+2026-12-11 14:13:58,668 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwIk76aKOuqJcv4Rgh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:58,671 INFO STORED comment_id='UgwIk76aKOuqJcv4Rgh4AaABAg' triplets=0 partition=1 offset=193
+2026-12-11 14:13:58,717 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzsTB9AtIDQ3O84hT54AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:58,721 INFO STORED comment_id='UgzsTB9AtIDQ3O84hT54AaABAg' triplets=0 partition=1 offset=194
+2026-12-11 14:13:58,762 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxCTHcNt8AZAaZsG2l4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:58,765 INFO STORED comment_id='UgxCTHcNt8AZAaZsG2l4AaABAg' triplets=0 partition=1 offset=195
+2026-12-11 14:13:58,839 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzVbnOfowfAVQmVo214AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:58,842 INFO STORED comment_id='UgzVbnOfowfAVQmVo214AaABAg' triplets=0 partition=1 offset=196
+2026-12-11 14:13:58,867 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxuViHITf8Bi9WTc9V4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:58,869 INFO STORED comment_id='UgxuViHITf8Bi9WTc9V4AaABAg' triplets=0 partition=1 offset=197
+2026-12-11 14:13:58,930 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzryfHPQUj2XLz8i1J4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:58,933 INFO STORED comment_id='UgzryfHPQUj2XLz8i1J4AaABAg' triplets=1 partition=1 offset=198
+2026-12-11 14:13:58,993 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwVRb3nH__BoCIH_yJ4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:58,996 INFO STORED comment_id='UgwVRb3nH__BoCIH_yJ4AaABAg' triplets=0 partition=1 offset=199
+2026-12-11 14:13:59,056 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzGvaZFRKVTmvg1HqV4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:59,059 INFO STORED comment_id='UgzGvaZFRKVTmvg1HqV4AaABAg' triplets=0 partition=1 offset=200
+2026-12-11 14:13:59,146 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugys11G68-uVK--dPWd4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:59,148 INFO STORED comment_id='Ugys11G68-uVK--dPWd4AaABAg' triplets=0 partition=1 offset=201
+2026-12-11 14:13:59,165 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgynU2a4yWARpRRdnTR4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:13:59,168 INFO STORED comment_id='UgynU2a4yWARpRRdnTR4AaABAg' triplets=0 partition=1 offset=202
+2026-12-11 14:13:59,190 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxPdJBZY3e2YuU9QJF4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:59,194 INFO STORED comment_id='UgxPdJBZY3e2YuU9QJF4AaABAg' triplets=0 partition=1 offset=203
+2026-12-11 14:13:59,225 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxcPoo-EusCzqlAO8t4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:13:59,229 INFO STORED comment_id='UgxcPoo-EusCzqlAO8t4AaABAg' triplets=0 partition=1 offset=204
+2026-12-11 14:13:59,252 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxSoqiqITrXlD1qmg14AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:59,255 INFO STORED comment_id='UgxSoqiqITrXlD1qmg14AaABAg' triplets=0 partition=1 offset=205
+2026-12-11 14:13:59,269 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzS_zwy2GmKuzlNsvF4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:59,271 INFO STORED comment_id='UgzS_zwy2GmKuzlNsvF4AaABAg' triplets=0 partition=1 offset=206
+2026-12-11 14:13:59,297 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy6RiFruBAoqi0ov3Z4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:59,301 INFO STORED comment_id='Ugy6RiFruBAoqi0ov3Z4AaABAg' triplets=0 partition=1 offset=207
+2026-12-11 14:13:59,329 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwrFYFhgkvQ-0xRZ_p4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:13:59,333 INFO STORED comment_id='UgwrFYFhgkvQ-0xRZ_p4AaABAg' triplets=0 partition=1 offset=208
+2026-12-11 14:13:59,373 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx7f6WnP8FZ5la9SV94AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:59,376 INFO STORED comment_id='Ugx7f6WnP8FZ5la9SV94AaABAg' triplets=0 partition=1 offset=209
+2026-12-11 14:13:59,402 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw3Lp2yV7RgcelmZRV4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:13:59,405 INFO STORED comment_id='Ugw3Lp2yV7RgcelmZRV4AaABAg' triplets=0 partition=1 offset=210
+2026-12-11 14:13:59,450 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyaQ6lqlR5hn71LKkZ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:59,452 INFO STORED comment_id='UgyaQ6lqlR5hn71LKkZ4AaABAg' triplets=0 partition=1 offset=211
+2026-12-11 14:13:59,534 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzxQB_auCN3C-PWP9x4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:59,537 INFO STORED comment_id='UgzxQB_auCN3C-PWP9x4AaABAg' triplets=1 partition=1 offset=212
+2026-12-11 14:13:59,596 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxSyAQHkAXIerDKc5J4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:13:59,600 INFO STORED comment_id='UgxSyAQHkAXIerDKc5J4AaABAg' triplets=1 partition=1 offset=213
+2026-12-11 14:13:59,637 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyQr_H_Re5AhbHZwwl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:13:59,640 INFO STORED comment_id='UgyQr_H_Re5AhbHZwwl4AaABAg' triplets=0 partition=1 offset=214
+2026-12-11 14:13:59,667 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw7B_cwFNXgRq7MtZ94AaABAg [status:200 duration:0.009s]
+2026-12-11 14:13:59,670 INFO STORED comment_id='Ugw7B_cwFNXgRq7MtZ94AaABAg' triplets=0 partition=1 offset=215
+2026-12-11 14:13:59,713 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy98R-kNQCG66O0dW54AaABAg [status:200 duration:0.010s]
+2026-12-11 14:13:59,716 INFO STORED comment_id='Ugy98R-kNQCG66O0dW54AaABAg' triplets=0 partition=1 offset=216
+2026-12-11 14:13:59,743 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwAJ4gfS4NI8p0sxRR4AaABAg [status:201 duration:0.009s]
+2026-12-11 14:13:59,746 INFO STORED comment_id='UgwAJ4gfS4NI8p0sxRR4AaABAg' triplets=0 partition=1 offset=217
+2026-12-11 14:13:59,836 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzKh9d1wKVta6qj4C54AaABAg [status:201 duration:0.010s]
+2026-12-11 14:13:59,840 INFO STORED comment_id='UgzKh9d1wKVta6qj4C54AaABAg' triplets=0 partition=1 offset=218
+2026-12-11 14:13:59,882 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzpFhW_6NI3N2B3ioB4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:13:59,886 INFO STORED comment_id='UgzpFhW_6NI3N2B3ioB4AaABAg' triplets=0 partition=1 offset=219
+2026-12-11 14:13:59,979 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxbQ3OuKbq4mi2tnUJ4AaABAg [status:201 duration:0.014s]
+2026-12-11 14:13:59,982 INFO STORED comment_id='UgxbQ3OuKbq4mi2tnUJ4AaABAg' triplets=0 partition=1 offset=220
+2026-12-11 14:14:00,008 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzPpsu2L1WY3vqVafx4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:00,013 INFO STORED comment_id='UgzPpsu2L1WY3vqVafx4AaABAg' triplets=0 partition=2 offset=222
+2026-12-11 14:14:00,036 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwnJTxoFgFsS1irxkV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:00,040 INFO STORED comment_id='UgwnJTxoFgFsS1irxkV4AaABAg' triplets=0 partition=2 offset=223
+2026-12-11 14:14:00,098 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw3uP1kHlSmHEucAqp4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:00,102 INFO STORED comment_id='Ugw3uP1kHlSmHEucAqp4AaABAg' triplets=0 partition=2 offset=224
+2026-12-11 14:14:00,160 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw_Cl0CEHrklg489el4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:00,163 INFO STORED comment_id='Ugw_Cl0CEHrklg489el4AaABAg' triplets=0 partition=2 offset=225
+2026-12-11 14:14:00,203 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwhzoim-JDAF-IpQ394AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:00,206 INFO STORED comment_id='Ugwhzoim-JDAF-IpQ394AaABAg' triplets=0 partition=2 offset=226
+2026-12-11 14:14:00,285 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyHJPPOuEGNOKIOMT54AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:00,290 INFO STORED comment_id='UgyHJPPOuEGNOKIOMT54AaABAg' triplets=0 partition=2 offset=227
+2026-12-11 14:14:00,316 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzUfAdd5M65OM6VGpl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:00,322 INFO STORED comment_id='UgzUfAdd5M65OM6VGpl4AaABAg' triplets=0 partition=2 offset=228
+2026-12-11 14:14:00,361 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzMYzaJE_aYfpXXhDV4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:00,364 INFO STORED comment_id='UgzMYzaJE_aYfpXXhDV4AaABAg' triplets=0 partition=2 offset=229
+2026-12-11 14:14:00,422 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwtfGmU8l1n3LO1OYJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:00,425 INFO STORED comment_id='UgwtfGmU8l1n3LO1OYJ4AaABAg' triplets=0 partition=2 offset=230
+2026-12-11 14:14:00,486 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxNLMmOph7GkDl7cO94AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:00,490 INFO STORED comment_id='UgxNLMmOph7GkDl7cO94AaABAg' triplets=0 partition=2 offset=231
+2026-12-11 14:14:00,536 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyu0zLdwjAYJOQVWVZ4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:14:00,541 INFO STORED comment_id='Ugyu0zLdwjAYJOQVWVZ4AaABAg' triplets=0 partition=2 offset=232
+2026-12-11 14:14:00,595 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzOtlMeZwdjlXJycS54AaABAg [status:200 duration:0.015s]
+2026-12-11 14:14:00,599 INFO STORED comment_id='UgzOtlMeZwdjlXJycS54AaABAg' triplets=0 partition=2 offset=233
+2026-12-11 14:14:00,618 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw0c_5M-nRrHn0SAJZ4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:14:00,622 INFO STORED comment_id='Ugw0c_5M-nRrHn0SAJZ4AaABAg' triplets=0 partition=2 offset=234
+2026-12-11 14:14:00,641 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzP_7I6FQBT9OOfLfR4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:00,643 INFO STORED comment_id='UgzP_7I6FQBT9OOfLfR4AaABAg' triplets=0 partition=2 offset=235
+2026-12-11 14:14:00,707 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwvOZI0bG6KaAuPelZ4AaABAg [status:200 duration:0.019s]
+2026-12-11 14:14:00,711 INFO STORED comment_id='UgwvOZI0bG6KaAuPelZ4AaABAg' triplets=0 partition=2 offset=236
+2026-12-11 14:14:00,740 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwUpwc_25VfL0Wn_Cd4AaABAg [status:200 duration:0.021s]
+2026-12-11 14:14:00,745 INFO STORED comment_id='UgwUpwc_25VfL0Wn_Cd4AaABAg' triplets=0 partition=2 offset=237
+2026-12-11 14:14:00,762 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyHnFlcCZN5DoopCfZ4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:00,765 INFO STORED comment_id='UgyHnFlcCZN5DoopCfZ4AaABAg' triplets=0 partition=2 offset=238
+2026-12-11 14:14:00,821 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwLQ28bM-ThZsTtZ9Z4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:00,825 INFO STORED comment_id='UgwLQ28bM-ThZsTtZ9Z4AaABAg' triplets=0 partition=2 offset=239
+2026-12-11 14:14:00,850 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwGF2qwoI4D0lWkhT14AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:00,854 INFO STORED comment_id='UgwGF2qwoI4D0lWkhT14AaABAg' triplets=0 partition=2 offset=240
+2026-12-11 14:14:00,867 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzsRwBCUUJZrxZwtkN4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:00,869 INFO STORED comment_id='UgzsRwBCUUJZrxZwtkN4AaABAg' triplets=0 partition=2 offset=241
+2026-12-11 14:14:00,915 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzmUuWsk9ks6z5-XJh4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:00,918 INFO STORED comment_id='UgzmUuWsk9ks6z5-XJh4AaABAg' triplets=0 partition=2 offset=242
+2026-12-11 14:14:00,946 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzjEZPEmqV0yJOPZdt4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:00,951 INFO STORED comment_id='UgzjEZPEmqV0yJOPZdt4AaABAg' triplets=0 partition=2 offset=243
+2026-12-11 14:14:01,024 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzjA_iiq_ZmulyAD_l4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:01,028 INFO STORED comment_id='UgzjA_iiq_ZmulyAD_l4AaABAg' triplets=0 partition=2 offset=244
+2026-12-11 14:14:01,069 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyfGlBdM9cgOi2bjpV4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,071 INFO STORED comment_id='UgyfGlBdM9cgOi2bjpV4AaABAg' triplets=0 partition=2 offset=245
+2026-12-11 14:14:01,114 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwD0htdKt-GFP7fg_N4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,117 INFO STORED comment_id='UgwD0htdKt-GFP7fg_N4AaABAg' triplets=0 partition=2 offset=246
+2026-12-11 14:14:01,224 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwzfmZ_LPoazne7fvd4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:01,228 INFO STORED comment_id='UgwzfmZ_LPoazne7fvd4AaABAg' triplets=0 partition=2 offset=247
+2026-12-11 14:14:01,270 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx6ZYHkehPj-rIoDUx4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,273 INFO STORED comment_id='Ugx6ZYHkehPj-rIoDUx4AaABAg' triplets=0 partition=2 offset=248
+2026-12-11 14:14:01,332 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzGS3u85G1dsDpcepZ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,337 INFO STORED comment_id='UgzGS3u85G1dsDpcepZ4AaABAg' triplets=1 partition=2 offset=249
+2026-12-11 14:14:01,351 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwqm_n8ICXQi1I8stp4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:01,354 INFO STORED comment_id='Ugwqm_n8ICXQi1I8stp4AaABAg' triplets=0 partition=2 offset=250
+2026-12-11 14:14:01,392 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwmxewtBzDxXLnjzAR4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:01,394 INFO STORED comment_id='UgwmxewtBzDxXLnjzAR4AaABAg' triplets=0 partition=2 offset=251
+2026-12-11 14:14:01,407 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyooCom90VTQ6XQlZd4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:01,410 INFO STORED comment_id='UgyooCom90VTQ6XQlZd4AaABAg' triplets=0 partition=2 offset=252
+2026-12-11 14:14:01,500 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzjXxBqztlGDfZb0_V4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,503 INFO STORED comment_id='UgzjXxBqztlGDfZb0_V4AaABAg' triplets=0 partition=2 offset=253
+2026-12-11 14:14:01,517 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw6FhyMry4Fd15PKUZ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,521 INFO STORED comment_id='Ugw6FhyMry4Fd15PKUZ4AaABAg' triplets=0 partition=2 offset=254
+2026-12-11 14:14:01,612 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwyQfVvQPZdTLIw-Pl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,615 INFO STORED comment_id='UgwyQfVvQPZdTLIw-Pl4AaABAg' triplets=0 partition=2 offset=255
+2026-12-11 14:14:01,639 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzodVVcHengBOSmepl4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:01,643 INFO STORED comment_id='UgzodVVcHengBOSmepl4AaABAg' triplets=0 partition=2 offset=256
+2026-12-11 14:14:01,674 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxJqiD2qnPs__65U7N4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:01,677 INFO STORED comment_id='UgxJqiD2qnPs__65U7N4AaABAg' triplets=0 partition=2 offset=257
+2026-12-11 14:14:01,702 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyvcUEy8XFXyhGgp-d4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:01,705 INFO STORED comment_id='UgyvcUEy8XFXyhGgp-d4AaABAg' triplets=0 partition=2 offset=258
+2026-12-11 14:14:01,733 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxm-jm9I_aW3v0uw914AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:01,737 INFO STORED comment_id='Ugxm-jm9I_aW3v0uw914AaABAg' triplets=0 partition=2 offset=259
+2026-12-11 14:14:01,763 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyAQhx2tS8yTTMakjl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,766 INFO STORED comment_id='UgyAQhx2tS8yTTMakjl4AaABAg' triplets=0 partition=2 offset=260
+2026-12-11 14:14:01,810 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzJn1C8qSHUK61AKMt4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,812 INFO STORED comment_id='UgzJn1C8qSHUK61AKMt4AaABAg' triplets=0 partition=2 offset=261
+2026-12-11 14:14:01,826 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx8XtbRCyCC16DFDIt4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:01,831 INFO STORED comment_id='Ugx8XtbRCyCC16DFDIt4AaABAg' triplets=0 partition=2 offset=262
+2026-12-11 14:14:01,888 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzSAaXimpPorI9wZjt4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:01,891 INFO STORED comment_id='UgzSAaXimpPorI9wZjt4AaABAg' triplets=1 partition=2 offset=263
+2026-12-11 14:14:01,951 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyHXl3GC4hqpCssjLV4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:01,954 INFO STORED comment_id='UgyHXl3GC4hqpCssjLV4AaABAg' triplets=1 partition=2 offset=264
+2026-12-11 14:14:01,977 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzceCMpy_HoMR1Ym7p4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:01,979 INFO STORED comment_id='UgzceCMpy_HoMR1Ym7p4AaABAg' triplets=0 partition=2 offset=265
+2026-12-11 14:14:02,042 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwqXtQ5jWxgbJfZAOp4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:02,045 INFO STORED comment_id='UgwqXtQ5jWxgbJfZAOp4AaABAg' triplets=0 partition=2 offset=266
+2026-12-11 14:14:02,087 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzz1bodoxxUNkx285F4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:02,090 INFO STORED comment_id='Ugzz1bodoxxUNkx285F4AaABAg' triplets=1 partition=2 offset=267
+2026-12-11 14:14:02,118 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzOuZJK4_shtCsjvoJ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:02,122 INFO STORED comment_id='UgzOuZJK4_shtCsjvoJ4AaABAg' triplets=0 partition=2 offset=268
+2026-12-11 14:14:02,178 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzM_NWMxQ8EzpELr4t4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:02,180 INFO STORED comment_id='UgzM_NWMxQ8EzpELr4t4AaABAg' triplets=0 partition=2 offset=269
+2026-12-11 14:14:02,195 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzc9lG6Bl0idlcS29B4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:02,199 INFO STORED comment_id='Ugzc9lG6Bl0idlcS29B4AaABAg' triplets=0 partition=2 offset=270
+2026-12-11 14:14:02,228 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/producer-test-003 [status:200 duration:0.015s]
+2026-12-11 14:14:02,231 INFO STORED comment_id='producer-test-003' triplets=0 partition=0 offset=238
+2026-12-11 14:14:02,253 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzQ4R7of8l7G54vzM14AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:02,256 INFO STORED comment_id='UgzQ4R7of8l7G54vzM14AaABAg' triplets=0 partition=0 offset=239
+2026-12-11 14:14:02,377 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyQJun37ojYi2OPncx4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:02,380 INFO STORED comment_id='UgyQJun37ojYi2OPncx4AaABAg' triplets=0 partition=0 offset=240
+2026-12-11 14:14:02,442 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgydAANp8hzkvJYJ7Ix4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:02,445 INFO STORED comment_id='UgydAANp8hzkvJYJ7Ix4AaABAg' triplets=1 partition=0 offset=241
+2026-12-11 14:14:02,471 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzGf1so37vaQOuLfZd4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:02,474 INFO STORED comment_id='UgzGf1so37vaQOuLfZd4AaABAg' triplets=0 partition=0 offset=242
+2026-12-11 14:14:02,516 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwXdsAdPJuZP-4C6_p4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:02,518 INFO STORED comment_id='UgwXdsAdPJuZP-4C6_p4AaABAg' triplets=0 partition=0 offset=243
+2026-12-11 14:14:02,562 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz25LikHoBFvC8viHR4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:02,565 INFO STORED comment_id='Ugz25LikHoBFvC8viHR4AaABAg' triplets=0 partition=0 offset=244
+2026-12-11 14:14:02,641 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxMQkCU1NU0YmF55gt4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:02,644 INFO STORED comment_id='UgxMQkCU1NU0YmF55gt4AaABAg' triplets=0 partition=0 offset=245
+2026-12-11 14:14:02,670 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyLEqAF8k3DoNUAhRN4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:02,673 INFO STORED comment_id='UgyLEqAF8k3DoNUAhRN4AaABAg' triplets=0 partition=0 offset=246
+2026-12-11 14:14:02,733 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz172S_O_HEQ8NcZl54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:02,736 INFO STORED comment_id='Ugz172S_O_HEQ8NcZl54AaABAg' triplets=0 partition=0 offset=247
+2026-12-11 14:14:02,761 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxCg4-KoGOW-ippBKp4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:02,764 INFO STORED comment_id='UgxCg4-KoGOW-ippBKp4AaABAg' triplets=0 partition=0 offset=248
+2026-12-11 14:14:02,808 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgycNxhIS7P3vcfbQwd4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:02,811 INFO STORED comment_id='UgycNxhIS7P3vcfbQwd4AaABAg' triplets=0 partition=0 offset=249
+2026-12-11 14:14:02,886 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyvFF-uowpiALwdjhB4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:02,890 INFO STORED comment_id='UgyvFF-uowpiALwdjhB4AaABAg' triplets=0 partition=0 offset=250
+2026-12-11 14:14:02,919 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxG7FcJlDfapvbua7t4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:02,922 INFO STORED comment_id='UgxG7FcJlDfapvbua7t4AaABAg' triplets=0 partition=0 offset=251
+2026-12-11 14:14:03,023 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwt9q5GbVgw2wkCTdd4AaABAg [status:200 duration:0.018s]
+2026-12-11 14:14:03,025 INFO STORED comment_id='Ugwt9q5GbVgw2wkCTdd4AaABAg' triplets=2 partition=0 offset=252
+2026-12-11 14:14:03,038 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz9_UbhUK8d-Q2ujp54AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:03,041 INFO STORED comment_id='Ugz9_UbhUK8d-Q2ujp54AaABAg' triplets=0 partition=0 offset=253
+2026-12-11 14:14:03,054 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy1AQFv_5G77fna-pJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:03,057 INFO STORED comment_id='Ugy1AQFv_5G77fna-pJ4AaABAg' triplets=0 partition=0 offset=254
+2026-12-11 14:14:03,132 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw6HvtB99c_ObyDBGR4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:03,136 INFO STORED comment_id='Ugw6HvtB99c_ObyDBGR4AaABAg' triplets=0 partition=0 offset=255
+2026-12-11 14:14:03,231 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx6mc0Hw2d_LSpERot4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:14:03,233 INFO STORED comment_id='Ugx6mc0Hw2d_LSpERot4AaABAg' triplets=0 partition=0 offset=256
+2026-12-11 14:14:03,274 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzWEbaQhZyPY9UfksR4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:03,277 INFO STORED comment_id='UgzWEbaQhZyPY9UfksR4AaABAg' triplets=0 partition=0 offset=257
+2026-12-11 14:14:03,300 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyNAEvpmt7zDBxZDJR4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:03,303 INFO STORED comment_id='UgyNAEvpmt7zDBxZDJR4AaABAg' triplets=0 partition=0 offset=258
+2026-12-11 14:14:03,365 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzMX6NWr0NJQ7hN9hl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:03,368 INFO STORED comment_id='UgzMX6NWr0NJQ7hN9hl4AaABAg' triplets=1 partition=0 offset=259
+2026-12-11 14:14:03,391 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgytTAC9z1kiht59p2R4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:03,395 INFO STORED comment_id='UgytTAC9z1kiht59p2R4AaABAg' triplets=0 partition=0 offset=260
+2026-12-11 14:14:03,439 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzBjDCrCmNUgvzQCfV4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:03,442 INFO STORED comment_id='UgzBjDCrCmNUgvzQCfV4AaABAg' triplets=0 partition=0 offset=261
+2026-12-11 14:14:03,470 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwJ2CLoSscUbBAtyPV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:03,473 INFO STORED comment_id='UgwJ2CLoSscUbBAtyPV4AaABAg' triplets=0 partition=0 offset=262
+2026-12-11 14:14:03,502 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgylRvtZdM-HHEiFATp4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:03,504 INFO STORED comment_id='UgylRvtZdM-HHEiFATp4AaABAg' triplets=0 partition=0 offset=263
+2026-12-11 14:14:03,518 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxEdqo6BfySfeTDaip4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:03,521 INFO STORED comment_id='UgxEdqo6BfySfeTDaip4AaABAg' triplets=0 partition=0 offset=264
+2026-12-11 14:14:03,563 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwUFswpy-L_mJb8HtN4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:03,565 INFO STORED comment_id='UgwUFswpy-L_mJb8HtN4AaABAg' triplets=0 partition=0 offset=265
+2026-12-11 14:14:03,594 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwJVCUQVB9ahzcJJp14AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:03,598 INFO STORED comment_id='UgwJVCUQVB9ahzcJJp14AaABAg' triplets=0 partition=0 offset=266
+2026-12-11 14:14:03,657 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyz11gQ8MTK6P2lb7x4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:03,660 INFO STORED comment_id='Ugyz11gQ8MTK6P2lb7x4AaABAg' triplets=1 partition=0 offset=267
+2026-12-11 14:14:03,686 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwUHadvBOwqt17DDSh4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:03,688 INFO STORED comment_id='UgwUHadvBOwqt17DDSh4AaABAg' triplets=0 partition=0 offset=268
+2026-12-11 14:14:03,702 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugznq_1AGgDtriuJFO94AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:03,705 INFO STORED comment_id='Ugznq_1AGgDtriuJFO94AaABAg' triplets=0 partition=0 offset=269
+2026-12-11 14:14:03,733 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgydvDBD5mqpTPA6JU94AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:03,736 INFO STORED comment_id='UgydvDBD5mqpTPA6JU94AaABAg' triplets=0 partition=0 offset=270
+2026-12-11 14:14:03,766 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy-5AOtVnntxO5PHJx4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:03,769 INFO STORED comment_id='Ugy-5AOtVnntxO5PHJx4AaABAg' triplets=0 partition=0 offset=271
+2026-12-11 14:14:03,922 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx5T7WbhANszKIiEJB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:03,925 INFO STORED comment_id='Ugx5T7WbhANszKIiEJB4AaABAg' triplets=0 partition=0 offset=272
+2026-12-11 14:14:03,986 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy7W0s9y2PKFWcpbEd4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:03,989 INFO STORED comment_id='Ugy7W0s9y2PKFWcpbEd4AaABAg' triplets=1 partition=0 offset=273
+2026-12-11 14:14:04,046 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx6eYt2lDOalGDOKjl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:04,050 INFO STORED comment_id='Ugx6eYt2lDOalGDOKjl4AaABAg' triplets=1 partition=0 offset=274
+2026-12-11 14:14:04,094 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwLUVvObk3Z2mnsLZR4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:04,097 INFO STORED comment_id='UgwLUVvObk3Z2mnsLZR4AaABAg' triplets=1 partition=0 offset=275
+2026-12-11 14:14:04,123 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzVLosgPR7fxzEz5il4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:04,125 INFO STORED comment_id='UgzVLosgPR7fxzEz5il4AaABAg' triplets=0 partition=0 offset=276
+2026-12-11 14:14:04,205 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwmm8WS42mv05fTLi54AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:04,208 INFO STORED comment_id='Ugwmm8WS42mv05fTLi54AaABAg' triplets=0 partition=0 offset=277
+2026-12-11 14:14:04,246 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyl_J3UlguQjZNPVv54AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:04,249 INFO STORED comment_id='Ugyl_J3UlguQjZNPVv54AaABAg' triplets=0 partition=0 offset=278
+2026-12-11 14:14:04,277 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzd1fm8cak5sdei1WF4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:04,280 INFO STORED comment_id='Ugzd1fm8cak5sdei1WF4AaABAg' triplets=0 partition=0 offset=279
+2026-12-11 14:14:04,307 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzi8I7T1yyHM2SXkdV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:04,310 INFO STORED comment_id='Ugzi8I7T1yyHM2SXkdV4AaABAg' triplets=0 partition=0 offset=280
+2026-12-11 14:14:04,354 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzejwEdVpO902UYieN4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:04,357 INFO STORED comment_id='UgzejwEdVpO902UYieN4AaABAg' triplets=0 partition=0 offset=281
+2026-12-11 14:14:04,417 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyM-nMV-PHfOSFVb2B4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:04,420 INFO STORED comment_id='UgyM-nMV-PHfOSFVb2B4AaABAg' triplets=1 partition=0 offset=282
+2026-12-11 14:14:04,450 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxZwjhLLEq7a9Mf3Vh4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:04,453 INFO STORED comment_id='UgxZwjhLLEq7a9Mf3Vh4AaABAg' triplets=0 partition=0 offset=283
+2026-12-11 14:14:04,630 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyn1a6y9b9xMgZkgV54AaABAg [status:200 duration:0.017s]
+2026-12-11 14:14:04,633 INFO STORED comment_id='Ugyn1a6y9b9xMgZkgV54AaABAg' triplets=6 partition=0 offset=284
+2026-12-11 14:14:04,648 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwiXRik7Y3BNStqe1J4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:04,651 INFO STORED comment_id='UgwiXRik7Y3BNStqe1J4AaABAg' triplets=0 partition=0 offset=285
+2026-12-11 14:14:04,664 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwQ_cZgehKrJyevS1d4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:04,667 INFO STORED comment_id='UgwQ_cZgehKrJyevS1d4AaABAg' triplets=0 partition=0 offset=286
+2026-12-11 14:14:04,723 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw_CNFj93jeg1y_2iN4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:04,726 INFO STORED comment_id='Ugw_CNFj93jeg1y_2iN4AaABAg' triplets=0 partition=0 offset=287
+2026-12-11 14:14:04,744 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwtNTvaoRhwTqPAH4N4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:04,747 INFO STORED comment_id='UgwtNTvaoRhwTqPAH4N4AaABAg' triplets=0 partition=0 offset=288
+2026-12-11 14:14:04,767 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxW7TLiEgijU2Zjxgh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:04,770 INFO STORED comment_id='UgxW7TLiEgijU2Zjxgh4AaABAg' triplets=0 partition=0 offset=289
+2026-12-11 14:14:04,832 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxKTWLGq3oBKksNrfh4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:04,835 INFO STORED comment_id='UgxKTWLGq3oBKksNrfh4AaABAg' triplets=1 partition=0 offset=290
+2026-12-11 14:14:04,878 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz2XKpVa3NOSTbjeo94AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:04,881 INFO STORED comment_id='Ugz2XKpVa3NOSTbjeo94AaABAg' triplets=0 partition=0 offset=291
+2026-12-11 14:14:04,904 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx2RBq_a1q44DNRBWJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:04,907 INFO STORED comment_id='Ugx2RBq_a1q44DNRBWJ4AaABAg' triplets=0 partition=0 offset=292
+2026-12-11 14:14:05,064 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxuEm6RRPdxek8Qqm14AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:05,066 INFO STORED comment_id='UgxuEm6RRPdxek8Qqm14AaABAg' triplets=0 partition=0 offset=293
+2026-12-11 14:14:05,091 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxTFPQXUFgBYyx4REZ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:05,094 INFO STORED comment_id='UgxTFPQXUFgBYyx4REZ4AaABAg' triplets=0 partition=0 offset=294
+2026-12-11 14:14:05,124 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyG_BsjJTg3ctVd2qh4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:05,126 INFO STORED comment_id='UgyG_BsjJTg3ctVd2qh4AaABAg' triplets=0 partition=0 offset=295
+2026-12-11 14:14:05,173 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx6LMNrf7JVQ4dfPMJ4AaABAg [status:201 duration:0.011s]
+2026-12-11 14:14:05,177 INFO STORED comment_id='Ugx6LMNrf7JVQ4dfPMJ4AaABAg' triplets=0 partition=0 offset=296
+2026-12-11 14:14:05,200 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz7S8Q9HUHuu6X2-8V4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:05,202 INFO STORED comment_id='Ugz7S8Q9HUHuu6X2-8V4AaABAg' triplets=0 partition=0 offset=297
+2026-12-11 14:14:05,243 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzypqaHuKtY9BxjAYZ4AaABAg [status:201 duration:0.009s]
+2026-12-11 14:14:05,246 INFO STORED comment_id='UgzypqaHuKtY9BxjAYZ4AaABAg' triplets=0 partition=0 offset=298
+2026-12-11 14:14:05,390 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw2g7CDRVVtmUUkXxh4AaABAg [status:201 duration:0.015s]
+2026-12-11 14:14:05,393 INFO STORED comment_id='Ugw2g7CDRVVtmUUkXxh4AaABAg' triplets=0 partition=0 offset=299
+2026-12-11 14:14:05,416 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyiYM4T9NFRYNx-DsZ4AaABAg [status:201 duration:0.009s]
+2026-12-11 14:14:05,419 INFO STORED comment_id='UgyiYM4T9NFRYNx-DsZ4AaABAg' triplets=0 partition=0 offset=300
+2026-12-11 14:14:05,476 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxoRj7QPk7NMbN757N4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:05,480 INFO STORED comment_id='UgxoRj7QPk7NMbN757N4AaABAg' triplets=1 partition=0 offset=301
+2026-12-11 14:14:05,539 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzaPTyH5beaFPb2Q6p4AaABAg [status:201 duration:0.008s]
+2026-12-11 14:14:05,541 INFO STORED comment_id='UgzaPTyH5beaFPb2Q6p4AaABAg' triplets=0 partition=0 offset=302
+2026-12-11 14:14:05,603 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxJNF8VQIUu_AMqq_J4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:05,606 INFO STORED comment_id='UgxJNF8VQIUu_AMqq_J4AaABAg' triplets=0 partition=1 offset=221
+2026-12-11 14:14:05,664 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz5845Mb_W5dZPeJAx4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:05,666 INFO STORED comment_id='Ugz5845Mb_W5dZPeJAx4AaABAg' triplets=1 partition=1 offset=222
+2026-12-11 14:14:05,740 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwVHkI-JPZJBHsOkwR4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:05,743 INFO STORED comment_id='UgwVHkI-JPZJBHsOkwR4AaABAg' triplets=0 partition=1 offset=223
+2026-12-11 14:14:05,834 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwnwJTSCi4ZaBfs_uF4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:05,837 INFO STORED comment_id='UgwnwJTSCi4ZaBfs_uF4AaABAg' triplets=0 partition=1 offset=224
+2026-12-11 14:14:05,849 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxaafsecxLm9b7vleB4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:05,852 INFO STORED comment_id='UgxaafsecxLm9b7vleB4AaABAg' triplets=0 partition=1 offset=225
+2026-12-11 14:14:05,960 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxnSTLTVfyw9rw__Nd4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:05,964 INFO STORED comment_id='UgxnSTLTVfyw9rw__Nd4AaABAg' triplets=2 partition=1 offset=226
+2026-12-11 14:14:06,021 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwA5lhz2RLicY4e9IV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,024 INFO STORED comment_id='UgwA5lhz2RLicY4e9IV4AaABAg' triplets=1 partition=1 offset=227
+2026-12-11 14:14:06,064 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyWeswZnVUECwNZIqB4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:06,067 INFO STORED comment_id='UgyWeswZnVUECwNZIqB4AaABAg' triplets=0 partition=1 offset=228
+2026-12-11 14:14:06,145 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxBHkTnKQIPT86N-vJ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,148 INFO STORED comment_id='UgxBHkTnKQIPT86N-vJ4AaABAg' triplets=1 partition=1 offset=229
+2026-12-11 14:14:06,189 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxJL9TiR7MH5Bk7lwh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,192 INFO STORED comment_id='UgxJL9TiR7MH5Bk7lwh4AaABAg' triplets=0 partition=1 offset=230
+2026-12-11 14:14:06,216 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxRrZedt31xEkqsCh54AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:06,218 INFO STORED comment_id='UgxRrZedt31xEkqsCh54AaABAg' triplets=0 partition=1 offset=231
+2026-12-11 14:14:06,279 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxZsZgNVDtJOUdWyZh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,282 INFO STORED comment_id='UgxZsZgNVDtJOUdWyZh4AaABAg' triplets=0 partition=1 offset=232
+2026-12-11 14:14:06,310 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyXstz2W1x9vuMy5Ft4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:06,313 INFO STORED comment_id='UgyXstz2W1x9vuMy5Ft4AaABAg' triplets=0 partition=1 offset=233
+2026-12-11 14:14:06,410 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx8ojqw5htnaAmqZRx4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:06,414 INFO STORED comment_id='Ugx8ojqw5htnaAmqZRx4AaABAg' triplets=2 partition=1 offset=234
+2026-12-11 14:14:06,434 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxn55wwDJcTX6_ceEh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,437 INFO STORED comment_id='Ugxn55wwDJcTX6_ceEh4AaABAg' triplets=0 partition=1 offset=235
+2026-12-11 14:14:06,482 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwGoZ0YiZUoSCUQmcZ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,485 INFO STORED comment_id='UgwGoZ0YiZUoSCUQmcZ4AaABAg' triplets=0 partition=1 offset=236
+2026-12-11 14:14:06,512 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzdEHap_us2bCsQegx4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:06,514 INFO STORED comment_id='UgzdEHap_us2bCsQegx4AaABAg' triplets=0 partition=1 offset=237
+2026-12-11 14:14:06,578 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw9l-yj6OrDbRlQiSB4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:06,580 INFO STORED comment_id='Ugw9l-yj6OrDbRlQiSB4AaABAg' triplets=0 partition=1 offset=238
+2026-12-11 14:14:06,619 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzp9JrFVEkgw1uEzrt4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,623 INFO STORED comment_id='Ugzp9JrFVEkgw1uEzrt4AaABAg' triplets=0 partition=1 offset=239
+2026-12-11 14:14:06,696 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzZ9eyZV5xSS8mHUpR4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:06,698 INFO STORED comment_id='UgzZ9eyZV5xSS8mHUpR4AaABAg' triplets=0 partition=1 offset=240
+2026-12-11 14:14:06,727 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyxsh5cFdXP49ophLF4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,730 INFO STORED comment_id='Ugyxsh5cFdXP49ophLF4AaABAg' triplets=0 partition=1 offset=241
+2026-12-11 14:14:06,755 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzl_FCD-BcWvmglpYF4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:06,758 INFO STORED comment_id='Ugzl_FCD-BcWvmglpYF4AaABAg' triplets=0 partition=1 offset=242
+2026-12-11 14:14:06,788 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw6jbPIqF7Bl4g6jSN4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:06,791 INFO STORED comment_id='Ugw6jbPIqF7Bl4g6jSN4AaABAg' triplets=0 partition=1 offset=243
+2026-12-11 14:14:06,836 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwSu8eSFyGZPZpMdAB4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,839 INFO STORED comment_id='UgwSu8eSFyGZPZpMdAB4AaABAg' triplets=0 partition=1 offset=244
+2026-12-11 14:14:06,882 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxzj104z8fW_T3njbJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:06,885 INFO STORED comment_id='Ugxzj104z8fW_T3njbJ4AaABAg' triplets=0 partition=1 offset=245
+2026-12-11 14:14:06,931 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw5eL_vaGrVKhYOYxN4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:06,934 INFO STORED comment_id='Ugw5eL_vaGrVKhYOYxN4AaABAg' triplets=0 partition=1 offset=246
+2026-12-11 14:14:06,975 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxhAsfC-L7SFyUj4Pt4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:06,978 INFO STORED comment_id='UgxhAsfC-L7SFyUj4Pt4AaABAg' triplets=0 partition=1 offset=247
+2026-12-11 14:14:07,006 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzZioaI_Fs123nIZ0R4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:07,009 INFO STORED comment_id='UgzZioaI_Fs123nIZ0R4AaABAg' triplets=0 partition=1 offset=248
+2026-12-11 14:14:07,057 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwAlKsATu4OxkcSYWt4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:07,061 INFO STORED comment_id='UgwAlKsATu4OxkcSYWt4AaABAg' triplets=0 partition=1 offset=249
+2026-12-11 14:14:07,088 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwrOC1qEJVQWUVb78N4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:07,091 INFO STORED comment_id='UgwrOC1qEJVQWUVb78N4AaABAg' triplets=0 partition=1 offset=250
+2026-12-11 14:14:07,116 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgywHnDXmb3_KuTKl7x4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:07,118 INFO STORED comment_id='UgywHnDXmb3_KuTKl7x4AaABAg' triplets=0 partition=1 offset=251
+2026-12-11 14:14:07,166 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwc11334O6xaA7gXRp4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,169 INFO STORED comment_id='Ugwc11334O6xaA7gXRp4AaABAg' triplets=0 partition=1 offset=252
+2026-12-11 14:14:07,183 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx6u6kUG76CpUCIFHF4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,186 INFO STORED comment_id='Ugx6u6kUG76CpUCIFHF4AaABAg' triplets=0 partition=1 offset=253
+2026-12-11 14:14:07,239 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyK0CbOkKpwfMTslAd4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,242 INFO STORED comment_id='UgyK0CbOkKpwfMTslAd4AaABAg' triplets=1 partition=1 offset=254
+2026-12-11 14:14:07,283 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx5RwOF2BKTllH8_I94AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:07,286 INFO STORED comment_id='Ugx5RwOF2BKTllH8_I94AaABAg' triplets=0 partition=1 offset=255
+2026-12-11 14:14:07,331 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwHa-GQyOfp-y07NcB4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,334 INFO STORED comment_id='UgwHa-GQyOfp-y07NcB4AaABAg' triplets=0 partition=1 offset=256
+2026-12-11 14:14:07,361 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwSOWrzoUKWV18kQ8t4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:07,363 INFO STORED comment_id='UgwSOWrzoUKWV18kQ8t4AaABAg' triplets=0 partition=1 offset=257
+2026-12-11 14:14:07,392 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzLaQtLdTJ-H6S4lkR4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:07,395 INFO STORED comment_id='UgzLaQtLdTJ-H6S4lkR4AaABAg' triplets=0 partition=1 offset=258
+2026-12-11 14:14:07,440 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx2WSaOQ42oJMzDD054AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,442 INFO STORED comment_id='Ugx2WSaOQ42oJMzDD054AaABAg' triplets=0 partition=1 offset=259
+2026-12-11 14:14:07,455 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw01RMR2TNEhisFJnl4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,458 INFO STORED comment_id='Ugw01RMR2TNEhisFJnl4AaABAg' triplets=0 partition=1 offset=260
+2026-12-11 14:14:07,488 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxPahxG4q8_KJXVF9B4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:07,491 INFO STORED comment_id='UgxPahxG4q8_KJXVF9B4AaABAg' triplets=0 partition=1 offset=261
+2026-12-11 14:14:07,504 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzJ9I4du0xmUB-Cw_N4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,507 INFO STORED comment_id='UgzJ9I4du0xmUB-Cw_N4AaABAg' triplets=0 partition=1 offset=262
+2026-12-11 14:14:07,534 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxMbcVPHBRxAYUsKnJ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:07,536 INFO STORED comment_id='UgxMbcVPHBRxAYUsKnJ4AaABAg' triplets=0 partition=1 offset=263
+2026-12-11 14:14:07,582 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyeQxmeo8nm0uwm0hR4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:07,585 INFO STORED comment_id='UgyeQxmeo8nm0uwm0hR4AaABAg' triplets=0 partition=1 offset=264
+2026-12-11 14:14:07,608 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx2-Pvg3eI3pl3_cvV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,610 INFO STORED comment_id='Ugx2-Pvg3eI3pl3_cvV4AaABAg' triplets=0 partition=1 offset=265
+2026-12-11 14:14:07,626 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzc26bQj2FMI4wU2JN4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:07,629 INFO STORED comment_id='Ugzc26bQj2FMI4wU2JN4AaABAg' triplets=0 partition=1 offset=266
+2026-12-11 14:14:07,654 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw_5XHpa9516iyeByl4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:07,656 INFO STORED comment_id='Ugw_5XHpa9516iyeByl4AaABAg' triplets=0 partition=1 offset=267
+2026-12-11 14:14:07,668 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugynn_odqTAY3XgOMCh4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:07,671 INFO STORED comment_id='Ugynn_odqTAY3XgOMCh4AaABAg' triplets=0 partition=1 offset=268
+2026-12-11 14:14:07,717 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzMcMfvs6LAEh1N29Z4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,718 INFO STORED comment_id='UgzMcMfvs6LAEh1N29Z4AaABAg' triplets=0 partition=1 offset=269
+2026-12-11 14:14:07,747 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzNmzCh2k3jgSqOw_Z4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:07,751 INFO STORED comment_id='UgzNmzCh2k3jgSqOw_Z4AaABAg' triplets=0 partition=1 offset=270
+2026-12-11 14:14:07,794 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwFaKSeDQluRmLteht4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,797 INFO STORED comment_id='UgwFaKSeDQluRmLteht4AaABAg' triplets=0 partition=1 offset=271
+2026-12-11 14:14:07,841 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzJrxKzagqdwmLTSg14AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:07,844 INFO STORED comment_id='UgzJrxKzagqdwmLTSg14AaABAg' triplets=0 partition=1 offset=272
+2026-12-11 14:14:07,871 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxC1j-2-iPob1YwIAZ4AaABAg [status:201 duration:0.009s]
+2026-12-11 14:14:07,874 INFO STORED comment_id='UgxC1j-2-iPob1YwIAZ4AaABAg' triplets=0 partition=1 offset=273
+2026-12-11 14:14:07,965 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwnenDoCHtDpCix1rF4AaABAg [status:201 duration:0.008s]
+2026-12-11 14:14:07,967 INFO STORED comment_id='UgwnenDoCHtDpCix1rF4AaABAg' triplets=1 partition=1 offset=274
+2026-12-11 14:14:07,997 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxAOdUR28iXr6su49N4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:07,999 INFO STORED comment_id='UgxAOdUR28iXr6su49N4AaABAg' triplets=0 partition=1 offset=275
+2026-12-11 14:14:08,073 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxygnxFHEcIDTcqAlt4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:08,076 INFO STORED comment_id='UgxygnxFHEcIDTcqAlt4AaABAg' triplets=0 partition=1 offset=276
+2026-12-11 14:14:08,104 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwtNxfKeFcMiFLiXRd4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:08,106 INFO STORED comment_id='UgwtNxfKeFcMiFLiXRd4AaABAg' triplets=0 partition=1 offset=277
+2026-12-11 14:14:08,119 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzQMzT3_YNfT0-Sjxl4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:08,122 INFO STORED comment_id='UgzQMzT3_YNfT0-Sjxl4AaABAg' triplets=0 partition=2 offset=271
+2026-12-11 14:14:08,181 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwGNUmChSx4i_Mn1tJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:08,184 INFO STORED comment_id='UgwGNUmChSx4i_Mn1tJ4AaABAg' triplets=0 partition=2 offset=272
+2026-12-11 14:14:08,227 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy8D2pzZvdfnXzbTsN4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:08,230 INFO STORED comment_id='Ugy8D2pzZvdfnXzbTsN4AaABAg' triplets=0 partition=2 offset=273
+2026-12-11 14:14:08,276 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgztpJrM8PesbNhnZT54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:08,279 INFO STORED comment_id='UgztpJrM8PesbNhnZT54AaABAg' triplets=0 partition=2 offset=274
+2026-12-11 14:14:08,402 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz5yinOPuqKETL0ZRB4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:08,405 INFO STORED comment_id='Ugz5yinOPuqKETL0ZRB4AaABAg' triplets=3 partition=2 offset=275
+2026-12-11 14:14:08,430 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyOT5FFWKvslzOmPox4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:08,432 INFO STORED comment_id='UgyOT5FFWKvslzOmPox4AaABAg' triplets=0 partition=2 offset=276
+2026-12-11 14:14:08,446 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxkCuuSdB6r2iqHME14AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:08,448 INFO STORED comment_id='UgxkCuuSdB6r2iqHME14AaABAg' triplets=0 partition=2 offset=277
+2026-12-11 14:14:08,571 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy-ejxnqoVQDxEb50B4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:08,574 INFO STORED comment_id='Ugy-ejxnqoVQDxEb50B4AaABAg' triplets=0 partition=2 offset=278
+2026-12-11 14:14:08,630 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyLQGsbiVqNVGxHBOp4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:08,633 INFO STORED comment_id='UgyLQGsbiVqNVGxHBOp4AaABAg' triplets=0 partition=2 offset=279
+2026-12-11 14:14:08,694 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxrdV8fxnp2bEBdaR14AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:08,697 INFO STORED comment_id='UgxrdV8fxnp2bEBdaR14AaABAg' triplets=1 partition=2 offset=280
+2026-12-11 14:14:08,746 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzfXo9MINYoaO_qFPB4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:08,748 INFO STORED comment_id='UgzfXo9MINYoaO_qFPB4AaABAg' triplets=0 partition=2 offset=281
+2026-12-11 14:14:08,980 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzn_vlHfIftEMbGdnt4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:08,982 INFO STORED comment_id='Ugzn_vlHfIftEMbGdnt4AaABAg' triplets=4 partition=2 offset=282
+2026-12-11 14:14:09,019 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwi7FTE86GbVrfggmt4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,022 INFO STORED comment_id='Ugwi7FTE86GbVrfggmt4AaABAg' triplets=0 partition=2 offset=283
+2026-12-11 14:14:09,065 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzvcAJ15akvzh_jCpN4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:09,069 INFO STORED comment_id='UgzvcAJ15akvzh_jCpN4AaABAg' triplets=0 partition=2 offset=284
+2026-12-11 14:14:09,098 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzPre5eZ5ni0eQrJSd4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:09,102 INFO STORED comment_id='UgzPre5eZ5ni0eQrJSd4AaABAg' triplets=0 partition=2 offset=285
+2026-12-11 14:14:09,220 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxJIy4i8m7aRiqJzeh4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,223 INFO STORED comment_id='UgxJIy4i8m7aRiqJzeh4AaABAg' triplets=0 partition=2 offset=286
+2026-12-11 14:14:09,239 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxMYTYy0UkoCdx2sip4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:09,241 INFO STORED comment_id='UgxMYTYy0UkoCdx2sip4AaABAg' triplets=0 partition=2 offset=287
+2026-12-11 14:14:09,519 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyR-bdyx63QT5h0HA54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:09,522 INFO STORED comment_id='UgyR-bdyx63QT5h0HA54AaABAg' triplets=2 partition=2 offset=288
+2026-12-11 14:14:09,592 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyfOiUICe7xqoFhBaZ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,595 INFO STORED comment_id='UgyfOiUICe7xqoFhBaZ4AaABAg' triplets=0 partition=2 offset=289
+2026-12-11 14:14:09,639 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx25FQWah4zPVmJkfR4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:09,642 INFO STORED comment_id='Ugx25FQWah4zPVmJkfR4AaABAg' triplets=0 partition=2 offset=290
+2026-12-11 14:14:09,655 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy230-n5cs4Qa3mHmJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,658 INFO STORED comment_id='Ugy230-n5cs4Qa3mHmJ4AaABAg' triplets=0 partition=2 offset=291
+2026-12-11 14:14:09,686 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx5A-kX8TW0wgZ7WEd4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:09,688 INFO STORED comment_id='Ugx5A-kX8TW0wgZ7WEd4AaABAg' triplets=0 partition=2 offset=292
+2026-12-11 14:14:09,700 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzTG4deqTcbGJtKzMx4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,703 INFO STORED comment_id='UgzTG4deqTcbGJtKzMx4AaABAg' triplets=0 partition=2 offset=293
+2026-12-11 14:14:09,765 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy-m1mD559nm1oXTO54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:09,768 INFO STORED comment_id='Ugy-m1mD559nm1oXTO54AaABAg' triplets=1 partition=2 offset=294
+2026-12-11 14:14:09,792 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyjakuB8hPMlXxBL-R4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:09,794 INFO STORED comment_id='UgyjakuB8hPMlXxBL-R4AaABAg' triplets=0 partition=2 offset=295
+2026-12-11 14:14:09,822 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx26-ytJpVFc7DCpix4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:09,825 INFO STORED comment_id='Ugx26-ytJpVFc7DCpix4AaABAg' triplets=0 partition=2 offset=296
+2026-12-11 14:14:09,852 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgznM8XO0CQ5eIezalF4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,855 INFO STORED comment_id='UgznM8XO0CQ5eIezalF4AaABAg' triplets=0 partition=2 offset=297
+2026-12-11 14:14:09,867 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzTlFztpAr9T5-0JBV4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,869 INFO STORED comment_id='UgzTlFztpAr9T5-0JBV4AaABAg' triplets=0 partition=2 offset=298
+2026-12-11 14:14:09,900 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzLjW1EPFNLt9OMu5B4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:09,903 INFO STORED comment_id='UgzLjW1EPFNLt9OMu5B4AaABAg' triplets=0 partition=2 offset=299
+2026-12-11 14:14:09,978 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzxHhNWB3sX2TAO0cR4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:09,980 INFO STORED comment_id='UgzxHhNWB3sX2TAO0cR4AaABAg' triplets=1 partition=2 offset=300
+2026-12-11 14:14:09,992 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxP0P8UBW0iWBp52cl4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:09,995 INFO STORED comment_id='UgxP0P8UBW0iWBp52cl4AaABAg' triplets=0 partition=2 offset=301
+2026-12-11 14:14:10,022 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw2GdV_Cvh9y76VTRN4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,025 INFO STORED comment_id='Ugw2GdV_Cvh9y76VTRN4AaABAg' triplets=0 partition=2 offset=302
+2026-12-11 14:14:10,053 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwai398pgxt9HMAZb14AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:10,056 INFO STORED comment_id='Ugwai398pgxt9HMAZb14AaABAg' triplets=0 partition=2 offset=303
+2026-12-11 14:14:10,125 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxkNzPcBrvXFMX-Juh4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:10,127 INFO STORED comment_id='UgxkNzPcBrvXFMX-Juh4AaABAg' triplets=1 partition=2 offset=304
+2026-12-11 14:14:10,179 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzpReCTXvo_ZluqP7R4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:10,182 INFO STORED comment_id='UgzpReCTXvo_ZluqP7R4AaABAg' triplets=0 partition=2 offset=305
+2026-12-11 14:14:10,223 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz9ukkVggdsHO90cvl4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:10,226 INFO STORED comment_id='Ugz9ukkVggdsHO90cvl4AaABAg' triplets=0 partition=2 offset=306
+2026-12-11 14:14:10,304 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgznIHUfOL_EjsIjMwx4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,307 INFO STORED comment_id='UgznIHUfOL_EjsIjMwx4AaABAg' triplets=0 partition=2 offset=307
+2026-12-11 14:14:10,374 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw0EH34O9U6znXSZYJ4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:10,377 INFO STORED comment_id='Ugw0EH34O9U6znXSZYJ4AaABAg' triplets=0 partition=2 offset=308
+2026-12-11 14:14:10,426 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgylDvZezgEEYZhOCsV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,427 INFO STORED comment_id='UgylDvZezgEEYZhOCsV4AaABAg' triplets=0 partition=2 offset=309
+2026-12-11 14:14:10,440 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxlV5x_AUG5Xm78rJp4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:10,443 INFO STORED comment_id='UgxlV5x_AUG5Xm78rJp4AaABAg' triplets=0 partition=2 offset=310
+2026-12-11 14:14:10,567 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyf3Fja7HXCC-mwQDp4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,570 INFO STORED comment_id='Ugyf3Fja7HXCC-mwQDp4AaABAg' triplets=2 partition=2 offset=311
+2026-12-11 14:14:10,593 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgylP4GWLk9VyBmr3rN4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,596 INFO STORED comment_id='UgylP4GWLk9VyBmr3rN4AaABAg' triplets=0 partition=2 offset=312
+2026-12-11 14:14:10,656 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy_sTpnTeljAT9Yb3Z4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,659 INFO STORED comment_id='Ugy_sTpnTeljAT9Yb3Z4AaABAg' triplets=1 partition=2 offset=313
+2026-12-11 14:14:10,682 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwabFtfVHogP3b9KSB4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:10,685 INFO STORED comment_id='UgwabFtfVHogP3b9KSB4AaABAg' triplets=0 partition=2 offset=314
+2026-12-11 14:14:10,698 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz4-wfg4TBT5ilH5vx4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:10,700 INFO STORED comment_id='Ugz4-wfg4TBT5ilH5vx4AaABAg' triplets=0 partition=2 offset=315
+2026-12-11 14:14:10,763 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyI2DktcmeqOSlhBlB4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,766 INFO STORED comment_id='UgyI2DktcmeqOSlhBlB4AaABAg' triplets=0 partition=2 offset=316
+2026-12-11 14:14:10,779 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwMHn9mV_lpbGSiltZ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:10,781 INFO STORED comment_id='UgwMHn9mV_lpbGSiltZ4AaABAg' triplets=0 partition=2 offset=317
+2026-12-11 14:14:10,804 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgztEd03dr5JZIodbMd4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:10,806 INFO STORED comment_id='UgztEd03dr5JZIodbMd4AaABAg' triplets=0 partition=2 offset=318
+2026-12-11 14:14:10,853 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzRrVUCzGsZh3NlFFZ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:10,856 INFO STORED comment_id='UgzRrVUCzGsZh3NlFFZ4AaABAg' triplets=0 partition=2 offset=319
+2026-12-11 14:14:10,913 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxKmV8lwvMo4eMopwp4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:10,916 INFO STORED comment_id='UgxKmV8lwvMo4eMopwp4AaABAg' triplets=0 partition=2 offset=320
+2026-12-11 14:14:11,118 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwCTguwmglxwyyzqIZ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:11,123 INFO STORED comment_id='UgwCTguwmglxwyyzqIZ4AaABAg' triplets=2 partition=2 offset=321
+2026-12-11 14:14:11,150 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyd3tQMSeEXfiKQvKV4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:11,154 INFO STORED comment_id='Ugyd3tQMSeEXfiKQvKV4AaABAg' triplets=0 partition=2 offset=322
+2026-12-11 14:14:11,188 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxsCGnLViU2IfWnwB94AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:11,191 INFO STORED comment_id='UgxsCGnLViU2IfWnwB94AaABAg' triplets=0 partition=2 offset=323
+2026-12-11 14:14:11,236 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzSkLP41gACGx8qwKl4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:11,238 INFO STORED comment_id='UgzSkLP41gACGx8qwKl4AaABAg' triplets=0 partition=2 offset=324
+2026-12-11 14:14:11,268 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz4dzZu9lDbSrF1ulJ4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:11,270 INFO STORED comment_id='Ugz4dzZu9lDbSrF1ulJ4AaABAg' triplets=0 partition=2 offset=325
+2026-12-11 14:14:11,344 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy-h9Ujkltc7U9I9SB4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:11,346 INFO STORED comment_id='Ugy-h9Ujkltc7U9I9SB4AaABAg' triplets=0 partition=2 offset=326
+2026-12-11 14:14:11,359 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx9WJy4PdeE3rGFyJ54AaABAg [status:201 duration:0.009s]
+2026-12-11 14:14:11,362 INFO STORED comment_id='Ugx9WJy4PdeE3rGFyJ54AaABAg' triplets=0 partition=2 offset=327
+2026-12-11 14:14:11,389 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxWOoVsfU5jFRmqdal4AaABAg [status:201 duration:0.011s]
+2026-12-11 14:14:11,393 INFO STORED comment_id='UgxWOoVsfU5jFRmqdal4AaABAg' triplets=0 partition=2 offset=328
+2026-12-11 14:14:11,419 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxc4rcKX-Hn9RZpKHt4AaABAg [status:201 duration:0.009s]
+2026-12-11 14:14:11,421 INFO STORED comment_id='Ugxc4rcKX-Hn9RZpKHt4AaABAg' triplets=0 partition=2 offset=329
+2026-12-11 14:14:11,466 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzm6k2Jr1N9jn1GT614AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:11,468 INFO STORED comment_id='Ugzm6k2Jr1N9jn1GT614AaABAg' triplets=0 partition=2 offset=330
+2026-12-11 14:14:11,511 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxkZkmL70x4G1N9CEp4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:11,514 INFO STORED comment_id='UgxkZkmL70x4G1N9CEp4AaABAg' triplets=0 partition=0 offset=303
+2026-12-11 14:14:11,588 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwzMihusFEO5HfIbT14AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:11,591 INFO STORED comment_id='UgwzMihusFEO5HfIbT14AaABAg' triplets=0 partition=0 offset=304
+2026-12-11 14:14:11,682 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzhpTfcetYjQ0F6JQ54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:11,685 INFO STORED comment_id='UgzhpTfcetYjQ0F6JQ54AaABAg' triplets=0 partition=0 offset=305
+2026-12-11 14:14:11,712 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwdwJsAg2roi6arR0p4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:11,715 INFO STORED comment_id='UgwdwJsAg2roi6arR0p4AaABAg' triplets=0 partition=0 offset=306
+2026-12-11 14:14:11,804 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx5Ya8DZ9r0OP-f9ph4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:11,807 INFO STORED comment_id='Ugx5Ya8DZ9r0OP-f9ph4AaABAg' triplets=0 partition=0 offset=307
+2026-12-11 14:14:11,912 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwYr17_SZWnn8yaeGt4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:11,917 INFO STORED comment_id='UgwYr17_SZWnn8yaeGt4AaABAg' triplets=0 partition=0 offset=308
+2026-12-11 14:14:11,978 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzno33hLSCjmn7fsp14AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:11,981 INFO STORED comment_id='Ugzno33hLSCjmn7fsp14AaABAg' triplets=1 partition=0 offset=309
+2026-12-11 14:14:12,076 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxLJCHXw4mPH0dJhsp4AaABAg [status:200 duration:0.018s]
+2026-12-11 14:14:12,078 INFO STORED comment_id='UgxLJCHXw4mPH0dJhsp4AaABAg' triplets=2 partition=0 offset=310
+2026-12-11 14:14:12,099 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw0RuBKnuKkoBVJW0p4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:12,101 INFO STORED comment_id='Ugw0RuBKnuKkoBVJW0p4AaABAg' triplets=0 partition=0 offset=311
+2026-12-11 14:14:12,132 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxUKWXEIw8wguoTMYl4AaABAg [status:200 duration:0.015s]
+2026-12-11 14:14:12,136 INFO STORED comment_id='UgxUKWXEIw8wguoTMYl4AaABAg' triplets=0 partition=0 offset=312
+2026-12-11 14:14:12,158 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzNv_zNLxbei8_n7lN4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:14:12,161 INFO STORED comment_id='UgzNv_zNLxbei8_n7lN4AaABAg' triplets=0 partition=0 offset=313
+2026-12-11 14:14:12,238 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz3g3STseA6WwbUXAV4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:12,241 INFO STORED comment_id='Ugz3g3STseA6WwbUXAV4AaABAg' triplets=1 partition=0 offset=314
+2026-12-11 14:14:12,279 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugym_qyivyqskZq1WU54AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:12,282 INFO STORED comment_id='Ugym_qyivyqskZq1WU54AaABAg' triplets=0 partition=0 offset=315
+2026-12-11 14:14:12,330 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx_SxE4GMO1AYRUDtt4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:12,333 INFO STORED comment_id='Ugx_SxE4GMO1AYRUDtt4AaABAg' triplets=0 partition=0 offset=316
+2026-12-11 14:14:12,373 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxIpxMn-ZeVv__gGGh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:12,376 INFO STORED comment_id='UgxIpxMn-ZeVv__gGGh4AaABAg' triplets=0 partition=0 offset=317
+2026-12-11 14:14:12,434 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxccP7VFq0AfkCSUHF4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:12,438 INFO STORED comment_id='UgxccP7VFq0AfkCSUHF4AaABAg' triplets=0 partition=0 offset=318
+2026-12-11 14:14:12,482 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz19GlrOvWtcrbDcIR4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:12,485 INFO STORED comment_id='Ugz19GlrOvWtcrbDcIR4AaABAg' triplets=0 partition=0 offset=319
+2026-12-11 14:14:12,547 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyZkKEfQctxhEZf-BR4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:12,550 INFO STORED comment_id='UgyZkKEfQctxhEZf-BR4AaABAg' triplets=0 partition=0 offset=320
+2026-12-11 14:14:12,639 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgybiK2K5rc3s2Md6_t4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:12,641 INFO STORED comment_id='UgybiK2K5rc3s2Md6_t4AaABAg' triplets=2 partition=0 offset=321
+2026-12-11 14:14:12,715 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz10CyLswlDlX0d10d4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:12,717 INFO STORED comment_id='Ugz10CyLswlDlX0d10d4AaABAg' triplets=0 partition=0 offset=322
+2026-12-11 14:14:12,776 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugysk8SimMLtIiv7epF4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:12,779 INFO STORED comment_id='Ugysk8SimMLtIiv7epF4AaABAg' triplets=0 partition=0 offset=323
+2026-12-11 14:14:12,821 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwV9svExA68ti7lVQx4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:12,823 INFO STORED comment_id='UgwV9svExA68ti7lVQx4AaABAg' triplets=0 partition=0 offset=324
+2026-12-11 14:14:12,984 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw2XwowiIQu_44yQC14AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:12,987 INFO STORED comment_id='Ugw2XwowiIQu_44yQC14AaABAg' triplets=3 partition=0 offset=325
+2026-12-11 14:14:13,027 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxVsdDY8NBMTzdghKV4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:13,030 INFO STORED comment_id='UgxVsdDY8NBMTzdghKV4AaABAg' triplets=0 partition=0 offset=326
+2026-12-11 14:14:13,053 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwOPjBxRVIDGpwn_JB4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:13,056 INFO STORED comment_id='UgwOPjBxRVIDGpwn_JB4AaABAg' triplets=0 partition=0 offset=327
+2026-12-11 14:14:13,070 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzkmoQ1uSgNxpdFCZ54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:13,073 INFO STORED comment_id='UgzkmoQ1uSgNxpdFCZ54AaABAg' triplets=0 partition=0 offset=328
+2026-12-11 14:14:13,118 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz4Ue6g5bnezr3dtsB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:13,120 INFO STORED comment_id='Ugz4Ue6g5bnezr3dtsB4AaABAg' triplets=0 partition=0 offset=329
+2026-12-11 14:14:13,146 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgypgbAGVxzskFFIANx4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:13,148 INFO STORED comment_id='UgypgbAGVxzskFFIANx4AaABAg' triplets=0 partition=0 offset=330
+2026-12-11 14:14:13,241 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz4OhetjKN21d2S68R4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:13,244 INFO STORED comment_id='Ugz4OhetjKN21d2S68R4AaABAg' triplets=0 partition=0 offset=331
+2026-12-11 14:14:13,285 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwzdDVvLzp3jGyfWuh4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:13,287 INFO STORED comment_id='UgwzdDVvLzp3jGyfWuh4AaABAg' triplets=0 partition=0 offset=332
+2026-12-11 14:14:13,300 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwbNW-Ngla3nn39RfZ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:13,303 INFO STORED comment_id='UgwbNW-Ngla3nn39RfZ4AaABAg' triplets=0 partition=0 offset=333
+2026-12-11 14:14:13,332 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz4qwdQ_6N1-zFtg8B4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:13,334 INFO STORED comment_id='Ugz4qwdQ_6N1-zFtg8B4AaABAg' triplets=0 partition=0 offset=334
+2026-12-11 14:14:13,378 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwBrcbBosMv-caxdzZ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:13,381 INFO STORED comment_id='UgwBrcbBosMv-caxdzZ4AaABAg' triplets=0 partition=0 offset=335
+2026-12-11 14:14:13,455 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyu_PIA4H4CEe84rTd4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:13,457 INFO STORED comment_id='Ugyu_PIA4H4CEe84rTd4AaABAg' triplets=0 partition=0 offset=336
+2026-12-11 14:14:13,517 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugznqj8MIbYPWA6dsOt4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:13,519 INFO STORED comment_id='Ugznqj8MIbYPWA6dsOt4AaABAg' triplets=0 partition=0 offset=337
+2026-12-11 14:14:13,562 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgypCN6b27o2El_nTUB4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:13,565 INFO STORED comment_id='UgypCN6b27o2El_nTUB4AaABAg' triplets=0 partition=0 offset=338
+2026-12-11 14:14:13,747 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw9McTcfJa7BwONzxB4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:13,750 INFO STORED comment_id='Ugw9McTcfJa7BwONzxB4AaABAg' triplets=9 partition=0 offset=339
+2026-12-11 14:14:13,766 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyETAu5vFKTvWMCZrR4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:13,769 INFO STORED comment_id='UgyETAu5vFKTvWMCZrR4AaABAg' triplets=0 partition=0 offset=340
+2026-12-11 14:14:13,859 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx7nU18EP7OVLGphil4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:13,861 INFO STORED comment_id='Ugx7nU18EP7OVLGphil4AaABAg' triplets=0 partition=0 offset=341
+2026-12-11 14:14:13,934 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwCtVijzIxDn9M_ch54AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:13,937 INFO STORED comment_id='UgwCtVijzIxDn9M_ch54AaABAg' triplets=0 partition=0 offset=342
+2026-12-11 14:14:13,965 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzItoheBogkFXAIXMp4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:13,966 INFO STORED comment_id='UgzItoheBogkFXAIXMp4AaABAg' triplets=0 partition=0 offset=343
+2026-12-11 14:14:13,979 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzv_HVIZlKrtf6A2N94AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:13,981 INFO STORED comment_id='Ugzv_HVIZlKrtf6A2N94AaABAg' triplets=0 partition=0 offset=344
+2026-12-11 14:14:14,078 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxxnnPByLVcuQm7bfF4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:14,080 INFO STORED comment_id='UgxxnnPByLVcuQm7bfF4AaABAg' triplets=2 partition=0 offset=345
+2026-12-11 14:14:14,104 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxEmgUskVuUjzP55it4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:14,107 INFO STORED comment_id='UgxEmgUskVuUjzP55it4AaABAg' triplets=0 partition=0 offset=346
+2026-12-11 14:14:14,135 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw2ovrm-rVETc4nqCF4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:14,138 INFO STORED comment_id='Ugw2ovrm-rVETc4nqCF4AaABAg' triplets=0 partition=0 offset=347
+2026-12-11 14:14:14,168 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxjyZankL70tvL9WIh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:14,170 INFO STORED comment_id='UgxjyZankL70tvL9WIh4AaABAg' triplets=0 partition=0 offset=348
+2026-12-11 14:14:14,182 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzLacWqnRdUpF4P96B4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:14,185 INFO STORED comment_id='UgzLacWqnRdUpF4P96B4AaABAg' triplets=0 partition=0 offset=349
+2026-12-11 14:14:14,212 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugwvgwpweo94WBcDdz14AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:14,217 INFO STORED comment_id='Ugwvgwpweo94WBcDdz14AaABAg' triplets=0 partition=0 offset=350
+2026-12-11 14:14:14,248 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw2obC86tXVuCArP5N4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:14,251 INFO STORED comment_id='Ugw2obC86tXVuCArP5N4AaABAg' triplets=0 partition=0 offset=351
+2026-12-11 14:14:14,308 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzA9WIvpNpsulxbCSB4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:14,310 INFO STORED comment_id='UgzA9WIvpNpsulxbCSB4AaABAg' triplets=0 partition=0 offset=352
+2026-12-11 14:14:14,336 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyQWUSgIR5fwE9Rt9x4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:14,338 INFO STORED comment_id='UgyQWUSgIR5fwE9Rt9x4AaABAg' triplets=0 partition=0 offset=353
+2026-12-11 14:14:14,384 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz74lz98X9Pj1RF27Z4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:14,386 INFO STORED comment_id='Ugz74lz98X9Pj1RF27Z4AaABAg' triplets=0 partition=0 offset=354
+2026-12-11 14:14:14,448 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyoZ4i4LGd2qyPjkGx4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:14,451 INFO STORED comment_id='UgyoZ4i4LGd2qyPjkGx4AaABAg' triplets=0 partition=0 offset=355
+2026-12-11 14:14:14,508 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzL1d2JQZmr4rypQWd4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:14,510 INFO STORED comment_id='UgzL1d2JQZmr4rypQWd4AaABAg' triplets=1 partition=0 offset=356
+2026-12-11 14:14:14,522 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyNE1cY4-RxnceDVX94AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:14,525 INFO STORED comment_id='UgyNE1cY4-RxnceDVX94AaABAg' triplets=0 partition=0 offset=357
+2026-12-11 14:14:14,555 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgypwbWESdHbyF1Gbcx4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:14,558 INFO STORED comment_id='UgypwbWESdHbyF1Gbcx4AaABAg' triplets=0 partition=0 offset=358
+2026-12-11 14:14:14,585 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzVuGXtho9xFurGiRt4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:14,587 INFO STORED comment_id='UgzVuGXtho9xFurGiRt4AaABAg' triplets=0 partition=0 offset=359
+2026-12-11 14:14:14,632 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwhSNyX5Ktqw2Nr3vd4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:14,635 INFO STORED comment_id='UgwhSNyX5Ktqw2Nr3vd4AaABAg' triplets=0 partition=0 offset=360
+2026-12-11 14:14:14,661 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwPK-JPwBZ1I5SeGwV4AaABAg [status:201 duration:0.008s]
+2026-12-11 14:14:14,664 INFO STORED comment_id='UgwPK-JPwBZ1I5SeGwV4AaABAg' triplets=0 partition=0 offset=361
+2026-12-11 14:14:14,728 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyCOIxKPQbEvR-tClt4AaABAg [status:201 duration:0.009s]
+2026-12-11 14:14:14,730 INFO STORED comment_id='UgyCOIxKPQbEvR-tClt4AaABAg' triplets=2 partition=0 offset=362
+2026-12-11 14:14:14,803 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzQsg8mknTBb9CrAVN4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:14,806 INFO STORED comment_id='UgzQsg8mknTBb9CrAVN4AaABAg' triplets=0 partition=1 offset=278
+2026-12-11 14:14:14,833 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyrWEMeaKGlX9aEfEx4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:14,836 INFO STORED comment_id='UgyrWEMeaKGlX9aEfEx4AaABAg' triplets=0 partition=1 offset=279
+2026-12-11 14:14:14,882 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyEhfYUFJ3NUDmbPmJ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:14,884 INFO STORED comment_id='UgyEhfYUFJ3NUDmbPmJ4AaABAg' triplets=1 partition=1 offset=280
+2026-12-11 14:14:14,941 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxootdsHynw0uND9K14AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:14,943 INFO STORED comment_id='UgxootdsHynw0uND9K14AaABAg' triplets=0 partition=1 offset=281
+2026-12-11 14:14:14,957 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzMpH6QhNai2wkXtCl4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:14,959 INFO STORED comment_id='UgzMpH6QhNai2wkXtCl4AaABAg' triplets=0 partition=1 offset=282
+2026-12-11 14:14:15,003 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwXNpOZt5kGOMf5c_h4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,006 INFO STORED comment_id='UgwXNpOZt5kGOMf5c_h4AaABAg' triplets=0 partition=1 offset=283
+2026-12-11 14:14:15,050 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugys2Xs6zvh1PY5XGvV4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:15,052 INFO STORED comment_id='Ugys2Xs6zvh1PY5XGvV4AaABAg' triplets=0 partition=1 offset=284
+2026-12-11 14:14:15,098 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy0KHTfMoZcObFgEJJ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:15,100 INFO STORED comment_id='Ugy0KHTfMoZcObFgEJJ4AaABAg' triplets=0 partition=1 offset=285
+2026-12-11 14:14:15,160 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxyJgMrUAFZ2bZZJoR4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,162 INFO STORED comment_id='UgxyJgMrUAFZ2bZZJoR4AaABAg' triplets=0 partition=1 offset=286
+2026-12-11 14:14:15,207 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwmK_V5ePrD69ffytt4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,210 INFO STORED comment_id='UgwmK_V5ePrD69ffytt4AaABAg' triplets=0 partition=1 offset=287
+2026-12-11 14:14:15,284 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxGtaDvd0WfT0T-PEt4AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:15,287 INFO STORED comment_id='UgxGtaDvd0WfT0T-PEt4AaABAg' triplets=0 partition=1 offset=288
+2026-12-11 14:14:15,328 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugw90bZmr2TpKhzp4xR4AaABAg [status:200 duration:0.022s]
+2026-12-11 14:14:15,331 INFO STORED comment_id='Ugw90bZmr2TpKhzp4xR4AaABAg' triplets=0 partition=1 offset=289
+2026-12-11 14:14:15,345 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzJ3fWXFMacEpuND554AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,348 INFO STORED comment_id='UgzJ3fWXFMacEpuND554AaABAg' triplets=0 partition=1 offset=290
+2026-12-11 14:14:15,410 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwiQIzucOtjAyPTgS94AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:15,412 INFO STORED comment_id='UgwiQIzucOtjAyPTgS94AaABAg' triplets=1 partition=1 offset=291
+2026-12-11 14:14:15,424 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy3hlYJU--DoskT3lN4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,427 INFO STORED comment_id='Ugy3hlYJU--DoskT3lN4AaABAg' triplets=0 partition=1 offset=292
+2026-12-11 14:14:15,454 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyahlI1TeKuNoCzhpt4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,457 INFO STORED comment_id='UgyahlI1TeKuNoCzhpt4AaABAg' triplets=0 partition=1 offset=293
+2026-12-11 14:14:15,602 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxHfzFF_Jv883YG4yt4AaABAg [status:200 duration:0.016s]
+2026-12-11 14:14:15,605 INFO STORED comment_id='UgxHfzFF_Jv883YG4yt4AaABAg' triplets=2 partition=1 offset=294
+2026-12-11 14:14:15,653 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxg7EB5C2VpaegOfZ54AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:15,657 INFO STORED comment_id='Ugxg7EB5C2VpaegOfZ54AaABAg' triplets=0 partition=1 offset=295
+2026-12-11 14:14:15,702 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwuDqYq0JoN3gG3aBd4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,705 INFO STORED comment_id='UgwuDqYq0JoN3gG3aBd4AaABAg' triplets=0 partition=1 offset=296
+2026-12-11 14:14:15,766 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy1zNgcEYIRF7X9oY54AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:15,768 INFO STORED comment_id='Ugy1zNgcEYIRF7X9oY54AaABAg' triplets=1 partition=1 offset=297
+2026-12-11 14:14:15,793 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxsg_wYoz7U2UL8SB54AaABAg [status:200 duration:0.008s]
+2026-12-11 14:14:15,796 INFO STORED comment_id='Ugxsg_wYoz7U2UL8SB54AaABAg' triplets=0 partition=1 offset=298
+2026-12-11 14:14:15,826 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzUdvLs7FZESoYYwfF4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,829 INFO STORED comment_id='UgzUdvLs7FZESoYYwfF4AaABAg' triplets=0 partition=1 offset=299
+2026-12-11 14:14:15,856 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy2VPnM28QnwLYUOpJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,859 INFO STORED comment_id='Ugy2VPnM28QnwLYUOpJ4AaABAg' triplets=0 partition=1 offset=300
+2026-12-11 14:14:15,871 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyigZST-_eZcSbJTJh4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,873 INFO STORED comment_id='UgyigZST-_eZcSbJTJh4AaABAg' triplets=0 partition=1 offset=301
+2026-12-11 14:14:15,918 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxIyBkt05Alvjg1KlZ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:15,920 INFO STORED comment_id='UgxIyBkt05Alvjg1KlZ4AaABAg' triplets=0 partition=1 offset=302
+2026-12-11 14:14:15,969 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxl8FFG41Mojuvopb54AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:15,973 INFO STORED comment_id='Ugxl8FFG41Mojuvopb54AaABAg' triplets=0 partition=1 offset=303
+2026-12-11 14:14:16,013 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugzc1hbAPzzgBUoJ5c54AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,016 INFO STORED comment_id='Ugzc1hbAPzzgBUoJ5c54AaABAg' triplets=0 partition=1 offset=304
+2026-12-11 14:14:16,045 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugx6yettlVxmLOH8ogR4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,047 INFO STORED comment_id='Ugx6yettlVxmLOH8ogR4AaABAg' triplets=0 partition=1 offset=305
+2026-12-11 14:14:16,095 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyPGQi84va71j7dW9l4AaABAg [status:200 duration:0.012s]
+2026-12-11 14:14:16,098 INFO STORED comment_id='UgyPGQi84va71j7dW9l4AaABAg' triplets=0 partition=1 offset=306
+2026-12-11 14:14:16,156 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyF5ZAP4BFTzDi4ltF4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:16,159 INFO STORED comment_id='UgyF5ZAP4BFTzDi4ltF4AaABAg' triplets=1 partition=1 offset=307
+2026-12-11 14:14:16,187 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxsE7ztNue5k1PkiB14AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:16,190 INFO STORED comment_id='UgxsE7ztNue5k1PkiB14AaABAg' triplets=0 partition=1 offset=308
+2026-12-11 14:14:16,219 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxGcfOlNgABwMQLy7l4AaABAg [status:200 duration:0.013s]
+2026-12-11 14:14:16,223 INFO STORED comment_id='UgxGcfOlNgABwMQLy7l4AaABAg' triplets=0 partition=1 offset=309
+2026-12-11 14:14:16,307 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwOea2HsyvrtLRBXnJ4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:16,311 INFO STORED comment_id='UgwOea2HsyvrtLRBXnJ4AaABAg' triplets=0 partition=1 offset=310
+2026-12-11 14:14:16,337 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxZVrWlzwB61Ou-H554AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,339 INFO STORED comment_id='UgxZVrWlzwB61Ou-H554AaABAg' triplets=0 partition=1 offset=311
+2026-12-11 14:14:16,367 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwCmOkINYAPVUBJLgJ4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,369 INFO STORED comment_id='UgwCmOkINYAPVUBJLgJ4AaABAg' triplets=0 partition=1 offset=312
+2026-12-11 14:14:16,384 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyjZZ0PWso20aPNoGl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:16,387 INFO STORED comment_id='UgyjZZ0PWso20aPNoGl4AaABAg' triplets=0 partition=1 offset=313
+2026-12-11 14:14:16,413 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy4dkI_BrqZBz6v_vV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,415 INFO STORED comment_id='Ugy4dkI_BrqZBz6v_vV4AaABAg' triplets=0 partition=1 offset=314
+2026-12-11 14:14:16,493 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzphNkxY6y5mWVsBiV4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,495 INFO STORED comment_id='UgzphNkxY6y5mWVsBiV4AaABAg' triplets=2 partition=1 offset=315
+2026-12-11 14:14:16,537 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgyfGZx73Ua8Y8g2QYl4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:16,540 INFO STORED comment_id='UgyfGZx73Ua8Y8g2QYl4AaABAg' triplets=0 partition=1 offset=316
+2026-12-11 14:14:16,613 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugy9bqCEnwlorqUwpfB4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,615 INFO STORED comment_id='Ugy9bqCEnwlorqUwpfB4AaABAg' triplets=0 partition=1 offset=317
+2026-12-11 14:14:16,659 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwlstcKKalrs6XaCwJ4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:16,662 INFO STORED comment_id='UgwlstcKKalrs6XaCwJ4AaABAg' triplets=0 partition=1 offset=318
+2026-12-11 14:14:16,705 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwiHHy544mdBoLkGwh4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:16,707 INFO STORED comment_id='UgwiHHy544mdBoLkGwh4AaABAg' triplets=0 partition=1 offset=319
+2026-12-11 14:14:16,736 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugz5RlssRCjijdBUftN4AaABAg [status:200 duration:0.009s]
+2026-12-11 14:14:16,739 INFO STORED comment_id='Ugz5RlssRCjijdBUftN4AaABAg' triplets=0 partition=1 offset=320
+2026-12-11 14:14:16,771 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxVUCzYE1UnBzr0S5J4AaABAg [status:200 duration:0.014s]
+2026-12-11 14:14:16,773 INFO STORED comment_id='UgxVUCzYE1UnBzr0S5J4AaABAg' triplets=0 partition=1 offset=321
+2026-12-11 14:14:16,813 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugyh8LWBp4RJmR4Bjvp4AaABAg [status:200 duration:0.036s]
+2026-12-11 14:14:16,816 INFO STORED comment_id='Ugyh8LWBp4RJmR4Bjvp4AaABAg' triplets=0 partition=1 offset=322
+2026-12-11 14:14:16,831 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwlsZoQ11FDRtw0Tfh4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,833 INFO STORED comment_id='UgwlsZoQ11FDRtw0Tfh4AaABAg' triplets=0 partition=1 offset=323
+2026-12-11 14:14:16,875 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxsZtYQItoqHv2-yD54AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,878 INFO STORED comment_id='UgxsZtYQItoqHv2-yD54AaABAg' triplets=0 partition=1 offset=324
+2026-12-11 14:14:16,922 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgxNCKXyLKXS_En918J4AaABAg [status:200 duration:0.010s]
+2026-12-11 14:14:16,925 INFO STORED comment_id='UgxNCKXyLKXS_En918J4AaABAg' triplets=1 partition=1 offset=325
+2026-12-11 14:14:16,983 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwViZCbCqYqZBvyzId4AaABAg [status:200 duration:0.011s]
+2026-12-11 14:14:16,985 INFO STORED comment_id='UgwViZCbCqYqZBvyzId4AaABAg' triplets=1 partition=1 offset=326
+2026-12-11 14:14:17,046 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzIRyg_s8a6pHf7Eeh4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:17,048 INFO STORED comment_id='UgzIRyg_s8a6pHf7Eeh4AaABAg' triplets=0 partition=1 offset=327
+2026-12-11 14:14:17,059 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzQVALKTAVzpWTTmMd4AaABAg [status:201 duration:0.008s]
+2026-12-11 14:14:17,062 INFO STORED comment_id='UgzQVALKTAVzpWTTmMd4AaABAg' triplets=0 partition=1 offset=328
+2026-12-11 14:14:17,158 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgwO3m-b335sjP2OKFh4AaABAg [status:201 duration:0.011s]
+2026-12-11 14:14:17,161 INFO STORED comment_id='UgwO3m-b335sjP2OKFh4AaABAg' triplets=2 partition=1 offset=329
+2026-12-11 14:14:17,250 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/UgzuZeoS_SLzejW75al4AaABAg [status:201 duration:0.010s]
+2026-12-11 14:14:17,253 INFO STORED comment_id='UgzuZeoS_SLzejW75al4AaABAg' triplets=1 partition=1 offset=330
+2026-12-11 14:14:17,312 INFO PUT http://127.0.0.1:9200/absa-enriched-comments/_doc/Ugxn2irNcHi9FQ7ZJcx4AaABAg [status:201 duration:0.009s]
+2026-12-11 14:14:17,315 INFO STORED comment_id='Ugxn2irNcHi9FQ7ZJcx4AaABAg' triplets=0 partition=1 offset=331
+2026-12-11 14:49:32,105 INFO HEAD http://127.0.0.1:9200/absa-enriched-comments [status:404 duration:0.013s]
+2026-12-11 14:49:32,788 INFO PUT http://127.0.0.1:9200/absa-enriched-comments [status:200 duration:0.681s]
+2026-12-11 14:49:32,812 INFO START topic=enriched-comment group_id=absa-result-group pg=127.0.0.1:5435/absa_gameshow es=http://127.0.0.1:9200 index=absa-enriched-comments
+2026-12-11 14:49:35,914 INFO PARTITIONS_ASSIGNED partitions=[('enriched-comment', 0), ('enriched-comment', 1), ('enriched-comment', 2)]
+2026-12-11 14:49:39,971 INFO STOP_SIGNAL signal=2
+2026-12-11 14:49:40,090 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_refresh [status:200 duration:0.007s]
+2026-12-11 14:49:40,112 INFO POST http://127.0.0.1:9200/absa-enriched-comments/_count [status:200 duration:0.021s]
+2026-12-11 14:49:40,112 INFO RECONCILIATION {"kafka_messages": 0, "postgres_comments": 0, "postgres_aspects": 0, "elasticsearch_comments": 0}
+2026-12-11 14:49:40,113 INFO SUMMARY {"total": 0, "stored": 0, "invalid": 0, "failed": 0}

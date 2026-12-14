@@ -798,8 +798,7 @@ function App() {
             <div>
               <h3>Khám phá bình luận YouTube</h3>
               <p className="table-subtitle">
-                {fmt(comments.total)} bình luận phù hợp · Tìm kiếm trên toàn bộ
-                PostgreSQL
+                {fmt(comments.total)} bình luận phù hợp · {comments.search_backend === "elasticsearch" ? "Elasticsearch Full-text Search" : "PostgreSQL Analytics"}
               </p>
             </div>
             <form
@@ -812,7 +811,7 @@ function App() {
             >
               <Search size={17} />
               <input
-                placeholder="Nội dung, tác giả, video..."
+                placeholder="Từ khóa, tác giả, video ID..."
                 value={searchText}
                 onChange={(e) => setSearchText(e.target.value)}
               />

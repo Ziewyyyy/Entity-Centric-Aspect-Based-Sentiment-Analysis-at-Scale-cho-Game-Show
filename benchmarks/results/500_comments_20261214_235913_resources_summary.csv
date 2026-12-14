@@ -1,0 +1,9 @@
+﻿metric,samples,average,minimum,maximum
+cpu_percent,83,39.005,19.9,84.4
+ram_used_gib,83,14.751,14.612,15.384
+ram_percent,83,93.787,92.9,97.8
+gpu_percent,83,59.651,0.0,86.0
+vram_used_mib,83,2897.94,2843.0,2903.0
+vram_total_mib,83,4096.0,4096.0,4096.0
+vram_percent,83,70.75,69.409,70.874
+gpu_temp_c,83,78.498,63.06,86.0

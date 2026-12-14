@@ -127,6 +127,14 @@ class EnrichedCommentProducer:
         self.publish_message(enriched)
         return enriched
 
+    def publish_confirmed(self, **kwargs):
+        before = self.stats.copy()
+        enriched = self.publish_from_ai_result(**kwargs)
+        pending = self.flush(self.delivery_timeout_ms / 1000 + 5)
+        if pending or self.stats["failed"] != before["failed"] or self.stats["published"] != before["published"] + 1:
+            raise RuntimeError("Kafka delivery not confirmed")
+        return enriched
+
     def flush(self, timeout_seconds: Optional[float] = None) -> int:
         timeout = timeout_seconds or (self.delivery_timeout_ms / 1000 + 5)
         return self._producer.flush(timeout)

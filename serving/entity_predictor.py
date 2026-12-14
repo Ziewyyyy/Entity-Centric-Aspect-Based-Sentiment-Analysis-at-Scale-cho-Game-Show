@@ -197,7 +197,7 @@ class EntityPredictor:
 
         return words, input_ids, word_positions
 
-    def _decode_entities(self, words, predictions):
+    def _decode_entities(self, text, words, predictions):
         entities = []
         current = None
 
@@ -244,7 +244,7 @@ class EntityPredictor:
 
         # Reconstruct text directly from original offsets.
         for entity in entities:
-            entity["text"] = self._last_text[
+            entity["text"] = text[
                 entity["start"]:entity["end"]
             ]
 
@@ -254,8 +254,6 @@ class EntityPredictor:
     def predict(self, text):
         if not isinstance(text, str) or not text.strip():
             raise ValueError("Input text must be a non-empty string")
-
-        self._last_text = text
 
         words, input_ids, word_positions = self._encode_words(text)
 
@@ -280,7 +278,7 @@ class EntityPredictor:
             label_id = int(torch.argmax(logits[position]).item())
             predictions.append(self.id2label[label_id])
 
-        entities = self._decode_entities(words, predictions)
+        entities = self._decode_entities(text, words, predictions)
 
         return {
             "text": text,
