@@ -12,9 +12,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-ENTITY_DIR = ROOT / "data" / "labeled" / "entity"
-RELATION_FILE = ROOT / "data" / "labeled" / "relation_spans.jsonl"
-OUTPUT_DIR = ROOT / "data" / "labeled" / "relation"
+ENTITY_DIR = ROOT / "data/repaired_v4"
+RELATION_FILE = ROOT / "data/labeled/relation_spans.jsonl"
+OUTPUT_DIR = ROOT / "data/repaired_v4/relation"
 
 
 def load_jsonl(path):

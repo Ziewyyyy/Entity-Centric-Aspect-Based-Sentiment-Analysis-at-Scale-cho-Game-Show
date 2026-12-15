@@ -7,7 +7,7 @@ from collections import Counter
 ROOT = Path(__file__).resolve().parents[1]
 
 INPUT = ROOT / "data/labeled/entity_spans.jsonl"
-OUTPUT_DIR = ROOT / "data/labeled/entity"
+OUTPUT_DIR = ROOT / "data/repaired_v4"
 
 TRAIN_RATIO = 0.70
 VAL_RATIO = 0.15

@@ -165,7 +165,67 @@ function FilterSelect({ label, value, onChange, options }) {
     </label>
   );
 }
+
+const COMPARE_ASPECTS = ['VOCAL','DANCE','PERFORMANCE','VISUAL','PERSONALITY','INTERACTION','CONTENT','PRODUCTION','EDITING','GENERAL','POPULARITY','AWARD_RESULT'];
+const pct = (n, d) => d ? Math.round(1000 * Number(n || 0) / d) / 10 : null;
+const showPct = v => v == null ? '—' : `${v}%`;
+function EntityComparison({ options, refreshKey, openCommentDetail }) {
+  const [group, setGroup] = useState('ARTIST');
+  const [a, setA] = useState('');
+  const [b, setB] = useState('');
+  const [video, setVideo] = useState('');
+  const [start, setStart] = useState('');
+  const [end, setEnd] = useState('');
+  const [revision, setRevision] = useState(0);
+  const [result, setResult] = useState(null);
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+  const choices = options.entities.filter(e => e.entity_type === group);
+  useEffect(() => {
+    setResult(null); setError(''); setBusy(false);
+    if (!a || !b || a === b || (start && end && start > end)) return;
+    const controller = new AbortController();
+    const q = new URLSearchParams({entity_a:a, entity_b:b, entity_group:group});
+    if(video) q.set('video_id',video);
+    if(start) q.set('start_date',start);
+    if(end) q.set('end_date',end);
+    setBusy(true);
+    fetch(`${API}/entity-comparison?${q}`, {signal:controller.signal})
+      .then(async r => {const payload = await r.json(); if(!r.ok) throw Error(typeof payload.detail === 'string' ? payload.detail : `HTTP ${r.status}`); return payload;})
+      .then(r => {if(!controller.signal.aborted) setResult(r.entities);})
+      .catch(e => {if(!controller.signal.aborted) setError(e.message);})
+      .finally(() => {if(!controller.signal.aborted) setBusy(false);});
+    return () => controller.abort();
+  }, [a,b,group,video,start,end,revision,refreshKey]);
+  const count = (e,s) => Number(e.sentiments.find(x => x.sentiment === s)?.count || 0);
+  const rate = (e,s) => pct(count(e,s), e.overview.total_aspects);
+  const aspect = (e,k) => e.aspects.find(x => x.name === k) || {};
+  const colors = ['#6366f1','#f59e0b'];
+  const bars = (rows, percent=false, key='name') => <ResponsiveContainer width="100%" height={320}><BarChart data={rows}><CartesianGrid strokeDasharray="3 3"/><XAxis dataKey={key} tick={{fontSize:10}}/><YAxis domain={percent?[0,100]:[0,'auto']} unit={percent?'%':''}/><Tooltip/><Legend/><Bar dataKey="A" name={result[0].name} fill={colors[0]}/><Bar dataKey="B" name={result[1].name} fill={colors[1]}/></BarChart></ResponsiveContainer>;
+  return <section className="compare-page">
+    <header className="page-header"><div><p className="eyebrow">ENTITY ANALYTICS</p><h1>So sánh hai Entity</h1><p className="subtitle">So sánh đánh giá ABSA từ PostgreSQL</p></div><button className="refresh-btn" onClick={()=>setRevision(v=>v+1)} disabled={busy}><RefreshCw size={17}/> Làm mới</button></header>
+    <section className="filter-card"><div className="filter-grid">
+      <label className="filter-field">Nhóm thực thể<select value={group} onChange={e=>{setGroup(e.target.value);setA('');setB('');}}>{ENTITY_GROUPS.filter(x=>x.value!=='UNKNOWN').map(x=><option key={x.value} value={x.value}>{x.label}</option>)}</select></label>
+      {[[a,setA,b,'Entity A'],[b,setB,a,'Entity B']].map(([value,set,other,label])=><label className="filter-field" key={label}>{label}<select value={value} onChange={e=>set(e.target.value)}><option value="">Chọn thực thể</option>{choices.map(x=><option key={x.value} value={x.value} disabled={x.value===other}>{x.label} ({x.count})</option>)}</select></label>)}
+      <FilterSelect label="Video" value={video} onChange={setVideo} options={options.videos}/>
+      <label className="filter-field">Từ ngày<input type="date" value={start} max={end||undefined} onChange={e=>setStart(e.target.value)}/></label>
+      <label className="filter-field">Đến ngày<input type="date" value={end} min={start||undefined} onChange={e=>setEnd(e.target.value)}/></label>
+    </div></section>
+    {error && <div className="error-message">{error}</div>}
+    {busy && <Empty>Đang tải dữ liệu...</Empty>}
+    {!result && !busy && !error && <Empty>Chọn hai thực thể cùng loại và khoảng thời gian hợp lệ.</Empty>}
+    {result && <>
+      <div className="compare-metric-grid">{result.map((e,i)=><article className="compare-metric-card" key={e.name} style={{borderTop:`4px solid ${colors[i]}`}}><h2>{e.name}</h2><div className="compare-metrics">{[['Bình luận có ABSA',fmt(e.overview.total_comments)],['ABSA Triplets',fmt(e.overview.total_aspects)],['Tích cực',showPct(rate(e,'POS'))],['Tiêu cực',showPct(rate(e,'NEG'))],['Trung lập',showPct(rate(e,'NEU'))]].map(([label,value])=><div key={label}><small>{label}</small><strong>{value}</strong></div>)}</div>{!e.overview.total_aspects && <p className="subtitle">Chưa có đánh giá trong bộ lọc này.</p>}</article>)}</div>
+      <div className="charts-grid"><ChartCard title="Phân bố cảm xúc (%)" hint="Tỷ lệ trên tổng ABSA triplets">{bars(['POS','NEU','NEG'].map(s=>({name:s,A:rate(result[0],s),B:rate(result[1],s)})),true)}</ChartCard><ChartCard title="Số lượt đánh giá theo cảm xúc">{bars(['POS','NEU','NEG'].map(s=>({name:s,A:count(result[0],s),B:count(result[1],s)})))}</ChartCard></div>
+      <ChartCard title="So sánh 12 khía cạnh" hint="Tỷ lệ tích cực; dấu — nghĩa là không có dữ liệu"><div className="table-scroll"><table><thead><tr><th>Aspect</th>{result.map(e=><th key={e.name}>{e.name} · POS / NEG / NEU</th>)}<th>Chênh lệch POS (A − B)</th></tr></thead><tbody>{COMPARE_ASPECTS.map(k=>{const x=result.map(e=>aspect(e,k));const r=x.map(v=>pct(v.POS,v.total));return <tr key={k}><td>{k}</td>{x.map((v,i)=><td key={i}>{fmt(v.POS)} / {fmt(v.NEG)} / {fmt(v.NEU)} · {showPct(r[i])}</td>)}<td>{r.some(v=>v==null)?'—':`${(r[0]-r[1]).toFixed(1)} điểm %`}</td></tr>;})}</tbody></table></div></ChartCard>
+      <ChartCard title="Xu hướng tỷ lệ tích cực theo ngày"><ResponsiveContainer width="100%" height={300}><LineChart data={[...new Set(result.flatMap(e=>e.timeline.map(t=>t.date)))].sort().map(date=>{const values=result.map(e=>e.timeline.find(t=>t.date===date));return {date,A:values[0]?pct(values[0].POS,Number(values[0].POS)+Number(values[0].NEG)+Number(values[0].NEU)):null,B:values[1]?pct(values[1].POS,Number(values[1].POS)+Number(values[1].NEG)+Number(values[1].NEU)):null};})}><CartesianGrid strokeDasharray="3 3"/><XAxis dataKey="date" tickFormatter={dateLabel}/><YAxis domain={[0,100]} unit="%"/><Tooltip/><Legend/><Line dataKey="A" name={result[0].name} stroke={colors[0]}/><Line dataKey="B" name={result[1].name} stroke={colors[1]}/></LineChart></ResponsiveContainer></ChartCard>
+      <div className="charts-grid">{result.map(e=><ChartCard key={e.name} title={`Bình luận gần nhất · ${e.name}`}>{e.comments.length?e.comments.map(c=><div className="compare-comment" key={c.comment_id}><small>{c.author||'Không rõ'}</small><p>{c.raw_text||c.cleaned_text}</p><button className="detail-btn" onClick={()=>openCommentDetail(c.comment_id)}>Chi tiết AI</button></div>):<Empty/>}</ChartCard>)}</div>
+    </>}
+  </section>;
+}
+
 function App() {
+  const [activeTab, setActiveTab] = useState("dashboard");
   const [videoUrl, setVideoUrl] = useState("");
   const [backfill, setBackfill] = useState(100);
   const [crawler, setCrawler] = useState({ running: false, log_tail: "" });
@@ -416,15 +476,15 @@ function App() {
           <Activity size={25} />
           <span>GameShow ABSA</span>
         </div>
-        <div className="nav-item active">
-          <Layers size={19} />
-          <span>Dashboard</span>
-        </div>
+        <button className={`nav-item ${activeTab === 'dashboard' ? 'active' : ''}`} onClick={()=>setActiveTab('dashboard')}><Layers size={19}/> Dashboard</button>
+        <button className={`nav-item ${activeTab === 'compare' ? 'active' : ''}`} onClick={()=>setActiveTab('compare')}><Users size={19}/> So sánh Entity</button>
         <div className="sidebar-bottom">
           Entity-Centric ABSA<small>Big Data Analytics Platform</small>
         </div>
       </aside>
       <main className="main-content">
+        {activeTab === 'compare' && <EntityComparison options={options} refreshKey={refreshKey} openCommentDetail={openCommentDetail}/>}
+        <div hidden={activeTab !== 'dashboard'}>
         <header className="page-header">
           <div>
             <p className="eyebrow">ANALYTICS OVERVIEW</p>
@@ -892,6 +952,7 @@ function App() {
             </div>
           </div>
         </section>
+        </div>
         {(detailLoading || detailError || selectedComment) && (
           <div
             className="modal-backdrop"

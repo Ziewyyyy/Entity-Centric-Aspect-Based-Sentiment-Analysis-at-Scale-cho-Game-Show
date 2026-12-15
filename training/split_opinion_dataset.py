@@ -1,9 +1,11 @@
 import json
 from pathlib import Path
 
-ENTITY_DIR = Path("data/labeled/entity")
-OPINION_FILE = Path("data/labeled/opinion_spans.jsonl")
-OUTPUT_DIR = Path("data/labeled/opinion")
+ROOT = Path(__file__).resolve().parents[1]
+
+ENTITY_DIR = ROOT / "data/repaired_v4"
+OPINION_FILE = ROOT / "data/labeled/opinion_spans.jsonl"
+OUTPUT_DIR = ROOT / "data/repaired_v4/opinion"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 

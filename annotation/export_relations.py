@@ -1,17 +1,3 @@
-"""Xuất quan hệ HAS_OPINION (Entity -> Opinion) từ Label Studio.
-
-Cách chạy (từ thư mục gốc project):
-    python annotation/export_relations.py
-    python annotation/export_relations.py --input data/labeled/label_studio_export.json
-
-Mỗi dòng JSONL là một comment:
-{
-  "comment_id": "...", "video_id": "...", "video_type": "...", "text": "...",
-  "entities":  [{"text", "start", "end", "type"}],     # sắp xếp theo vị trí
-  "opinions":  [{"text", "start", "end"}],             # sắp xếp theo vị trí
-  "relations": [{"entity": i, "opinion": j}]           # chỉ số trong 2 danh sách trên
-}
-"""
 
 import argparse
 import json
@@ -20,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DEFAULT_INPUT = ROOT / "data" / "labeled" / "label_studio_export_merged.json"
+DEFAULT_INPUT = ROOT / "data" / "labeled" / "label_studio_export.json"
 OUTPUT_PATH = ROOT / "data" / "labeled" / "relation_spans.jsonl"
 
 ENTITY_TYPES = {"ARTIST", "TEAM", "PERFORMANCE", "SHOW"}

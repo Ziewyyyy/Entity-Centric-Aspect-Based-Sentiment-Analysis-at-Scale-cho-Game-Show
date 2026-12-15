@@ -16,7 +16,8 @@
         "ne ghíp",
         "Negav",
         "An",
-        "NEGIV"
+        "NEGIV",
+        "Đặng Thành An"
       ]
     },
     {
@@ -62,7 +63,7 @@
         "HURRYKNG",
         "HurryKng",
         "Hurry",
-        "Hưng"
+        "phạm bảo khang"  
       ]
     },
     {
@@ -123,7 +124,8 @@
         "hieu",
         "HTH",
         "Hiếuu",
-        "đội trưởng Trần"
+        "đội trưởng Trần",
+        "Trần Minh Hiếu"
       ]
     },
     {
@@ -205,7 +207,8 @@
       "canonical_name": "Pháp Kiều",
       "aliases": [
         "Pháp Kiều",
-        "Kiều"
+        "Kiều",
+        "PHAPKIEU"
       ]
     },
     {
@@ -252,6 +255,20 @@
         "Team Ngáo Ngơ",
         "boyband toàn cầu",
         "Team HIEUTHUHAI"
+      ]
+    },
+    {
+      "canonical_name": "Team Kiều tài năng",
+      "aliases": [
+        "Team Kiều tài năng",
+        "team Kiều Tài Nang"
+      ]
+    },
+    {
+      "canonical_name": "Team Hurrykng",
+      "aliases": [
+        "Team Hurrykng",
+        "Team Hurrykngggggggggg"
       ]
     },
     {
@@ -494,7 +511,8 @@
     {
       "canonical_name": "Kim phút kim giờ",
       "aliases": [
-        "Kim phut kim gio"
+        "Kim phut kim gio",
+        "KPKG"
       ]
     },
     {
@@ -988,7 +1006,8 @@
         "Anh Trai Say Hi mùa 1",
         "Season 1",
         "Mua 1",
-        "Anh trai say hi first"
+        "Anh trai say hi first",
+        "mùa đầu"
       ]
     },
     {

@@ -84,7 +84,7 @@ def main():
     tasks = json.loads(args.input.read_text(encoding="utf-8"))
     root = args.root
 
-    split_dir = root / "data/labeled/entity"
+    split_dir = root / "data/repaired_v4"
     existing = {}
 
     # 1. Reuse Entity splits when available.
@@ -254,7 +254,7 @@ def main():
     print("[OK] No cross-split duplicate texts.")
 
     # 5. Save JSONL.
-    target = root / "data/labeled/aspect"
+    target = root / "data/repaired_v4/aspect"
     target.mkdir(parents=True, exist_ok=True)
 
     print("\n===== DATASET SUMMARY =====")

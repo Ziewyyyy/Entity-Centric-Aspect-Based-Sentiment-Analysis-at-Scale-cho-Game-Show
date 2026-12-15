@@ -24,8 +24,8 @@ from collections import Counter, defaultdict
 ROOT = Path(__file__).resolve().parents[1]
 
 INPUT_FILE = ROOT / "data/labeled/sentiment_spans.jsonl"
-REFERENCE_DIR = ROOT / "data/labeled/opinion"
-OUTPUT_DIR = ROOT / "data/labeled/sentiment"
+REFERENCE_DIR = ROOT / "data/repaired_v4/opinion"
+OUTPUT_DIR = ROOT / "data/repaired_v4/sentiment"
 ANALYSIS_DIR = ROOT / "data/analysis/sentiment"
 
 SPLITS = ("train", "val", "test")

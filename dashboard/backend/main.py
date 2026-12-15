@@ -683,3 +683,25 @@ def stop_pipeline(request: Request):
             proc.terminate()
             stopped.append(name)
     return {'stopped': stopped, 'message': 'Đã gửi yêu cầu dừng các tiến trình pipeline'}
+
+
+@app.get('/api/dashboard/entity-comparison')
+def entity_comparison(entity_a: str, entity_b: str, entity_group: str,
+                      video_id: str | None = None, start_date: date | None = None,
+                      end_date: date | None = None):
+    if entity_a == entity_b or entity_group not in GROUPS.values():
+        raise HTTPException(422, 'Choose two different entities of the same type')
+    if start_date and end_date and start_date > end_date:
+        raise HTTPException(422, 'Invalid date range')
+    _, catalog = dictionary_data()
+    names = {r['value'] for r in catalog if r['entity_type'] == entity_group}
+    if not {entity_a, entity_b} <= names:
+        raise HTTPException(422, 'Unknown entity in selected group')
+    result = []
+    for name in (entity_a, entity_b):
+        f = Filters(entity=name, entity_group=entity_group, video_id=video_id,
+                    start_date=start_date, end_date=end_date)
+        result.append({'name': name, 'overview': overview(f), 'sentiments': sentiments(f),
+                       'aspects': aspect_sentiments(f), 'timeline': sentiment_timeline(f),
+                       'comments': comments_page(f, 5, 0)['items']})
+    return {'entities': result}
