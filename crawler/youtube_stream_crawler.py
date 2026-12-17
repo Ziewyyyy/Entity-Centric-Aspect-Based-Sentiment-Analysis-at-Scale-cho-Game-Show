@@ -16,6 +16,8 @@ import os
 import signal
 import sys
 import threading
+import time
+import httplib2
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -31,7 +33,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LOGGER = logging.getLogger("youtube-stream")
 
 MIN_TIME = datetime.min.replace(tzinfo=timezone.utc)
-LOOKBACK = timedelta(minutes=2)   # re-check a small window: late-surfacing comments
+LOOKBACK = timedelta(hours=24)   # catch comments that become visible after moderation delay
 MAX_SEEN = 2000                   # comment_ids remembered per video
 MAX_PAGES = 100                    # safety cap per poll
 QUOTA_BACKOFF_SECONDS = 600
@@ -77,13 +79,23 @@ def load_video_config(path):
     return {v["video_id"].strip(): v for v in config.get("videos", [])}
 
 
-def get_video_info(youtube, video_id):
-    response = youtube.videos().list(part="snippet", id=video_id).execute()
-    items = response.get("items", [])
-    if not items:
-        raise ValueError(f"Video not found: {video_id}")
-    snippet = items[0]["snippet"]
-    return {"video_title": snippet["title"], "channel_title": snippet["channelTitle"]}
+def get_video_info(youtube, video_id, max_retries=4):
+    """Fetch video metadata with bounded retries for transient network timeouts."""
+    for attempt in range(max_retries):
+        try:
+            LOGGER.info("VIDEO_INFO_REQUEST video=%s attempt=%s/%s", video_id, attempt + 1, max_retries)
+            response = youtube.videos().list(part="snippet", id=video_id).execute(num_retries=1)
+            items = response.get("items", [])
+            if not items:
+                raise ValueError(f"Video not found: {video_id}")
+            snippet = items[0]["snippet"]
+            LOGGER.info("VIDEO_INFO_OK video=%s", video_id)
+            return {"video_title": snippet["title"], "channel_title": snippet["channelTitle"]}
+        except (TimeoutError, OSError, httplib2.HttpLib2Error) as error:
+            LOGGER.warning("VIDEO_INFO_RETRY video=%s attempt=%s error=%s", video_id, attempt + 1, error)
+            if attempt == max_retries - 1:
+                raise
+            time.sleep(2 ** attempt)
 
 
 def build_record(top_comment, video_id, info, meta):
@@ -117,8 +129,9 @@ def fetch_new(youtube, video_id, cutoff, seen, limit=None, order="time"):
     is not chronological. Relevance backfill therefore scans pages until limit.
     """
     found = []
+    found_ids = set()
     page_token = None
-    for _ in range(MAX_PAGES):
+    for page in range(1, MAX_PAGES + 1):
         params = {
             "part": "snippet",
             "videoId": video_id,
@@ -128,21 +141,48 @@ def fetch_new(youtube, video_id, cutoff, seen, limit=None, order="time"):
         }
         if page_token:
             params["pageToken"] = page_token
-        response = youtube.commentThreads().list(**params).execute()
-
-        reached_old = False
-        for item in response.get("items", []):
-            top = item["snippet"]["topLevelComment"]
-            if order == "time" and parse_time(top["snippet"]["publishedAt"]) < cutoff:
-                reached_old = True
-                break
-            if top["id"] not in seen:
-                found.append(top)
-                if limit and len(found) >= limit:
-                    return found
-
+        LOGGER.info("COMMENTS_PAGE_REQUEST video=%s order=%s page=%s", video_id, order, page)
+        response = youtube.commentThreads().list(**params).execute(num_retries=2)
+        items = response.get("items", [])
         page_token = response.get("nextPageToken")
-        if reached_old or not page_token:
+        timestamps = []
+        old_count = seen_count = new_count = 0
+        limit_reached = False
+
+        # Inspect the whole returned page instead of stopping at its first old
+        # comment. This avoids missing an eligible item later in a mixed page.
+        for item in items:
+            top = item["snippet"]["topLevelComment"]
+            timestamp = parse_time(top["snippet"]["publishedAt"])
+            timestamps.append(timestamp)
+            if order == "time" and timestamp < cutoff:
+                old_count += 1
+                continue
+            cid = top["id"]
+            if cid in seen or cid in found_ids:
+                seen_count += 1
+                continue
+            new_count += 1
+            if limit is None or len(found) < limit:
+                found.append(top)
+                found_ids.add(cid)
+            else:
+                limit_reached = True
+
+        LOGGER.info(
+            "COMMENTS_PAGE_RECEIVED video=%s page=%s received=%s has_next=%s "
+            "new=%s seen=%s older=%s newest_utc=%s oldest_utc=%s",
+            video_id, page, len(items), bool(page_token), new_count, seen_count,
+            old_count, max(timestamps).isoformat() if timestamps else None,
+            min(timestamps).isoformat() if timestamps else None,
+        )
+        if limit_reached or (limit is not None and len(found) >= limit):
+            break
+        if not page_token or not items:
+            break
+        if order == "time" and old_count == len(items):
+            LOGGER.info("COMMENTS_STOP_OLD_PAGE video=%s page=%s cutoff_utc=%s",
+                        video_id, page, cutoff.isoformat())
             break
     return found
 
@@ -155,6 +195,8 @@ def poll_video(youtube, producer, args, video_id, video_state, info, meta):
     seen = set(video_state["seen"])
 
     initial = video_state["watermark"] is None
+    LOGGER.info("POLL_STATE video=%s watermark_utc=%s known_ids=%s initial=%s",
+                video_id, video_state["watermark"], len(seen), initial)
     if initial:
         # First run: either backfill N latest comments, or just mark the current ones as known.
         initial_order = args.backfill_order if args.backfill else "time"
@@ -173,12 +215,19 @@ def poll_video(youtube, producer, args, video_id, video_state, info, meta):
         video_state["watermark"] = watermark.isoformat()
         video_state["seen"] = [] if args.backfill else [c["id"] for c in comments][-MAX_SEEN:]
         LOGGER.info("INIT video=%s known=%s backfill=%s", video_id, len(comments), len(to_send))
+        if not args.backfill:
+            LOGGER.info("CONTINUE_BASELINE video=%s existing_comments_not_sent=%s "
+                        "watermark_utc=%s", video_id, len(comments), watermark.isoformat())
         comments = to_send
     else:
         cutoff = parse_time(video_state["watermark"]) - LOOKBACK
+        LOGGER.info("CONTINUE_WINDOW video=%s cutoff_utc=%s lookback_hours=%s",
+                    video_id, cutoff.isoformat(), LOOKBACK.total_seconds() / 3600)
         comments = fetch_new(youtube, video_id, cutoff, seen)
 
     if not comments:
+        LOGGER.info("POLL video=%s new=0 sent=0 failed=0 pending=0 mode=%s",
+                    video_id, "backfill" if initial and args.backfill else "continue")
         return 0
 
     published = {}
@@ -243,8 +292,8 @@ def main(argv=None):
     parser.add_argument("--backfill", type=int, default=0,
                         help="On first run, also send N existing comments (default 0)")
     parser.add_argument("--backfill-order", choices=("relevance", "time"),
-                        default="relevance",
-                        help="Order for initial backfill only: relevance=top comments, time=newest comments (default relevance)")
+                        default="time",
+                        help="Order for initial backfill only: relevance=top comments, time=newest comments (default time)")
     parser.add_argument("--bootstrap-servers", default="localhost:9092")
     parser.add_argument("--topic", default="raw-comment")
     parser.add_argument("--video-config", type=Path,
@@ -273,7 +322,9 @@ def main(argv=None):
         LOGGER.error("YOUTUBE_API_KEY not found in .env")
         return 1
 
-    youtube = build("youtube", "v3", developerKey=api_key)
+    youtube_http = httplib2.Http(timeout=30)
+    youtube = build("youtube", "v3", developerKey=api_key,
+                    http=youtube_http, cache_discovery=False)
     configured = load_video_config(args.video_config)
 
     video_ids = list(dict.fromkeys(v.strip() for v in args.video_id))

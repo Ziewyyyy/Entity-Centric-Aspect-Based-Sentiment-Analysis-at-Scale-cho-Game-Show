@@ -46,6 +46,7 @@ def query_all(sql, params=None):
         raise HTTPException(status_code=503, detail='Database query failed') from exc
 
 import json
+import shutil
 from functools import lru_cache
 
 GROUPS = {'artists': 'ARTIST', 'teams': 'TEAM', 'performances': 'PERFORMANCE', 'shows': 'SHOW'}
@@ -416,12 +417,17 @@ def _pipeline_run_status():
         return '\n'.join(lines)
     spark_log = current_lines(spark_log)
     storage_log = current_lines(storage_log)
-    # Only acknowledged IDs from the first finite crawler poll count.
+    # In continue mode the crawler is intentionally unbounded: count every
+    # acknowledged comment since this run started instead of waiting for a
+    # finite backfill POLL summary.
     first_poll = re.search(r'POLL video=.*? new=(\d+) sent=(\d+) failed=(\d+) pending=(\d+)', crawler_log)
-    prefix = crawler_log[:first_poll.start()] if first_poll else ''
     def ids(text, marker):
         return set(re.findall(r'\b' + marker + r"[^\n]*?comment_id='([^']+)'", text))
-    expected = ids(prefix, 'CRAWLER_ACK')
+    if _run_state.get('mode') == 'continue':
+        expected = ids(crawler_log, 'CRAWLER_ACK')
+    else:
+        prefix = crawler_log[:first_poll.start()] if first_poll else ''
+        expected = ids(prefix, 'CRAWLER_ACK')
     filtered_ids = ids(spark_log, 'FILTERED_COMMENT') & expected
     skipped_ids = ids(spark_log, 'DEDUP_SKIP') & expected
     done_ids = ids(spark_log, 'AI_ENRICHED') & expected
@@ -437,23 +443,36 @@ def _pipeline_run_status():
     spark_done, spark_failed = len(done_ids), len(failed_ids)
     stored, storage_failed = len(stored_ids), len(storage_failed_ids)
     target = int(_run_state.get('requested', 0))
-    crawler_ready = first_poll is not None and crawler_sent == int(first_poll[2])
     downstream_target = max(0, crawler_sent - filtered - skipped)
-    complete = (crawler_ready and int(first_poll[4]) == 0
-                and expected <= (filtered_ids | skipped_ids | failed_ids | stored_ids | storage_failed_ids))
     failed = bool(crawler_failed or spark_failed or storage_failed)
-    if complete and not failed:
-        phase = 'completed'
-    elif complete and failed:
-        phase = 'warning'
-    elif failed:
-        phase = 'warning'
-    elif not crawler_ready:
-        phase = 'crawling'
-    elif spark_done < downstream_target:
-        phase = 'analyzing'
+    if _run_state.get('mode') == 'continue':
+        # Continue mode has no fixed target and never completes while polling.
+        crawler_alive = _crawler_process is not None and _crawler_process.poll() is None
+        if failed:
+            phase = 'warning'
+        elif spark_done < downstream_target:
+            phase = 'analyzing'
+        elif stored < spark_done:
+            phase = 'saving'
+        else:
+            phase = 'monitoring' if crawler_alive else 'stopped'
+        complete = False
     else:
-        phase = 'saving'
+        crawler_ready = first_poll is not None and crawler_sent == int(first_poll[2])
+        complete = (crawler_ready and int(first_poll[4]) == 0
+                    and expected <= (filtered_ids | skipped_ids | failed_ids | stored_ids | storage_failed_ids))
+        if complete and not failed:
+            phase = 'completed'
+        elif complete and failed:
+            phase = 'warning'
+        elif failed:
+            phase = 'warning'
+        elif not crawler_ready:
+            phase = 'crawling'
+        elif spark_done < downstream_target:
+            phase = 'analyzing'
+        else:
+            phase = 'saving'
     return {
         **_run_state,
         'phase': phase,
@@ -473,6 +492,7 @@ def _pipeline_run_status():
 
 class CrawlRequest(BaseModel):
     url: str
+    mode: str = 'continue'  # continue | restart
     backfill: int = 100
     interval: int = 60
     automate_pipeline: bool = True
@@ -588,6 +608,8 @@ def start_crawler(body: CrawlRequest, request: Request):
     if request.client is None or request.client.host not in ('127.0.0.1', '::1'):
         raise HTTPException(403, 'Crawler control is available only from localhost')
     video_id = parse_video_id(body.url)
+    if body.mode not in ('continue', 'restart'):
+        raise HTTPException(422, 'mode phải là continue hoặc restart')
     if not (1 <= body.backfill <= 10000):
         raise HTTPException(422, 'Số bình luận phải từ 1 đến 10000')
     if not (30 <= body.interval <= 3600):
@@ -602,10 +624,53 @@ def start_crawler(body: CrawlRequest, request: Request):
         if _crawler_process is not None and _crawler_process.poll() is None:
             raise HTTPException(409, 'Đang thu thập một video khác. Hãy dừng trước khi chạy tác vụ mới.')
     from datetime import datetime, timezone
+    # Restart mode resets only the selected video's crawler watermark and
+    # allows its previously confirmed comment IDs to be processed again.
+    if body.mode == 'restart':
+        state_path = ROOT / 'state' / 'dashboard_crawler_state.json'
+        selected_ids = set()
+        if state_path.exists():
+            try:
+                crawler_state = json.loads(state_path.read_text(encoding='utf-8'))
+            except (OSError, ValueError) as exc:
+                raise HTTPException(500, f'Không đọc được Crawler State: {exc}') from exc
+            selected_ids = set(crawler_state.get(video_id, {}).get('seen', []))
+            crawler_state.pop(video_id, None)
+            state_path.write_text(json.dumps(crawler_state, ensure_ascii=False, indent=2), encoding='utf-8')
+
+        # Spark's confirmed file is the persistent dedup ledger. Remove only
+        # IDs remembered for this video; preserve other videos' history.
+        confirmed_path = ROOT / 'data' / 'cleaned' / 'dashboard_live.confirmed.jsonl'
+        if confirmed_path.exists() and selected_ids:
+            kept = []
+            for line in confirmed_path.read_text(encoding='utf-8', errors='replace').splitlines():
+                try:
+                    row = json.loads(line)
+                except ValueError:
+                    continue
+                if row.get('comment_id') not in selected_ids:
+                    kept.append(json.dumps(row, ensure_ascii=False))
+            confirmed_path.write_text(('\n'.join(kept) + '\n') if kept else '', encoding='utf-8')
+
+        # A fresh Spark checkpoint is required so its stateful Kafka dedup
+        # operator does not suppress the selected video's old comment IDs.
+        spark_proc = _pipeline_processes.get('spark')
+        if spark_proc is not None and spark_proc.poll() is None:
+            spark_proc.terminate()
+            try:
+                spark_proc.wait(timeout=15)
+            except subprocess.TimeoutExpired:
+                spark_proc.kill()
+                spark_proc.wait(timeout=5)
+        checkpoint = ROOT / 'state' / 'spark_checkpoints' / 'dashboard_live'
+        if checkpoint.exists():
+            shutil.rmtree(checkpoint)
+
     run_started = datetime.now(timezone.utc).isoformat()
     _run_state = {
         'video_id': video_id,
-        'requested': body.backfill,
+        'requested': body.backfill if body.mode == 'restart' else 0,
+        'mode': body.mode,
         'started_at': run_started,
         'run_id': run_started,
     }
@@ -624,7 +689,8 @@ def start_crawler(body: CrawlRequest, request: Request):
         (ROOT / 'logs' / 'dashboard_crawler_internal.log').write_text('', encoding='utf-8')
         _crawler_log_handle = log_path.open('a', encoding='utf-8')
         cmd = [sys.executable, '-X', 'utf8', str(script), '--video-id', video_id,
-               '--backfill', str(body.backfill), '--interval', str(body.interval),
+               '--backfill', str(body.backfill if body.mode == 'restart' else 0),
+               '--backfill-order', 'time', '--interval', str(body.interval),
                '--bootstrap-servers', os.getenv('KAFKA_BOOTSTRAP_SERVERS', '127.0.0.1:19092'),
                '--state-file', str(ROOT / 'state' / 'dashboard_crawler_state.json'),
                '--log-file', str(ROOT / 'logs' / 'dashboard_crawler_internal.log')]

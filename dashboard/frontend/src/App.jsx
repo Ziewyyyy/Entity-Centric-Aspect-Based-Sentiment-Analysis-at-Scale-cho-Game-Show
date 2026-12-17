@@ -166,68 +166,348 @@ function FilterSelect({ label, value, onChange, options }) {
   );
 }
 
-const COMPARE_ASPECTS = ['VOCAL','DANCE','PERFORMANCE','VISUAL','PERSONALITY','INTERACTION','CONTENT','PRODUCTION','EDITING','GENERAL','POPULARITY','AWARD_RESULT'];
-const pct = (n, d) => d ? Math.round(1000 * Number(n || 0) / d) / 10 : null;
-const showPct = v => v == null ? '—' : `${v}%`;
+const COMPARE_ASPECTS = [
+  "VOCAL",
+  "DANCE",
+  "PERFORMANCE",
+  "VISUAL",
+  "PERSONALITY",
+  "INTERACTION",
+  "CONTENT",
+  "PRODUCTION",
+  "EDITING",
+  "GENERAL",
+  "POPULARITY",
+  "AWARD_RESULT",
+];
+const pct = (n, d) => (d ? Math.round((1000 * Number(n || 0)) / d) / 10 : null);
+const showPct = (v) => (v == null ? "—" : `${v}%`);
 function EntityComparison({ options, refreshKey, openCommentDetail }) {
-  const [group, setGroup] = useState('ARTIST');
-  const [a, setA] = useState('');
-  const [b, setB] = useState('');
-  const [video, setVideo] = useState('');
-  const [start, setStart] = useState('');
-  const [end, setEnd] = useState('');
+  const [group, setGroup] = useState("ARTIST");
+  const [a, setA] = useState("");
+  const [b, setB] = useState("");
+  const [video, setVideo] = useState("");
+  const [start, setStart] = useState("");
+  const [end, setEnd] = useState("");
   const [revision, setRevision] = useState(0);
   const [result, setResult] = useState(null);
-  const [error, setError] = useState('');
+  const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const choices = options.entities.filter(e => e.entity_type === group);
+  const choices = options.entities.filter((e) => e.entity_type === group);
   useEffect(() => {
-    setResult(null); setError(''); setBusy(false);
+    setResult(null);
+    setError("");
+    setBusy(false);
     if (!a || !b || a === b || (start && end && start > end)) return;
     const controller = new AbortController();
-    const q = new URLSearchParams({entity_a:a, entity_b:b, entity_group:group});
-    if(video) q.set('video_id',video);
-    if(start) q.set('start_date',start);
-    if(end) q.set('end_date',end);
+    const q = new URLSearchParams({
+      entity_a: a,
+      entity_b: b,
+      entity_group: group,
+    });
+    if (video) q.set("video_id", video);
+    if (start) q.set("start_date", start);
+    if (end) q.set("end_date", end);
     setBusy(true);
-    fetch(`${API}/entity-comparison?${q}`, {signal:controller.signal})
-      .then(async r => {const payload = await r.json(); if(!r.ok) throw Error(typeof payload.detail === 'string' ? payload.detail : `HTTP ${r.status}`); return payload;})
-      .then(r => {if(!controller.signal.aborted) setResult(r.entities);})
-      .catch(e => {if(!controller.signal.aborted) setError(e.message);})
-      .finally(() => {if(!controller.signal.aborted) setBusy(false);});
+    fetch(`${API}/entity-comparison?${q}`, { signal: controller.signal })
+      .then(async (r) => {
+        const payload = await r.json();
+        if (!r.ok)
+          throw Error(
+            typeof payload.detail === "string"
+              ? payload.detail
+              : `HTTP ${r.status}`,
+          );
+        return payload;
+      })
+      .then((r) => {
+        if (!controller.signal.aborted) setResult(r.entities);
+      })
+      .catch((e) => {
+        if (!controller.signal.aborted) setError(e.message);
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setBusy(false);
+      });
     return () => controller.abort();
-  }, [a,b,group,video,start,end,revision,refreshKey]);
-  const count = (e,s) => Number(e.sentiments.find(x => x.sentiment === s)?.count || 0);
-  const rate = (e,s) => pct(count(e,s), e.overview.total_aspects);
-  const aspect = (e,k) => e.aspects.find(x => x.name === k) || {};
-  const colors = ['#6366f1','#f59e0b'];
-  const bars = (rows, percent=false, key='name') => <ResponsiveContainer width="100%" height={320}><BarChart data={rows}><CartesianGrid strokeDasharray="3 3"/><XAxis dataKey={key} tick={{fontSize:10}}/><YAxis domain={percent?[0,100]:[0,'auto']} unit={percent?'%':''}/><Tooltip/><Legend/><Bar dataKey="A" name={result[0].name} fill={colors[0]}/><Bar dataKey="B" name={result[1].name} fill={colors[1]}/></BarChart></ResponsiveContainer>;
-  return <section className="compare-page">
-    <header className="page-header"><div><p className="eyebrow">ENTITY ANALYTICS</p><h1>So sánh hai Entity</h1><p className="subtitle">So sánh đánh giá ABSA từ PostgreSQL</p></div><button className="refresh-btn" onClick={()=>setRevision(v=>v+1)} disabled={busy}><RefreshCw size={17}/> Làm mới</button></header>
-    <section className="filter-card"><div className="filter-grid">
-      <label className="filter-field">Nhóm thực thể<select value={group} onChange={e=>{setGroup(e.target.value);setA('');setB('');}}>{ENTITY_GROUPS.filter(x=>x.value!=='UNKNOWN').map(x=><option key={x.value} value={x.value}>{x.label}</option>)}</select></label>
-      {[[a,setA,b,'Entity A'],[b,setB,a,'Entity B']].map(([value,set,other,label])=><label className="filter-field" key={label}>{label}<select value={value} onChange={e=>set(e.target.value)}><option value="">Chọn thực thể</option>{choices.map(x=><option key={x.value} value={x.value} disabled={x.value===other}>{x.label} ({x.count})</option>)}</select></label>)}
-      <FilterSelect label="Video" value={video} onChange={setVideo} options={options.videos}/>
-      <label className="filter-field">Từ ngày<input type="date" value={start} max={end||undefined} onChange={e=>setStart(e.target.value)}/></label>
-      <label className="filter-field">Đến ngày<input type="date" value={end} min={start||undefined} onChange={e=>setEnd(e.target.value)}/></label>
-    </div></section>
-    {error && <div className="error-message">{error}</div>}
-    {busy && <Empty>Đang tải dữ liệu...</Empty>}
-    {!result && !busy && !error && <Empty>Chọn hai thực thể cùng loại và khoảng thời gian hợp lệ.</Empty>}
-    {result && <>
-      <div className="compare-metric-grid">{result.map((e,i)=><article className="compare-metric-card" key={e.name} style={{borderTop:`4px solid ${colors[i]}`}}><h2>{e.name}</h2><div className="compare-metrics">{[['Bình luận có ABSA',fmt(e.overview.total_comments)],['ABSA Triplets',fmt(e.overview.total_aspects)],['Tích cực',showPct(rate(e,'POS'))],['Tiêu cực',showPct(rate(e,'NEG'))],['Trung lập',showPct(rate(e,'NEU'))]].map(([label,value])=><div key={label}><small>{label}</small><strong>{value}</strong></div>)}</div>{!e.overview.total_aspects && <p className="subtitle">Chưa có đánh giá trong bộ lọc này.</p>}</article>)}</div>
-      <div className="charts-grid"><ChartCard title="Phân bố cảm xúc (%)" hint="Tỷ lệ trên tổng ABSA triplets">{bars(['POS','NEU','NEG'].map(s=>({name:s,A:rate(result[0],s),B:rate(result[1],s)})),true)}</ChartCard><ChartCard title="Số lượt đánh giá theo cảm xúc">{bars(['POS','NEU','NEG'].map(s=>({name:s,A:count(result[0],s),B:count(result[1],s)})))}</ChartCard></div>
-      <ChartCard title="So sánh 12 khía cạnh" hint="Tỷ lệ tích cực; dấu — nghĩa là không có dữ liệu"><div className="table-scroll"><table><thead><tr><th>Aspect</th>{result.map(e=><th key={e.name}>{e.name} · POS / NEG / NEU</th>)}<th>Chênh lệch POS (A − B)</th></tr></thead><tbody>{COMPARE_ASPECTS.map(k=>{const x=result.map(e=>aspect(e,k));const r=x.map(v=>pct(v.POS,v.total));return <tr key={k}><td>{k}</td>{x.map((v,i)=><td key={i}>{fmt(v.POS)} / {fmt(v.NEG)} / {fmt(v.NEU)} · {showPct(r[i])}</td>)}<td>{r.some(v=>v==null)?'—':`${(r[0]-r[1]).toFixed(1)} điểm %`}</td></tr>;})}</tbody></table></div></ChartCard>
-      <ChartCard title="Xu hướng tỷ lệ tích cực theo ngày"><ResponsiveContainer width="100%" height={300}><LineChart data={[...new Set(result.flatMap(e=>e.timeline.map(t=>t.date)))].sort().map(date=>{const values=result.map(e=>e.timeline.find(t=>t.date===date));return {date,A:values[0]?pct(values[0].POS,Number(values[0].POS)+Number(values[0].NEG)+Number(values[0].NEU)):null,B:values[1]?pct(values[1].POS,Number(values[1].POS)+Number(values[1].NEG)+Number(values[1].NEU)):null};})}><CartesianGrid strokeDasharray="3 3"/><XAxis dataKey="date" tickFormatter={dateLabel}/><YAxis domain={[0,100]} unit="%"/><Tooltip/><Legend/><Line dataKey="A" name={result[0].name} stroke={colors[0]}/><Line dataKey="B" name={result[1].name} stroke={colors[1]}/></LineChart></ResponsiveContainer></ChartCard>
-      <div className="charts-grid">{result.map(e=><ChartCard key={e.name} title={`Bình luận gần nhất · ${e.name}`}>{e.comments.length?e.comments.map(c=><div className="compare-comment" key={c.comment_id}><small>{c.author||'Không rõ'}</small><p>{c.raw_text||c.cleaned_text}</p><button className="detail-btn" onClick={()=>openCommentDetail(c.comment_id)}>Chi tiết AI</button></div>):<Empty/>}</ChartCard>)}</div>
-    </>}
-  </section>;
+  }, [a, b, group, video, start, end, revision, refreshKey]);
+  const count = (e, s) =>
+    Number(e.sentiments.find((x) => x.sentiment === s)?.count || 0);
+  const rate = (e, s) => pct(count(e, s), e.overview.total_aspects);
+  const aspect = (e, k) => e.aspects.find((x) => x.name === k) || {};
+  const colors = ["#5b45d6", "#0891b2"];
+  const bars = (rows, percent = false, key = "name") => (
+    <ResponsiveContainer width="100%" height={320}>
+      <BarChart data={rows}>
+        <CartesianGrid strokeDasharray="3 3" />
+        <XAxis dataKey={key} tick={{ fontSize: 10 }} />
+        <YAxis
+          domain={percent ? [0, 100] : [0, "auto"]}
+          unit={percent ? "%" : ""}
+        />
+        <Tooltip />
+        <Legend />
+        <Bar dataKey="A" name={result[0].name} fill={colors[0]} />
+        <Bar dataKey="B" name={result[1].name} fill={colors[1]} />
+      </BarChart>
+    </ResponsiveContainer>
+  );
+  return (
+    <section className="compare-page">
+      <header className="page-header">
+        <div>
+          <h1>So sánh hai Entity</h1>
+          <p className="subtitle">So sánh đánh giá ABSA từ PostgreSQL</p>
+        </div>
+        <button
+          className="refresh-btn"
+          onClick={() => setRevision((v) => v + 1)}
+          disabled={busy}
+        >
+          <RefreshCw size={17} /> Làm mới
+        </button>
+      </header>
+      <section className="filter-card">
+        <div className="filter-grid">
+          <label className="filter-field">
+            Nhóm thực thể
+            <select
+              value={group}
+              onChange={(e) => {
+                setGroup(e.target.value);
+                setA("");
+                setB("");
+              }}
+            >
+              {ENTITY_GROUPS.filter((x) => x.value !== "UNKNOWN").map((x) => (
+                <option key={x.value} value={x.value}>
+                  {x.label}
+                </option>
+              ))}
+            </select>
+          </label>
+          {[
+            [a, setA, b, "Entity A"],
+            [b, setB, a, "Entity B"],
+          ].map(([value, set, other, label]) => (
+            <label className="filter-field" key={label}>
+              {label}
+              <select value={value} onChange={(e) => set(e.target.value)}>
+                <option value="">Chọn thực thể</option>
+                {choices.map((x) => (
+                  <option
+                    key={x.value}
+                    value={x.value}
+                    disabled={x.value === other}
+                  >
+                    {x.label} ({x.count})
+                  </option>
+                ))}
+              </select>
+            </label>
+          ))}
+          <FilterSelect
+            label="Video"
+            value={video}
+            onChange={setVideo}
+            options={options.videos}
+          />
+          <label className="filter-field">
+            Từ ngày
+            <input
+              type="date"
+              value={start}
+              max={end || undefined}
+              onChange={(e) => setStart(e.target.value)}
+            />
+          </label>
+          <label className="filter-field">
+            Đến ngày
+            <input
+              type="date"
+              value={end}
+              min={start || undefined}
+              onChange={(e) => setEnd(e.target.value)}
+            />
+          </label>
+        </div>
+      </section>
+      {error && <div className="error-message">{error}</div>}
+      {busy && <Empty>Đang tải dữ liệu...</Empty>}
+      {!result && !busy && !error && (
+        <Empty>Chọn hai thực thể cùng loại và khoảng thời gian hợp lệ.</Empty>
+      )}
+      {result && (
+        <>
+          <div className="compare-metric-grid">
+            {result.map((e, i) => (
+              <article
+                className="compare-metric-card"
+                key={e.name}
+                style={{ borderTop: `4px solid ${colors[i]}` }}
+              >
+                <h2>{e.name}</h2>
+                <div className="compare-metrics">
+                  {[
+                    ["Bình luận có ABSA", fmt(e.overview.total_comments)],
+                    ["ABSA Triplets", fmt(e.overview.total_aspects)],
+                    ["Tích cực", showPct(rate(e, "POS"))],
+                    ["Tiêu cực", showPct(rate(e, "NEG"))],
+                    ["Trung lập", showPct(rate(e, "NEU"))],
+                  ].map(([label, value]) => (
+                    <div key={label}>
+                      <small>{label}</small>
+                      <strong>{value}</strong>
+                    </div>
+                  ))}
+                </div>
+                {!e.overview.total_aspects && (
+                  <p className="subtitle">Chưa có đánh giá trong bộ lọc này.</p>
+                )}
+              </article>
+            ))}
+          </div>
+          <div className="charts-grid">
+            <ChartCard
+              title="Phân bố cảm xúc (%)"
+              hint="Tỷ lệ trên tổng ABSA triplets"
+            >
+              {bars(
+                ["POS", "NEU", "NEG"].map((s) => ({
+                  name: s,
+                  A: rate(result[0], s),
+                  B: rate(result[1], s),
+                })),
+                true,
+              )}
+            </ChartCard>
+            <ChartCard title="Số lượt đánh giá theo cảm xúc">
+              {bars(
+                ["POS", "NEU", "NEG"].map((s) => ({
+                  name: s,
+                  A: count(result[0], s),
+                  B: count(result[1], s),
+                })),
+              )}
+            </ChartCard>
+          </div>
+          <ChartCard
+            title="So sánh 12 khía cạnh"
+            hint="Tỷ lệ tích cực; dấu — nghĩa là không có dữ liệu"
+          >
+            <div className="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Aspect</th>
+                    {result.map((e) => (
+                      <th key={e.name}>{e.name} · POS / NEG / NEU</th>
+                    ))}
+                    <th>Chênh lệch POS (A − B)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {COMPARE_ASPECTS.map((k) => {
+                    const x = result.map((e) => aspect(e, k));
+                    const r = x.map((v) => pct(v.POS, v.total));
+                    return (
+                      <tr key={k}>
+                        <td>{k}</td>
+                        {x.map((v, i) => (
+                          <td key={i}>
+                            {fmt(v.POS)} / {fmt(v.NEG)} / {fmt(v.NEU)} ·{" "}
+                            {showPct(r[i])}
+                          </td>
+                        ))}
+                        <td>
+                          {r.some((v) => v == null)
+                            ? "—"
+                            : `${(r[0] - r[1]).toFixed(1)} điểm %`}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </ChartCard>
+          <ChartCard title="Xu hướng tỷ lệ tích cực theo ngày">
+            <ResponsiveContainer width="100%" height={300}>
+              <LineChart
+                data={[
+                  ...new Set(
+                    result.flatMap((e) => e.timeline.map((t) => t.date)),
+                  ),
+                ]
+                  .sort()
+                  .map((date) => {
+                    const values = result.map((e) =>
+                      e.timeline.find((t) => t.date === date),
+                    );
+                    return {
+                      date,
+                      A: values[0]
+                        ? pct(
+                            values[0].POS,
+                            Number(values[0].POS) +
+                              Number(values[0].NEG) +
+                              Number(values[0].NEU),
+                          )
+                        : null,
+                      B: values[1]
+                        ? pct(
+                            values[1].POS,
+                            Number(values[1].POS) +
+                              Number(values[1].NEG) +
+                              Number(values[1].NEU),
+                          )
+                        : null,
+                    };
+                  })}
+              >
+                <CartesianGrid strokeDasharray="3 3" />
+                <XAxis dataKey="date" tickFormatter={dateLabel} />
+                <YAxis domain={[0, 100]} unit="%" />
+                <Tooltip />
+                <Legend />
+                <Line dataKey="A" name={result[0].name} stroke={colors[0]} />
+                <Line dataKey="B" name={result[1].name} stroke={colors[1]} />
+              </LineChart>
+            </ResponsiveContainer>
+          </ChartCard>
+          <div className="charts-grid">
+            {result.map((e) => (
+              <ChartCard key={e.name} title={`Bình luận gần nhất · ${e.name}`}>
+                {e.comments.length ? (
+                  e.comments.map((c) => (
+                    <div className="compare-comment" key={c.comment_id}>
+                      <small>{c.author || "Không rõ"}</small>
+                      <p>{c.raw_text || c.cleaned_text}</p>
+                      <button
+                        className="detail-btn"
+                        onClick={() => openCommentDetail(c.comment_id)}
+                      >
+                        Chi tiết AI
+                      </button>
+                    </div>
+                  ))
+                ) : (
+                  <Empty />
+                )}
+              </ChartCard>
+            ))}
+          </div>
+        </>
+      )}
+    </section>
+  );
 }
 
 function App() {
   const [activeTab, setActiveTab] = useState("dashboard");
   const [videoUrl, setVideoUrl] = useState("");
   const [backfill, setBackfill] = useState(100);
+  const [crawlMode, setCrawlMode] = useState("continue");
   const [crawler, setCrawler] = useState({ running: false, log_tail: "" });
   const [crawlerBusy, setCrawlerBusy] = useState(false);
   const [crawlerError, setCrawlerError] = useState("");
@@ -269,7 +549,11 @@ function App() {
     return p.toString();
   }, [filters, search]);
   const updateFilter = (key, value) => {
-    setFilters((current) => ({ ...current, [key]: value, ...(key === "entity_group" ? { entity: "" } : {}) }));
+    setFilters((current) => ({
+      ...current,
+      [key]: value,
+      ...(key === "entity_group" ? { entity: "" } : {}),
+    }));
     setPage(0);
   };
   const resetFilters = () => {
@@ -401,6 +685,7 @@ function App() {
           action === "start"
             ? JSON.stringify({
                 url: videoUrl,
+                mode: crawlMode,
                 backfill: Number(backfill),
                 interval: 60,
               })
@@ -476,482 +761,571 @@ function App() {
           <Activity size={25} />
           <span>GameShow ABSA</span>
         </div>
-        <button className={`nav-item ${activeTab === 'dashboard' ? 'active' : ''}`} onClick={()=>setActiveTab('dashboard')}><Layers size={19}/> Dashboard</button>
-        <button className={`nav-item ${activeTab === 'compare' ? 'active' : ''}`} onClick={()=>setActiveTab('compare')}><Users size={19}/> So sánh Entity</button>
+        <button
+          className={`nav-item ${activeTab === "dashboard" ? "active" : ""}`}
+          onClick={() => setActiveTab("dashboard")}
+        >
+          <Layers size={19} /> Dashboard
+        </button>
+        <button
+          className={`nav-item ${activeTab === "compare" ? "active" : ""}`}
+          onClick={() => setActiveTab("compare")}
+        >
+          <Users size={19} /> So sánh Entity
+        </button>
         <div className="sidebar-bottom">
           Entity-Centric ABSA<small>Big Data Analytics Platform</small>
         </div>
       </aside>
       <main className="main-content">
-        {activeTab === 'compare' && <EntityComparison options={options} refreshKey={refreshKey} openCommentDetail={openCommentDetail}/>}
-        <div hidden={activeTab !== 'dashboard'}>
-        <header className="page-header">
-          <div>
-            <p className="eyebrow">ANALYTICS OVERVIEW</p>
-            <h1>Game Show Sentiment Dashboard</h1>
-            <p className="subtitle">
-              Phân tích bình luận YouTube bằng Spark và PhoBERT
-            </p>
-          </div>
-          <button
-            className="refresh-btn"
-            onClick={() => setRefreshKey((k) => k + 1)}
-            disabled={loading}
-          >
-            <RefreshCw size={17} />
-            {loading ? "Đang tải..." : "Làm mới"}
-          </button>
-        </header>
-        {error && (
-          <div className="error-message">
-            Không thể tải Dashboard API: {error}
-          </div>
+        {activeTab === "compare" && (
+          <EntityComparison
+            options={options}
+            refreshKey={refreshKey}
+            openCommentDetail={openCommentDetail}
+          />
         )}
-        <section className="crawler-card">
-          <div className="crawler-title">
+        <div hidden={activeTab !== "dashboard"}>
+          <header className="page-header">
             <div>
-              <h3>
-                <Link2 size={18} /> Thu thập bình luận từ YouTube
-              </h3>
-              <p>
-                Dán link video và nhấn Bắt đầu. Dashboard tự khởi động Storage
-                Consumer và Spark trước khi thu thập; AI Service (cổng 8001) và
-                Docker phải đang chạy.
+              <h1>Game Show Sentiment Dashboard</h1>
+              <p className="subtitle">
+                Phân tích bình luận YouTube bằng Spark và PhoBERT
               </p>
             </div>
-            <span
-              className={
-                crawler.running ? "crawler-state running" : "crawler-state"
-              }
-            >
-              {crawler.running ? "Đang thu thập" : "Đang dừng"}
-            </span>
-          </div>
-          <form
-            className="crawler-form"
-            onSubmit={(e) => {
-              e.preventDefault();
-              crawlerAction("start");
-            }}
-          >
-            <label className="crawler-url">
-              Link YouTube
-              <input
-                required
-                type="url"
-                placeholder="https://www.youtube.com/watch?v=..."
-                value={videoUrl}
-                onChange={(e) => setVideoUrl(e.target.value)}
-                disabled={crawler.running}
-              />
-            </label>
-            <label>
-              Số bình luận ban đầu
-              <input
-                type="number"
-                min="1"
-                max="10000"
-                value={backfill}
-                onChange={(e) => setBackfill(e.target.value)}
-                disabled={crawler.running}
-              />
-            </label>
-            <button type="submit" disabled={crawlerBusy || crawler.running}>
-              <Play size={16} /> Bắt đầu
-            </button>
             <button
-              type="button"
-              className="crawler-stop"
-              disabled={crawlerBusy || !crawler.running}
-              onClick={() => crawlerAction("stop")}
+              className="refresh-btn"
+              onClick={() => setRefreshKey((k) => k + 1)}
+              disabled={loading}
             >
-              <Square size={16} /> Dừng thu thập
+              <RefreshCw size={17} />
+              {loading ? "Đang tải..." : "Làm mới"}
             </button>
-            <button
-              type="button"
-              className="crawler-stop"
-              disabled={
-                crawlerBusy ||
-                !(
-                  crawler.pipeline?.spark?.running ||
-                  crawler.pipeline?.storage?.running
-                )
-              }
-              onClick={stopPipeline}
-            >
-              Dừng toàn bộ pipeline
-            </button>
-          </form>
-          {crawlerError && <p className="crawler-error">{crawlerError}</p>}
-          {crawler.run && (
-            <div className={`pipeline-progress ${crawler.run.phase}`}>
-              <div className="pipeline-progress-head">
-                <strong>
-                  {crawler.run.phase === "completed"
-                    ? "Đã xử lý hoàn tất"
-                    : crawler.run.phase === "warning"
-                      ? "Pipeline cần kiểm tra"
-                      : crawler.run.phase === "saving"
-                        ? "Đang lưu kết quả"
-                        : crawler.run.phase === "analyzing"
-                          ? "Đang phân tích bằng AI"
-                          : "Đang thu thập bình luận"}
-                </strong>
-                <span>
-                  {crawler.run.stored}/
-                  {crawler.run.downstream_target || crawler.run.target} đã lưu
-                </span>
-              </div>
-              <div className="pipeline-progress-track">
-                <span
-                  style={{
-                    width: `${Math.min(100, Math.round((crawler.run.stored / Math.max(1, crawler.run.downstream_target || crawler.run.target)) * 100))}%`,
-                  }}
-                />
-              </div>
-              <div className="pipeline-progress-stats">
-                <span>
-                  Thu thập: {crawler.run.crawler_sent}/{crawler.run.target}
-                </span>
-                <span>AI: {crawler.run.spark_processed}</span>
-                <span>Đã lưu: {crawler.run.stored}</span>
-              </div>
-              {crawler.run.phase === "completed" && (
-                <p className="pipeline-success-text">
-                  Tất cả bình luận gửi thành công đã được xử lý và lưu.
-                  Dashboard đã cập nhật số liệu.
-                </p>
-              )}
+          </header>
+          {error && (
+            <div className="error-message">
+              Không thể tải Dashboard API: {error}
             </div>
           )}
-          {pipelineNotice && (
-            <div
-              className={`pipeline-toast ${pipelineNotice.type}`}
-              role="status"
-              aria-live="polite"
-            >
+          <section className="crawler-card">
+            <div className="crawler-title">
               <div>
-                <strong>{pipelineNotice.title}</strong>
-                <p>{pipelineNotice.message}</p>
+                <h3>
+                  <Link2 size={18} /> Thu thập bình luận từ YouTube
+                </h3>
+                <p>
+                  Dán link video và nhấn Bắt đầu. Dashboard tự khởi động Storage
+                  Consumer và Spark trước khi thu thập; AI Service (cổng 8001)
+                  và Docker phải đang chạy.
+                </p>
               </div>
-              <button
-                type="button"
-                onClick={() => setPipelineNotice(null)}
-                aria-label="Đóng thông báo"
+              <span
+                className={
+                  crawler.running ? "crawler-state running" : "crawler-state"
+                }
               >
-                ×
-              </button>
-            </div>
-          )}
-          {crawler.video_id && (
-            <p className="crawler-note">
-              Video hiện tại: <strong>{crawler.video_id}</strong> · Pipeline tự
-              động: Storage Consumer + Spark. Sau khi xử lý, nhấn “Làm mới” để
-              cập nhật biểu đồ.
-            </p>
-          )}
-          {crawler.pipeline && (
-            <p className="crawler-note">
-              Pipeline: Storage{" "}
-              {crawler.pipeline.storage?.running ? "đang chạy" : "đã dừng"} ·
-              Spark {crawler.pipeline.spark?.running ? "đang chạy" : "đã dừng"}
-            </p>
-          )}
-          <details className="crawler-logs">
-            <summary>Xem nhật ký thu thập</summary>
-            <pre>{crawler.log_tail || "Chưa có nhật ký"}</pre>
-          </details>
-        </section>
-        <section className="filter-card">
-          <div className="filter-header">
-            <h3>Bộ lọc phân tích</h3>
-            <button className="clear-btn" onClick={resetFilters}>
-              <FilterX size={16} /> Xóa bộ lọc
-            </button>
-          </div>
-          <div className="filter-grid">
-            <FilterSelect
-              label="Video"
-              value={filters.video_id}
-              onChange={(v) => updateFilter("video_id", v)}
-              options={options.videos}
-            />
-            <FilterSelect
-              label="Nhóm thực thể"
-              value={filters.entity_group}
-              onChange={(v) => updateFilter("entity_group", v)}
-              options={ENTITY_GROUPS}
-            />
-            <FilterSelect
-              label={filters.entity_group ? "Thực thể (tên chuẩn)" : "Thực thể (chọn nhóm trước)"}
-              value={filters.entity}
-              onChange={(v) => updateFilter("entity", v)}
-              options={options.entities.filter(e => filters.entity_group && e.entity_type === filters.entity_group).map(e => ({
-                value: e.value,
-                label: `${e.label} (${e.count ?? 0})${filters.entity_group ? "" : ` · ${e.entity_type}`}`,
-              })).filter((e, i, all) => all.findIndex(x => x.value === e.value) === i)}
-            />
-            <FilterSelect
-              label="Khía cạnh"
-              value={filters.aspect}
-              onChange={(v) => updateFilter("aspect", v)}
-              options={options.aspects}
-            />
-            <FilterSelect
-              label="Cảm xúc"
-              value={filters.sentiment}
-              onChange={(v) => updateFilter("sentiment", v)}
-              options={[
-                { value: "POS", label: "Tích cực (POS)" },
-                { value: "NEG", label: "Tiêu cực (NEG)" },
-                { value: "NEU", label: "Trung lập (NEU)" },
-              ]}
-            />
-            <label className="filter-field">
-              <span>Từ ngày</span>
-              <input
-                type="date"
-                value={filters.start_date}
-                max={filters.end_date || undefined}
-                onChange={(e) => updateFilter("start_date", e.target.value)}
-              />
-            </label>
-            <label className="filter-field">
-              <span>Đến ngày</span>
-              <input
-                type="date"
-                value={filters.end_date}
-                min={filters.start_date || undefined}
-                onChange={(e) => updateFilter("end_date", e.target.value)}
-              />
-            </label>
-          </div>
-        </section>
-        <div className="stats-grid">
-          <StatCard
-            title="Bình luận phù hợp"
-            value={overview.total_comments}
-            Icon={MessageSquare}
-          />
-          <StatCard
-            title="ABSA Triplets"
-            value={overview.total_aspects}
-            Icon={Layers}
-          />
-          <StatCard title="Video" value={overview.total_videos} Icon={Video} />
-          <StatCard
-            title="Entities"
-            value={overview.total_entities}
-            Icon={Users}
-          />
-        </div>
-        <div className="charts-grid">
-          <ChartCard title="Phân bố cảm xúc" hint="Đếm theo ABSA triplets">
-            {sentiments.length ? (
-              <ResponsiveContainer width="100%" height={270}>
-                <PieChart>
-                  <Pie
-                    data={sentiments}
-                    dataKey="count"
-                    nameKey="sentiment"
-                    cx="50%"
-                    cy="50%"
-                    outerRadius={90}
-                    label
-                  >
-                    {sentiments.map((s, i) => (
-                      <Cell
-                        key={i}
-                        fill={SENTIMENT_COLORS[s.sentiment] || "#6366f1"}
-                      />
-                    ))}
-                  </Pie>
-                  <Tooltip />
-                  <Legend />
-                </PieChart>
-              </ResponsiveContainer>
-            ) : (
-              <Empty />
-            )}
-          </ChartCard>
-          <ChartCard
-            title="Cảm xúc theo thực thể đã chuẩn hóa"
-            hint="POS / NEG / NEU"
-          >
-            <SentimentBars data={entitySentiments} />
-          </ChartCard>
-          <ChartCard
-            title="Cảm xúc theo khía cạnh"
-            hint="VOCAL, DANCE, PERFORMANCE..."
-          >
-            <SentimentBars data={aspectSentiments} />
-          </ChartCard>
-          <ChartCard
-            title="So sánh cảm xúc theo video"
-            hint="Số lượt đánh giá ABSA"
-          >
-            <SentimentBars data={videos} dataKey="video_id" />
-          </ChartCard>
-          <ChartCard
-            title="Xu hướng cảm xúc theo thời gian"
-            hint="Theo ngày đăng bình luận"
-          >
-            {timeline.length ? (
-              <ResponsiveContainer width="100%" height={280}>
-                <LineChart data={timeline}>
-                  <CartesianGrid strokeDasharray="3 3" />
-                  <XAxis
-                    dataKey="date"
-                    tickFormatter={dateLabel}
-                    tick={{ fontSize: 11 }}
-                  />
-                  <YAxis allowDecimals={false} />
-                  <Tooltip labelFormatter={dateLabel} />
-                  <Legend />
-                  {["POS", "NEG", "NEU"].map((s) => (
-                    <Line
-                      key={s}
-                      type="monotone"
-                      dataKey={s}
-                      stroke={SENTIMENT_COLORS[s]}
-                      strokeWidth={2}
-                      dot={false}
-                    />
-                  ))}
-                </LineChart>
-              </ResponsiveContainer>
-            ) : (
-              <Empty />
-            )}
-          </ChartCard>
-          <ChartCard
-            title="Số bình luận theo thời gian"
-            hint="Đếm bình luận duy nhất"
-          >
-            {trends.length ? (
-              <ResponsiveContainer width="100%" height={280}>
-                <LineChart data={trends}>
-                  <CartesianGrid strokeDasharray="3 3" />
-                  <XAxis
-                    dataKey="date"
-                    tickFormatter={dateLabel}
-                    tick={{ fontSize: 11 }}
-                  />
-                  <YAxis allowDecimals={false} />
-                  <Tooltip labelFormatter={dateLabel} />
-                  <Line
-                    type="monotone"
-                    dataKey="count"
-                    stroke="#6366f1"
-                    strokeWidth={3}
-                    dot={false}
-                  />
-                </LineChart>
-              </ResponsiveContainer>
-            ) : (
-              <Empty />
-            )}
-          </ChartCard>
-        </div>
-        <section className="comments-card">
-          <div className="table-header">
-            <div>
-              <h3>Khám phá bình luận YouTube</h3>
-              <p className="table-subtitle">
-                {fmt(comments.total)} bình luận phù hợp · {comments.search_backend === "elasticsearch" ? "Elasticsearch Full-text Search" : "PostgreSQL Analytics"}
-              </p>
+                {crawler.running ? "Đang thu thập" : "Đang dừng"}
+              </span>
             </div>
             <form
-              className="search-box"
+              className="crawler-form"
               onSubmit={(e) => {
                 e.preventDefault();
-                setPage(0);
-                setSearch(searchText.trim());
+                crawlerAction("start");
               }}
             >
-              <Search size={17} />
-              <input
-                placeholder="Từ khóa, tác giả, video ID..."
-                value={searchText}
-                onChange={(e) => setSearchText(e.target.value)}
-              />
-              <button type="submit">Tìm</button>
-            </form>
-          </div>
-          <div className="table-scroll">
-            <table>
-              <thead>
-                <tr>
-                  <th>Comment ID</th>
-                  <th>Tác giả</th>
-                  <th>Nội dung</th>
-                  <th>Video</th>
-                  <th>Ngày đăng</th>
-                  <th>Phân tích AI</th>
-                </tr>
-              </thead>
-              <tbody>
-                {comments.items.map((comment) => (
-                  <tr key={comment.comment_id}>
-                    <td className="id-cell" title={comment.comment_id}>
-                      {comment.comment_id}
-                    </td>
-                    <td>{comment.author || "Không rõ"}</td>
-                    <td className="comment-text">
-                      {comment.raw_text || comment.cleaned_text}
-                    </td>
-                    <td className="id-cell">{comment.video_id}</td>
-                    <td>
-                      {comment.published_at
-                        ? new Date(comment.published_at).toLocaleDateString(
-                            "vi-VN",
-                          )
-                        : "—"}
-                    </td>
-                    <td>
-                      <div className="ai-summary">
-                        {(comment.entities_json || []).length} entities ·{" "}
-                        {(comment.opinions_json || []).length} opinions
-                      </div>
-                      <button
-                        className="detail-btn"
-                        onClick={() => openCommentDetail(comment.comment_id)}
-                      >
-                        <Eye size={14} /> Chi tiết AI
-                      </button>
-                    </td>
-                  </tr>
-                ))}
-                {!comments.items.length && (
-                  <tr>
-                    <td colSpan="6" className="empty">
-                      Không có bình luận phù hợp
-                    </td>
-                  </tr>
-                )}
-              </tbody>
-            </table>
-          </div>
-          <div className="pagination">
-            <span>
-              Trang {page + 1}/{totalPages} · {fmt(comments.total)} bình luận
-            </span>
-            <div>
-              <button
-                disabled={page === 0 || loading}
-                onClick={() => setPage((p) => Math.max(0, p - 1))}
-              >
-                <ChevronLeft size={16} /> Trước
+              <label className="crawler-url">
+                Link YouTube
+                <input
+                  required
+                  type="url"
+                  placeholder="https://www.youtube.com/watch?v=..."
+                  value={videoUrl}
+                  onChange={(e) => setVideoUrl(e.target.value)}
+                  disabled={crawler.running}
+                />
+              </label>
+              <label>
+                Chế độ thu thập
+                <select
+                  value={crawlMode}
+                  onChange={(e) => setCrawlMode(e.target.value)}
+                  disabled={crawler.running}
+                >
+                  <option value="continue">
+                    Crawl tiếp — chỉ lấy bình luận mới
+                  </option>
+                  <option value="restart">Crawl lại từ đầu</option>
+                </select>
+              </label>
+              <label>
+                Số bình luận ban đầu (chỉ áp dụng khi crawl lại)
+                <input
+                  type="number"
+                  min="1"
+                  max="10000"
+                  value={backfill}
+                  onChange={(e) => setBackfill(e.target.value)}
+                  disabled={crawler.running || crawlMode === "continue"}
+                />
+              </label>
+              <button type="submit" disabled={crawlerBusy || crawler.running}>
+                <Play size={16} /> Bắt đầu
               </button>
               <button
-                disabled={page + 1 >= totalPages || loading}
-                onClick={() => setPage((p) => p + 1)}
+                type="button"
+                className="crawler-stop"
+                disabled={crawlerBusy || !crawler.running}
+                onClick={() => crawlerAction("stop")}
               >
-                Sau <ChevronRight size={16} />
+                <Square size={16} /> Dừng thu thập
+              </button>
+              <button
+                type="button"
+                className="crawler-stop"
+                disabled={
+                  crawlerBusy ||
+                  !(
+                    crawler.pipeline?.spark?.running ||
+                    crawler.pipeline?.storage?.running
+                  )
+                }
+                onClick={stopPipeline}
+              >
+                Dừng toàn bộ pipeline
+              </button>
+            </form>
+            {crawlerError && <p className="crawler-error">{crawlerError}</p>}
+            {crawler.run && (
+              <div className={`pipeline-progress ${crawler.run.phase}`}>
+                <div className="pipeline-progress-head">
+                  <strong>
+                    {crawler.run.phase === "completed"
+                      ? "Đã xử lý hoàn tất"
+                      : crawler.run.phase === "warning"
+                        ? "Pipeline cần kiểm tra"
+                        : crawler.run.phase === "saving"
+                          ? "Đang lưu kết quả"
+                          : crawler.run.phase === "analyzing"
+                            ? "Đang phân tích bằng AI"
+                            : crawler.run.phase === "monitoring"
+                              ? "Đang theo dõi bình luận mới"
+                              : crawler.run.phase === "stopped"
+                                ? "Đã dừng theo dõi"
+                                : "Đang thu thập bình luận"}
+                  </strong>
+                  <span>
+                    {crawler.run.mode === "continue"
+                      ? `${fmt(crawler.run.stored)} bình luận mới đã lưu`
+                      : `${fmt(crawler.run.stored)}/${fmt(crawler.run.downstream_target || crawler.run.target)} đã lưu`}
+                  </span>
+                </div>
+                <div className="pipeline-progress-track">
+                  <span
+                    style={{
+                      width: `${
+                        crawler.run.mode === "continue"
+                          ? crawler.run.crawler_sent
+                            ? Math.min(
+                                100,
+                                Math.round(
+                                  (crawler.run.stored /
+                                    Math.max(1, crawler.run.crawler_sent)) *
+                                    100,
+                                ),
+                              )
+                            : 0
+                          : Math.min(
+                              100,
+                              Math.round(
+                                (crawler.run.stored /
+                                  Math.max(
+                                    1,
+                                    crawler.run.downstream_target ||
+                                      crawler.run.target,
+                                  )) *
+                                  100,
+                              ),
+                            )
+                      }%`,
+                    }}
+                  />
+                </div>
+                <div className="pipeline-progress-stats">
+                  <span>
+                    {crawler.run.mode === "continue"
+                      ? `Bình luận mới phát hiện: ${fmt(crawler.run.crawler_sent)}`
+                      : `Thu thập: ${fmt(crawler.run.crawler_sent)}/${fmt(crawler.run.target)}`}
+                  </span>
+                  <span>AI: {fmt(crawler.run.spark_processed)}</span>
+                  <span>Đã lưu: {fmt(crawler.run.stored)}</span>
+                  {crawler.run.mode === "continue" &&
+                    crawler.run.crawler_sent === 0 &&
+                    crawler.running && (
+                      <span>
+                        Đang chờ bình luận mới; Crawler kiểm tra theo chu kỳ.
+                      </span>
+                    )}
+                </div>
+                {crawler.run.phase === "completed" && (
+                  <p className="pipeline-success-text">
+                    {crawler.run.mode === "continue"
+                      ? "Đợt kiểm tra đã hoàn tất. Crawler tiếp tục theo dõi bình luận mới."
+                      : "Tất cả bình luận gửi thành công đã được xử lý và lưu. Dashboard đã cập nhật số liệu."}
+                  </p>
+                )}
+              </div>
+            )}
+            {pipelineNotice && (
+              <div
+                className={`pipeline-toast ${pipelineNotice.type}`}
+                role="status"
+                aria-live="polite"
+              >
+                <div>
+                  <strong>{pipelineNotice.title}</strong>
+                  <p>{pipelineNotice.message}</p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setPipelineNotice(null)}
+                  aria-label="Đóng thông báo"
+                >
+                  ×
+                </button>
+              </div>
+            )}
+            {crawler.video_id && (
+              <p className="crawler-note">
+                Video hiện tại: <strong>{crawler.video_id}</strong> · Pipeline
+                tự động: Storage Consumer + Spark. Sau khi xử lý, nhấn “Làm mới”
+                để cập nhật biểu đồ.
+              </p>
+            )}
+            {crawler.pipeline && (
+              <p className="crawler-note">
+                Pipeline: Storage{" "}
+                {crawler.pipeline.storage?.running ? "đang chạy" : "đã dừng"} ·
+                Spark{" "}
+                {crawler.pipeline.spark?.running ? "đang chạy" : "đã dừng"}
+              </p>
+            )}
+            <details className="crawler-logs">
+              <summary>Xem nhật ký thu thập</summary>
+              <pre>{crawler.log_tail || "Chưa có nhật ký"}</pre>
+            </details>
+          </section>
+          <section className="filter-card">
+            <div className="filter-header">
+              <h3>Bộ lọc phân tích</h3>
+              <button className="clear-btn" onClick={resetFilters}>
+                <FilterX size={16} /> Xóa bộ lọc
               </button>
             </div>
+            <div className="filter-grid">
+              <FilterSelect
+                label="Video"
+                value={filters.video_id}
+                onChange={(v) => updateFilter("video_id", v)}
+                options={options.videos}
+              />
+              <FilterSelect
+                label="Nhóm thực thể"
+                value={filters.entity_group}
+                onChange={(v) => updateFilter("entity_group", v)}
+                options={ENTITY_GROUPS}
+              />
+              <FilterSelect
+                label={
+                  filters.entity_group
+                    ? "Thực thể (tên chuẩn)"
+                    : "Thực thể (chọn nhóm trước)"
+                }
+                value={filters.entity}
+                onChange={(v) => updateFilter("entity", v)}
+                options={options.entities
+                  .filter(
+                    (e) =>
+                      filters.entity_group &&
+                      e.entity_type === filters.entity_group,
+                  )
+                  .map((e) => ({
+                    value: e.value,
+                    label: `${e.label} (${e.count ?? 0})${filters.entity_group ? "" : ` · ${e.entity_type}`}`,
+                  }))
+                  .filter(
+                    (e, i, all) =>
+                      all.findIndex((x) => x.value === e.value) === i,
+                  )}
+              />
+              <FilterSelect
+                label="Khía cạnh"
+                value={filters.aspect}
+                onChange={(v) => updateFilter("aspect", v)}
+                options={options.aspects}
+              />
+              <FilterSelect
+                label="Cảm xúc"
+                value={filters.sentiment}
+                onChange={(v) => updateFilter("sentiment", v)}
+                options={[
+                  { value: "POS", label: "Tích cực (POS)" },
+                  { value: "NEG", label: "Tiêu cực (NEG)" },
+                  { value: "NEU", label: "Trung lập (NEU)" },
+                ]}
+              />
+              <label className="filter-field">
+                <span>Từ ngày</span>
+                <input
+                  type="date"
+                  value={filters.start_date}
+                  max={filters.end_date || undefined}
+                  onChange={(e) => updateFilter("start_date", e.target.value)}
+                />
+              </label>
+              <label className="filter-field">
+                <span>Đến ngày</span>
+                <input
+                  type="date"
+                  value={filters.end_date}
+                  min={filters.start_date || undefined}
+                  onChange={(e) => updateFilter("end_date", e.target.value)}
+                />
+              </label>
+            </div>
+          </section>
+          <div className="stats-grid">
+            <StatCard
+              title="Bình luận phù hợp"
+              value={overview.total_comments}
+              Icon={MessageSquare}
+            />
+            <StatCard
+              title="ABSA Triplets"
+              value={overview.total_aspects}
+              Icon={Layers}
+            />
+            <StatCard
+              title="Video"
+              value={overview.total_videos}
+              Icon={Video}
+            />
+            <StatCard
+              title="Entities"
+              value={overview.total_entities}
+              Icon={Users}
+            />
           </div>
-        </section>
+          <div className="charts-grid">
+            <ChartCard title="Phân bố cảm xúc" hint="Đếm theo ABSA triplets">
+              {sentiments.length ? (
+                <ResponsiveContainer width="100%" height={270}>
+                  <PieChart>
+                    <Pie
+                      data={sentiments}
+                      dataKey="count"
+                      nameKey="sentiment"
+                      cx="50%"
+                      cy="50%"
+                      outerRadius={90}
+                      label
+                    >
+                      {sentiments.map((s, i) => (
+                        <Cell
+                          key={i}
+                          fill={SENTIMENT_COLORS[s.sentiment] || "#5b45d6"}
+                        />
+                      ))}
+                    </Pie>
+                    <Tooltip />
+                    <Legend />
+                  </PieChart>
+                </ResponsiveContainer>
+              ) : (
+                <Empty />
+              )}
+            </ChartCard>
+            <ChartCard
+              title="Cảm xúc theo thực thể đã chuẩn hóa"
+              hint="POS / NEG / NEU"
+            >
+              <SentimentBars data={entitySentiments} />
+            </ChartCard>
+            <ChartCard
+              title="Cảm xúc theo khía cạnh"
+              hint="VOCAL, DANCE, PERFORMANCE..."
+            >
+              <SentimentBars data={aspectSentiments} />
+            </ChartCard>
+            <ChartCard
+              title="So sánh cảm xúc theo video"
+              hint="Số lượt đánh giá ABSA"
+            >
+              <SentimentBars data={videos} dataKey="video_id" />
+            </ChartCard>
+            <ChartCard
+              title="Xu hướng cảm xúc theo thời gian"
+              hint="Theo ngày đăng bình luận"
+            >
+              {timeline.length ? (
+                <ResponsiveContainer width="100%" height={280}>
+                  <LineChart data={timeline}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis
+                      dataKey="date"
+                      tickFormatter={dateLabel}
+                      tick={{ fontSize: 11 }}
+                    />
+                    <YAxis allowDecimals={false} />
+                    <Tooltip labelFormatter={dateLabel} />
+                    <Legend />
+                    {["POS", "NEG", "NEU"].map((s) => (
+                      <Line
+                        key={s}
+                        type="monotone"
+                        dataKey={s}
+                        stroke={SENTIMENT_COLORS[s]}
+                        strokeWidth={2}
+                        dot={false}
+                      />
+                    ))}
+                  </LineChart>
+                </ResponsiveContainer>
+              ) : (
+                <Empty />
+              )}
+            </ChartCard>
+            <ChartCard
+              title="Số bình luận theo thời gian"
+              hint="Đếm bình luận duy nhất"
+            >
+              {trends.length ? (
+                <ResponsiveContainer width="100%" height={280}>
+                  <LineChart data={trends}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis
+                      dataKey="date"
+                      tickFormatter={dateLabel}
+                      tick={{ fontSize: 11 }}
+                    />
+                    <YAxis allowDecimals={false} />
+                    <Tooltip labelFormatter={dateLabel} />
+                    <Line
+                      type="monotone"
+                      dataKey="count"
+                      stroke="#5b45d6"
+                      strokeWidth={3}
+                      dot={false}
+                    />
+                  </LineChart>
+                </ResponsiveContainer>
+              ) : (
+                <Empty />
+              )}
+            </ChartCard>
+          </div>
+          <section className="comments-card">
+            <div className="table-header">
+              <div>
+                <h3>Khám phá bình luận YouTube</h3>
+                <p className="table-subtitle">
+                  {fmt(comments.total)} bình luận phù hợp ·{" "}
+                  {comments.search_backend === "elasticsearch"
+                    ? "Elasticsearch Full-text Search"
+                    : "PostgreSQL Analytics"}
+                </p>
+              </div>
+              <form
+                className="search-box"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  setPage(0);
+                  setSearch(searchText.trim());
+                }}
+              >
+                <Search size={17} />
+                <input
+                  placeholder="Từ khóa, tác giả, video ID..."
+                  value={searchText}
+                  onChange={(e) => setSearchText(e.target.value)}
+                />
+                <button type="submit">Tìm</button>
+              </form>
+            </div>
+            <div className="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Comment ID</th>
+                    <th>Tác giả</th>
+                    <th>Nội dung</th>
+                    <th>Video</th>
+                    <th>Ngày đăng</th>
+                    <th>Phân tích AI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {comments.items.map((comment) => (
+                    <tr key={comment.comment_id}>
+                      <td className="id-cell" title={comment.comment_id}>
+                        {comment.comment_id}
+                      </td>
+                      <td>{comment.author || "Không rõ"}</td>
+                      <td className="comment-text">
+                        {comment.raw_text || comment.cleaned_text}
+                      </td>
+                      <td className="id-cell">{comment.video_id}</td>
+                      <td>
+                        {comment.published_at
+                          ? new Date(comment.published_at).toLocaleDateString(
+                              "vi-VN",
+                            )
+                          : "—"}
+                      </td>
+                      <td>
+                        <div className="ai-summary">
+                          {(comment.entities_json || []).length} entities ·{" "}
+                          {(comment.opinions_json || []).length} opinions
+                        </div>
+                        <button
+                          className="detail-btn"
+                          onClick={() => openCommentDetail(comment.comment_id)}
+                        >
+                          <Eye size={14} /> Chi tiết AI
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                  {!comments.items.length && (
+                    <tr>
+                      <td colSpan="6" className="empty">
+                        Không có bình luận phù hợp
+                      </td>
+                    </tr>
+                  )}
+                </tbody>
+              </table>
+            </div>
+            <div className="pagination">
+              <span>
+                Trang {page + 1}/{totalPages} · {fmt(comments.total)} bình luận
+              </span>
+              <div>
+                <button
+                  disabled={page === 0 || loading}
+                  onClick={() => setPage((p) => Math.max(0, p - 1))}
+                >
+                  <ChevronLeft size={16} /> Trước
+                </button>
+                <button
+                  disabled={page + 1 >= totalPages || loading}
+                  onClick={() => setPage((p) => p + 1)}
+                >
+                  Sau <ChevronRight size={16} />
+                </button>
+              </div>
+            </div>
+          </section>
         </div>
         {(detailLoading || detailError || selectedComment) && (
           <div
@@ -971,7 +1345,6 @@ function App() {
             >
               <header className="detail-modal-header">
                 <div>
-                  <p className="eyebrow">ENTITY-CENTRIC ABSA</p>
                   <h2>Chi tiết phân tích bình luận</h2>
                 </div>
                 <button

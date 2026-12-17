@@ -66,7 +66,7 @@ def setup_logging(log_file: Path):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--bootstrap-servers", default="localhost:9092")
+    parser.add_argument("--bootstrap-servers", default="localhost:19092")
     parser.add_argument("--topic", default="raw-comment")
     parser.add_argument("--group-id", default="raw-comment-consumer-group")
     parser.add_argument(

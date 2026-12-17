@@ -1,5 +1,4 @@
-```txt
-# YouTube API
+﻿# YouTube API
 google-api-python-client
 python-dotenv
 
@@ -11,7 +10,7 @@ kafka-python
 pandas
 tqdm
 
-# Spark Structured Streaming
+# Spark
 pyspark==4.2.0
 
 # Deep Learning
@@ -26,7 +25,7 @@ sentencepiece
 # Vietnamese NLP
 underthesea
 
-# FastAPI / AI Service / Dashboard Backend
+# FastAPI
 fastapi
 uvicorn[standard]
 pydantic
@@ -40,4 +39,3 @@ elasticsearch>=8.15,<9
 
 # HTTP
 requests
-```
