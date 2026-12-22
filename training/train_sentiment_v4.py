@@ -77,7 +77,6 @@ ASPECTS = {
     "INTERACTION",
     "PERSONALITY",
     "AWARD_RESULT",
-    "EDITING",
 }
 
 
