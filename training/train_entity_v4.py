@@ -212,7 +212,7 @@ def load_glued_aliases():
             alias = alias.strip()
 
             if (
-                len(alias) >= 4
+                (len(alias) >= 4 or alias.casefold() in {"rhy", "cap"})
                 and re.fullmatch(
                     r"\w+",
                     alias,
@@ -220,6 +220,9 @@ def load_glued_aliases():
                 )
             ):
                 aliases.add(alias.casefold())
+
+    # Explicit short artist aliases used in glued names only.
+    aliases.update({"rhy", "cap"})
 
     return tuple(
         sorted(
@@ -759,7 +762,7 @@ def main():
     )
 
     print("\n===== TRAINING COMPLETED =====")
-    print("GPU:", torch.cuda.get_device_name(0))
+    print("GPU:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "CPU")
     print("Model saved to:", OUTPUT_DIR)
 
 

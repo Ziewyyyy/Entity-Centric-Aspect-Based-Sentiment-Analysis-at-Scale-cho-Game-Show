@@ -1,6 +1,6 @@
 param(
     [string]$InputPath,
-    [string]$BootstrapServers = "localhost:9092",
+    [string]$BootstrapServers = "localhost:19092",
     [string]$Topic = "raw-comment",
     [string]$LogFile,
     [int]$DeliveryTimeoutMs = 60000,

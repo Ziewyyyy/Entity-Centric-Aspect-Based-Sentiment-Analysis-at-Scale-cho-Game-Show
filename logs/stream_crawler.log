@@ -6,3 +6,230 @@
 2026-11-20 22:01:03,445 WARNING GETPID [youtube-stream-crawler#producer-1] [thrd:main]: Failed to acquire idempotence PID from broker 127.0.0.1:9092/1: Broker: Coordinator load in progress: retrying
 2026-11-20 22:01:03,976 INFO POLL video=VeCy5mfAdg8 new=20 sent=20 failed=0 pending=0
 2026-11-20 22:11:03,178 INFO STOPPED total_sent=20 pending=0
+2026-12-19 16:37:05,410 INFO VIDEO_INFO_REQUEST video=iiL1XDZe-JM attempt=1/4
+2026-12-19 16:37:05,766 INFO VIDEO_INFO_OK video=iiL1XDZe-JM
+2026-12-19 16:37:05,766 INFO WATCH video=iiL1XDZe-JM title='WALK - HURRYKNG, Pháp Kiều, ISAAC, HIEUTHUHAI, Negav quá oke | Anh Trai Say Hi [Performance]'
+2026-12-19 16:37:05,766 INFO QUOTA estimate=2880 units/day (default limit 10000)
+2026-12-19 16:37:05,791 INFO START topic=raw-comment bootstrap=127.0.0.1:19092 interval=30s videos=['iiL1XDZe-JM']
+2026-12-19 16:37:05,791 INFO POLL_STATE video=iiL1XDZe-JM watermark_utc=None known_ids=0 initial=True
+2026-12-19 16:37:05,791 INFO COMMENTS_PAGE_REQUEST video=iiL1XDZe-JM order=time page=1
+2026-12-19 16:37:06,167 INFO COMMENTS_PAGE_RECEIVED video=iiL1XDZe-JM page=1 received=100 has_next=True new=100 seen=0 older=0 newest_utc=2026-12-16T13:52:31+00:00 oldest_utc=2024-08-19T07:05:25+00:00
+2026-12-19 16:37:06,167 INFO COMMENTS_PAGE_REQUEST video=iiL1XDZe-JM order=time page=2
+2026-12-19 16:37:06,516 INFO COMMENTS_PAGE_RECEIVED video=iiL1XDZe-JM page=2 received=100 has_next=True new=100 seen=0 older=0 newest_utc=2025-10-10T14:23:13+00:00 oldest_utc=2025-05-11T01:31:31+00:00
+2026-12-19 16:37:06,516 INFO INIT video=iiL1XDZe-JM known=200 backfill=200
+2026-12-19 16:37:07,829 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2038ms in state CONNECT)
+2026-12-19 16:37:09,908 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2047ms in state CONNECT)
+2026-12-19 16:37:11,978 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2040ms in state CONNECT)
+2026-12-19 16:37:14,468 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2041ms in state CONNECT)
+2026-12-19 16:37:16,885 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2045ms in state CONNECT)
+2026-12-19 16:37:18,960 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2044ms in state CONNECT)
+2026-12-19 16:37:21,033 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2042ms in state CONNECT)
+2026-12-19 16:37:23,149 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2038ms in state CONNECT)
+2026-12-19 16:37:25,704 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2043ms in state CONNECT)
+2026-12-19 16:37:27,949 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2043ms in state CONNECT)
+2026-12-19 16:37:30,023 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2043ms in state CONNECT)
+2026-12-19 16:37:32,096 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2042ms in state CONNECT)
+2026-12-19 16:37:34,382 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2038ms in state CONNECT)
+2026-12-19 16:37:36,784 INFO POLL video=iiL1XDZe-JM new=200 sent=0 failed=0 pending=200
+2026-12-19 16:37:36,939 ERROR FAIL [youtube-stream-crawler#producer-1] [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Connect to ipv4#127.0.0.1:19092 failed: Unknown error (after 2047ms in state CONNECT)
+2026-12-19 16:37:36,970 ERROR SEND_FAILED comment_id='UgyMNB7JHwWQRPSYxbl4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,971 ERROR SEND_FAILED comment_id='Ugz6juZVbetL6DhF9-V4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,971 ERROR SEND_FAILED comment_id='Ugy7LklL-tsyFZtJpHx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,971 ERROR SEND_FAILED comment_id='UgwiJJubiYcqr23FCpR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,971 ERROR SEND_FAILED comment_id='Ugw8uzM0hqVljKDhLmd4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,971 ERROR SEND_FAILED comment_id='UgwwjSwA3nO49Xnq4D94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,972 ERROR SEND_FAILED comment_id='UgwaOQWXnSxmX_rlRSx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,972 ERROR SEND_FAILED comment_id='UgwlvPLLHAlv8bxevD14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,972 ERROR SEND_FAILED comment_id='Ugz8b7UJh3AiNN3SOwN4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,972 ERROR SEND_FAILED comment_id='UgyyzuHXv-A4lSh_9Px4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,972 ERROR SEND_FAILED comment_id='Ugy4BYPIf54IQYT4I014AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,972 ERROR SEND_FAILED comment_id='UgxpjmdNrrjZU5ybtuF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,972 ERROR SEND_FAILED comment_id='UgypPfmhAXpZF4yE5Tx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,973 ERROR SEND_FAILED comment_id='UgxilXHb0DzxPzIUBNh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,973 ERROR SEND_FAILED comment_id='Ugxsoug2R5iKHG_7qRZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,973 ERROR SEND_FAILED comment_id='UgwAVORHpQleRSGz93J4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,973 ERROR SEND_FAILED comment_id='UgzehhPPNOm8Btf1NOF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,973 ERROR SEND_FAILED comment_id='UgzQjUtAgYayoxO5a514AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,973 ERROR SEND_FAILED comment_id='UgxNmyz_GsjEOUM3Xjl4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,973 ERROR SEND_FAILED comment_id='UgyKWqTo48PU5VGpIkh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='Ugw-grjsRBFpetJMbdZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='UgxIsxUfoAxJx2ZJKV94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='Ugwry7FPSjFUrvwOmj14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='Ugyk2AfhqxlDGaep2It4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='Ugy9Al1SiHrULch54HJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='UgyGJJAQwRGP_A-3cTR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='Ugz9YJyQJXiyfukzXxJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,974 ERROR SEND_FAILED comment_id='Ugyri45q1ZP1YdXSch94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='UgwAnFwh_04JV0DcraB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='UgzQAmO11wkmzIK2IeF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='UgzmACxn_5rPidoSuSJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='UgwhCuYJ5cMKJ9fxbB14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='UgyVMI9iEbmCrNtcXhJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='UgxVeubchtQ5lh7l51d4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='Ugwy9NZd82F6TDw0cxZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,975 ERROR SEND_FAILED comment_id='Ugxyw87iNX3LJTAzqZx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='Ugx8D_uRaNA8qDOo3bV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='UgwRPxFXBmfRst9WzOZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='Ugz10cJCYMz1I1jrakt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='UgyUh5-sKXvmuEqGE2R4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='UgyMJ8jIHvQ61Z8ZMS94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='UgyTWHGZm6IC1U8heTR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='Ugx-e4mzuuc7XgKBpHp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,976 ERROR SEND_FAILED comment_id='UgzFeAftprhv73dORZV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='UgypZC7tQh_wmll6F354AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='UgwEGXNv4oKbjGpW2CF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='Ugw0yPykOJWdD4mcbNh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='Ugyc8YbiaLP-jjnJPGd4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='UgxdMgq1Nv5-S9tzDht4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='UgzNhs_uWtD2bToYn0d4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='UgwiQP9k1VhIgq0K_xh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,977 ERROR SEND_FAILED comment_id='UgynV5luRfCZiMRKkcl4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,978 ERROR SEND_FAILED comment_id='Ugy5KcXhvH85h9rdzSt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,978 ERROR SEND_FAILED comment_id='Ugy8N5YC99C8FD199gh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,978 ERROR SEND_FAILED comment_id='UgwwRJPua_q14hiNRBt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,978 ERROR SEND_FAILED comment_id='UgwNv65ul6mG2acHS9h4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,978 ERROR SEND_FAILED comment_id='UgzWWh2zZlXJX20BAZt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,978 ERROR SEND_FAILED comment_id='UgzgHGIpyCs197m1IE14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,978 ERROR SEND_FAILED comment_id='UgyEPZmGlVCigBF3Xhx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='UgwwOi68HKPAAte1B394AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='Ugw6jtD-Vxp5ov4oPgl4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='Ugx_QoieI1wtEsp7sNF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='UgyaGghKtdH3-J2TWQx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='Ugz56k7Xn2n4AJ6wtC94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='UgxG0ZNfp5IelWg7g914AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='Ugza6jLs_FwTeMBURzJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,979 ERROR SEND_FAILED comment_id='UgyL9XUA5upHHQLF5_N4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='UgypQRAulqCoDVrEVkx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='UgzJAHz1cXiIxTGdjNp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='UgyA6u8oPEcmoYlpBGl4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='Ugy_FO-ps9XgTkPAOkF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='UgyPx61B8zazGj1GXTR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='Ugzq2SpNVH3oOGUQx9t4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='Ugx13SuZ02ibUTHdrl94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='UgxlLRDyr2V7Mq_WpqB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,980 ERROR SEND_FAILED comment_id='Ugwlh0qLtXAU6Q-GYLF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='Ugw8Jz3R-ieWEeeO8Yh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='Ugw5v7-7PAtNE9AqFpB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='UgwZtcXWOIKNKExo3Pp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='UgwJVfBCcslELxn5lwh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='UgxhxcZ3bWx1Tw-BxvJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='Ugyn-5LE4XSBnI9rf8d4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='UgxMF9702EckOAySJBB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='Ugw6BQnEyLzLADkRrQR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,981 ERROR SEND_FAILED comment_id='Ugy79582YzGCcVckChJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='UgywWy3lDtSW6DaeQL54AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='Ugz0BVD4Wjb18bE8fNl4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='UgzRmnqnYpOuBn6ViHZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='UgwJjJWFZy_s8ayGzFN4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='UgzXkFuSwq87EmKUABZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='UgyYjVv0ZElZLhTyhTR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='UgyN1WpBWtFPk-vzuH14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,982 ERROR SEND_FAILED comment_id='UgzLOfQZMTQcDrC3RdZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='UgyS1jk80D37tNiSqDx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='UgyGJMlWnWOLwRFIFwB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='Ugwq2l-o9E805qvCMvh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='UgycwR6n8J-H97gJapx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='UgxEzh0WV4Y48nvAA2B4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='UgwJgdRyB_vtUUEPooV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='Ugzk2sBwexRgjIrju2V4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,983 ERROR SEND_FAILED comment_id='UgyOoW6jYp0P2NYhW1V4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,984 ERROR SEND_FAILED comment_id='UgzXOYytOQ8D4qle8yJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,984 ERROR SEND_FAILED comment_id='UgydngJULJe_6QnRfw54AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,984 ERROR SEND_FAILED comment_id='Ugzss6MRACX-sDmI3AJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,984 ERROR SEND_FAILED comment_id='UgxpHrTv1vjtrVlqJkh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,984 ERROR SEND_FAILED comment_id='UgwoxjMQuCe1_axosiZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,984 ERROR SEND_FAILED comment_id='Ugy5eWi6BuPqrS8XjLJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,984 ERROR SEND_FAILED comment_id='UgyoBRL_KWVJWkuNHUR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='UgwSARwrB7qphQyULpB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='UgwSnqWQodKgWCsK7EZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='Ugx_8t9rLCCjzNlhiG54AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='Ugz_d5CV4bibmof-ZdN4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='Ugxtj07aAH_WP9PCCOB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='Ugyun7Ve9Vd7L7a1Yj14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='UgyK6cuynqovW2hm2CB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,985 ERROR SEND_FAILED comment_id='UgwMlRFe3-Z0RXS3nB94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='UgyNQRzDQ6-dY2hho9R4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='UgzZrAv5ntDmYCMxkVJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='UgykLSIk9iSSqVbPXo94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='Ugz8eX0HqX337OuYH1R4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='Ugw1mBooZHfwx0ASAOV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='UgxBTcfznQvJjDBhjAd4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='UgyO24FJ0ZQfYhzOaZV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='UgyPfFKjjXy6UA8leNt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,986 ERROR SEND_FAILED comment_id='UgzcFsnKpg0hS6Iug7F4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='UgwFLKvO5G9qKXpjQ0x4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='UgzHKsrvMv9-PD8nAPd4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='UgxhHXEzYgh9hIqFhTx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='Ugwry87n_8Ojzl67r954AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='UgxJfLoyMlz4MrCE9MR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='UgxeWjwdR4jn5KxgKAN4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='Ugw11k4pG86KyDerbbp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='Ugy8RgtlRoPH2ke-Eqt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,987 ERROR SEND_FAILED comment_id='UgwMswHnIyYNKttcmtB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgyoDxzs5ekSehex_Lp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='Ugw3sZYyOiRRFYTfEth4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgwhZVRvE6GGoDfzPqJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='Ugx7hpwah9cE4GATODZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgwwF3r3pU5rNem_LIh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgzNG7crUmZXxAK1IrV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgxOWG0kMfzGbtVHsmh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgxUMd3WFQkD9gXObel4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgwsfJvfDiLRSmz6c194AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,988 ERROR SEND_FAILED comment_id='UgwDmkFZE4SPOJVjP1J4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='UgwfKyPxcwNoPEtS9Sx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='Ugy51IywqaFwxDAOVe54AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='UgzgsDZpCT53ftTklNZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='UgzjDmOD9RtXuncyQfR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='UgxRlE65sn5E07bA3z14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='Ugxc4GGIxH68mwOhnvt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='Ugx9sr1l8j47WaroWaJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='UgzdmAXzV07xfrYwuWZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,989 ERROR SEND_FAILED comment_id='Ugx8gXs0wm4lFn9LHTp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='Ugy8cFWqD8JM339SjDN4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='UgxhbBoQX8BVW_7tgbd4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='Ugy-pJev71GOWbGeoT94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='UgxgsKCjx9FCbZdxeWp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='UgxpOE8cuuH4FoM8g694AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='Ugwyr0hBiizt0ptiY_94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='UgyO01h3t3rdJnmGjsp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='UgxIb9MqqbUJ_jcJZsJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,990 ERROR SEND_FAILED comment_id='UgyKwuxU1luPrUFJ7jh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='Ugw1dzXCkNTFxBjpRXZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='UgxMJo9gFZwGEM3_ajR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='UgxPbJSACD_OfkUoWHp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='Ugy6-FHN6_PlvJ3Nfvp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='UgxC_f4Pzn-YmNBs-bd4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='UgxdhXoWAUI4ZkrdRGR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='UgxG29OEmE5cTPLWmKJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='UgxDA4Y0wy5VWofFdPB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,991 ERROR SEND_FAILED comment_id='UgwQUs1LH2W0JF4thJt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='UgzDBdLRNXrE2YiZEJF4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='UgzyYDV-phtcKQeFUtt4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='UgxeP-TNcsPxoJt3h3V4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='UgwD9Uad1MprtkiViLV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='UgyMhHHM8jgDci4v2c94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='UgxuVUynqxLSpZoVW314AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='UgzA2nUxzqgRX1Chc4l4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,992 ERROR SEND_FAILED comment_id='Ugz-k7YA4Ywq9LDyAUZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='Ugz3d_k51LuPcS40crx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='UgxMzO8X4gJkDZLy6YJ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='Ugyu6884R0xUxwFi9pV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='Ugwrx4xZReoYewYLRQh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='UgxjeojEcr5NAJpy5JR4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='UgyN0EgncpdBZyrc_GZ4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='UgyE0b31S-ePsttaIgV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='UgwFbNb53VXseTZN6u14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='UgxR8siWAq0oA5Zj0U54AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,993 ERROR SEND_FAILED comment_id='UgwC5fI0xe-hL9biJTh4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='UgzDt2uhzUj9z38a1Gd4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='UgyZJw0JVSTiz0IV3PV4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='UgyAW0zGzuSv2V8c_Sx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='UgzcW8AXg5TAPU1v9O14AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='Ugx94UdLmCVrAXIu3G94AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='Ugz5M-RndSQ6WNVuygp4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='UgwiZ8dAHCLr_nZb5bx4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='Ugyx3bHpwmdOODsEkil4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,994 ERROR SEND_FAILED comment_id='UgxkcrYnZHCte38kyTB4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,995 ERROR SEND_FAILED comment_id='Ugwo0wM8D1UVDKYG8-F4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,995 ERROR SEND_FAILED comment_id='UgyxJ1-koKpmfUAQ7vl4AaABAg' error=KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}
+2026-12-19 16:37:36,996 INFO STOPPED total_sent=0 pending=0

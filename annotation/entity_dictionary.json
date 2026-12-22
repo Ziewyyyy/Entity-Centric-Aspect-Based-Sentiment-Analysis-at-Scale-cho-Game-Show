@@ -7,7 +7,19 @@
         "Atus",
         "ATUS",
         "Anh Tú",
-        "Anh tu atus"
+        "Anh tu atus",
+        "Voi Anh tú",
+        "Anh Tú Voi",
+        "Báo Bản Đôn",
+        "A tú",
+        "Anh Tú Vbđ",
+        "Voi",
+        "4ATus",
+        "Anh Tus",
+        "Anh Tú Voiiii",
+        "VBĐ Anh Tú",
+        "Tú Tus",
+        "(Voi)Anh Tú"
       ]
     },
     {
@@ -17,7 +29,9 @@
         "Negav",
         "An",
         "NEGIV",
-        "Đặng Thành An"
+        "Đặng Thành An",
+        "An",
+        "gíp"
       ]
     },
     {
@@ -31,7 +45,20 @@
       "aliases": [
         "buitruonglinh",
         "Bui truong linh",
-        "bui trường linh"
+        "bui trường linh",
+        "linh",
+        "BTL"
+      ]
+    },
+    {
+      "canonical_name": "Quang Trung",
+      "aliases": [
+        "Quang Trung",
+        "QT",
+        "Trung",
+        "QTrung",
+        "Tran Quang Trung",
+        "Trần Quang Trung"
       ]
     },
     {
@@ -39,7 +66,17 @@
       "aliases": [
         "Isaac",
         "ISAAC",
-        "Phạm Lưu Tuấn Tài"
+        "Phạm Lưu Tuấn Tài",
+        "anh xái",
+        "A xái",
+        "Xái"
+      ]
+    },
+    {
+      "canonical_name": "Diệu Nhi",
+      "aliases": [
+        "Diệu",
+        "Nhi"
       ]
     },
     {
@@ -54,7 +91,13 @@
         "Rai đơ",
         "Nguyễn Quang Anh",
         "Rhy",
-        "Ryder"
+        "Ryder",
+        "Rhyan",
+        "CapRhy",
+        "RhyCap",
+        "Rhyde",
+        "Rhyser",
+        "rhyderrrrrrr"
       ]
     },
     {
@@ -63,7 +106,24 @@
         "HURRYKNG",
         "HurryKng",
         "Hurry",
-        "phạm bảo khang"  
+        "phạm bảo khang",
+        "Hurrying",
+        "2 khang",
+        "Hai Khang",
+        "2Khang",
+        "HurrKng"
+      ]
+    },
+    {
+      "canonical_name": "Phạm Đình Thái Ngân",
+      "aliases": [
+        "Phạm Đình Thái Ngân",
+        "Phạm Đình Thái",
+        "Thái Ngân",
+        "Ngân",
+        "PĐTN",
+        "PĐTNGÂN",
+        "PĐTNGAN"
       ]
     },
     {
@@ -96,6 +156,11 @@
       ]
     },
     {
+      "canonical_name": "Kewtie",
+      "aliases": [
+      ]
+    },
+    {
       "canonical_name": "CONGB",
       "aliases": [
         "CONGB",
@@ -111,7 +176,14 @@
       "aliases": [
         "QuânAP",
         "Quân",
-        "Quân AP"
+        "Quân AP",
+        "Quan A.P",
+        "Quan A.P",
+        "Anh Quan",
+        "Quân A P",
+        "quân qp",
+        "quânn",
+        "Quân apppppppp"
       ]
     },
     {
@@ -125,7 +197,8 @@
         "HTH",
         "Hiếuu",
         "đội trưởng Trần",
-        "Trần Minh Hiếu"
+        "Trần Minh Hiếu",
+        "hiếu thu hai"
       ]
     },
     {
@@ -142,6 +215,15 @@
         "Erik",
         "ERIK",
         "Lê Trung Thành"
+      ]
+    },
+    {
+      "canonical_name": "Song Luân",
+      "aliases": [
+        "Song Luân",
+        "SL",
+        "Luân",
+        "S Luân"
       ]
     },
     {
@@ -166,7 +248,8 @@
       "aliases": [
         "WEAN",
         "Wean",
-        "Wean Lê"
+        "Wean Lê",
+        "weann"
       ]
     },
     {
@@ -195,6 +278,25 @@
       ]
     },
     {
+      "canonical_name": "Captain",
+      "aliases": [
+        "Cap",
+        "Captain boy",
+        "CAPTAINBOY",
+        "captian"
+      ]
+    },
+    {
+      "canonical_name": "Gemini Hùng Huỳnh",
+      "aliases": [
+        "Gemini",
+        "Hùng Huỳnh",
+        "Huỳnh Hùng",
+        "Hung Huynh",
+        "Huỳnh"
+      ]
+    },
+    {
       "canonical_name": "Hải Đăng Doo",
       "aliases": [
         "Hải Đăng Doo",
@@ -208,7 +310,12 @@
       "aliases": [
         "Pháp Kiều",
         "Kiều",
-        "PHAPKIEU"
+        "PHAPKIEU",
+        "Anhphap kieu",
+        "Nguyen Thien Phap",
+        "Nguyễn Thiện Pháp",
+        "P . Kiều"
+
       ]
     },
     {
@@ -228,7 +335,29 @@
         "Dương Domic",
         "Dương",
         "duong domic",
-        "dương dmic"
+        "dương dmic",
+        "bống dương",
+        "dương domicc"
+      ]
+    },
+    {
+      "canonical_name": "Phạm Anh Duy",
+      "aliases": [
+        "Phạm Anh Duy",
+        "Duy",
+        "P.A.D",
+        "PAD",
+        "Anh Duy"
+      ]
+    },
+    {
+      "canonical_name": "Lâm Bảo Ngọc",
+      "aliases": [
+        "Ngọc",
+        "Bảo Ngọc",
+        "LBN",
+        "Lam Bao Ngoc",
+        "Lâm Bảo NNgọc"
       ]
     },
     {
@@ -236,6 +365,18 @@
       "aliases": [
         "Trúc Nhân",
         "Truc Nhan"
+      ]
+    },
+    {
+      "canonical_name": "Ali Hoàng Dương",
+      "aliases": [
+        "Ali",
+        "Hoàng Dương",
+        "Miseo",
+        "Miseo Ali Hoàng Dương",
+        "Ali Hoàng Dương Miseo",
+        "A L I",
+        "Miseoooo"
       ]
     },
     {
@@ -254,7 +395,8 @@
       "aliases": [
         "Team Ngáo Ngơ",
         "boyband toàn cầu",
-        "Team HIEUTHUHAI"
+        "Team HIEUTHUHAI",
+        "Team HTH2"
       ]
     },
     {
@@ -311,6 +453,16 @@
       ]
     },
     {
+      "canonical_name": "Team Quân A.P",
+      "aliases": [
+        "Team Quân",
+        "Team Ap",
+        "team Q A.P",
+        "Team Regret",
+        "Team Quân A P"
+      ]
+    },
+    {
       "canonical_name": "team Secret",
       "aliases": [
         "team trái câyy",
@@ -347,7 +499,10 @@
     },
     {
       "canonical_name": "ICON",
-      "aliases": [],
+      "aliases": [
+        "I.C.O.N",
+        "i c o n"
+      ],
       "video_id": "IkEQEdqsgeQ"
     },
     {
@@ -370,7 +525,8 @@
       "canonical_name": "Ngáo Ngơ",
       "aliases": [
         "Ngao Ngo",
-        "nhà ngáo"
+        "nhà ngáo",
+        "Nhà Ngáo Ngơ"
       ],
       "video_id": "TM9SGdrOMsk"
     },
@@ -456,7 +612,11 @@
     },
     {
       "canonical_name": "Regret",
-      "aliases": []
+      "aliases": [
+        "reret",
+        "regres",
+        "REGRUE"
+      ]
     },
     {
       "canonical_name": "Ngân nga",
@@ -1007,7 +1167,10 @@
         "Season 1",
         "Mua 1",
         "Anh trai say hi first",
-        "mùa đầu"
+        "mùa đầu",
+        "Anh Trai “Say Hi”",
+        "Trai say hi",
+        "a trai say hiiii"
       ]
     },
     {

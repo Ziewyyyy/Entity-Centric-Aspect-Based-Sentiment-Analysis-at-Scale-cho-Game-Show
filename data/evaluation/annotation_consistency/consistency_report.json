@@ -1,0 +1,87 @@
+{
+  "input": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\data\\labeled\\label_studio_export.json",
+  "dataset": {
+    "input_tasks": 2980,
+    "valid_comments": 2973,
+    "invalid_comments": 7
+  },
+  "parameters": {
+    "tfidf_char_ngrams": [
+      2,
+      4
+    ],
+    "similarity_threshold": 0.7,
+    "top_k_per_view": 5,
+    "context_window_tokens": 2,
+    "dictionary": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\annotation\\entity_dictionary.json",
+    "annotator": null,
+    "guideline": "ABSA v1.1 (selected heuristic rules)"
+  },
+  "candidate_pairs": 1886,
+  "retained_pairs": 1611,
+  "pairs_with_comparable_labels": 644,
+  "comments_with_comparable_labels": 508,
+  "comment_coverage": 0.1708711738984191,
+  "metrics": {
+    "entity": {
+      "checked": 661,
+      "consistent": 637,
+      "potential_conflicts": 24,
+      "score": 0.9636913767019667
+    },
+    "opinion_boundary": {
+      "checked": 189,
+      "consistent": 175,
+      "potential_conflicts": 14,
+      "score": 0.9259259259259259
+    },
+    "aspect": {
+      "checked": 174,
+      "consistent": 149,
+      "potential_conflicts": 25,
+      "score": 0.8563218390804598
+    },
+    "sentiment": {
+      "checked": 174,
+      "consistent": 174,
+      "potential_conflicts": 0,
+      "score": 1.0
+    },
+    "relation": {
+      "checked": 32,
+      "consistent": 32,
+      "potential_conflicts": 0,
+      "score": 1.0
+    }
+  },
+  "overall": {
+    "checks": 1230,
+    "consistent": 1167,
+    "potential_conflicts": 63,
+    "consistency_score": 0.948780487804878
+  },
+  "guideline_flags": {
+    "missing_aspect": 11,
+    "missing_sentiment": 12,
+    "opinion_outer_whitespace": 5,
+    "reversed_relation_normalized": 10,
+    "possible_missing_negation": 1,
+    "suspicious_entity_boundary": 1,
+    "unlabeled_relation_normalized": 15,
+    "dictionary_type_candidate": 1
+  },
+  "total_audit_rows": 44,
+  "notes": [
+    "One submitted annotation per comment; multiple annotations skipped unless --annotator selects one.",
+    "Candidate retrieval uses raw and generic masked text, plus exact local windows around annotations searched in every comment; it is lexical, not semantic.",
+    "Local-only candidates lack whole-comment similarity in CSV; similarity never substitutes an exact-window match for cosine similarity.",
+    "Near pairs compare only overlapping aligned span groups with matching local token context; same-template pairs are also considered.",
+    "Entity type comparison requires identical normalized mention or a common unambiguous dictionary type; absent/misaligned extraction is a possible conflict.",
+    "Opinion score considers extraction/boundary; aspect and sentiment require the same normalized evaluation core and matching context, labels present on both.",
+    "Relation score uses matched endpoints in identical masked templates; only links present on at least one side are counted.",
+    "Both sides empty, unknown attributes, and unaligned spans are not automatically treated as agreements. Null means no comparable observations.",
+    "Overall is the micro ratio of consistent checks to comparable checks; frequent patterns/pairs can receive more weight. Per-comment scores likewise use selected neighbors only.",
+    "Heuristic flags are candidates for human review, not verified errors; the numbers are neither model accuracy nor Cohen's kappa.",
+    "No input labels are edited. Existing reports in output directory will be overwritten."
+  ]
+}

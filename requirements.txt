@@ -1,41 +1,45 @@
-﻿# YouTube API
-google-api-python-client
-python-dotenv
+$deps = @(
+"# YouTube API"
+"google-api-python-client"
+"python-dotenv"
+""
+"# Kafka"
+"confluent-kafka>=2.6,<3"
+"kafka-python"
+""
+"# Data Processing"
+"pandas"
+"tqdm"
+""
+"# Spark"
+"pyspark==4.2.0"
+""
+"# Deep Learning"
+"torch"
+"transformers"
+"datasets"
+"accelerate"
+"seqeval"
+"scikit-learn"
+"sentencepiece"
+""
+"# Vietnamese NLP"
+"underthesea"
+""
+"# FastAPI"
+"fastapi"
+"uvicorn[standard]"
+"pydantic"
+""
+"# PostgreSQL"
+"psycopg2-binary"
+"sqlalchemy"
+""
+"# Elasticsearch"
+"elasticsearch>=8.15,<9"
+""
+"# HTTP"
+"requests"
+)
 
-# Kafka
-confluent-kafka>=2.6,<3
-kafka-python
-
-# Data Processing
-pandas
-tqdm
-
-# Spark
-pyspark==4.2.0
-
-# Deep Learning
-torch
-transformers
-datasets
-accelerate
-seqeval
-scikit-learn
-sentencepiece
-
-# Vietnamese NLP
-underthesea
-
-# FastAPI
-fastapi
-uvicorn[standard]
-pydantic
-
-# PostgreSQL
-psycopg2-binary
-sqlalchemy
-
-# Elasticsearch
-elasticsearch>=8.15,<9
-
-# HTTP
-requests
+Set-Content -Path requirements.txt -Value $deps -Encoding UTF8

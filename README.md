@@ -462,3 +462,6 @@ cd ..
 
 Không sử dụng `docker compose down -v` nếu muốn giữ lại
 dữ liệu được lưu trong Docker volumes.
+
+Set-ExecutionPolicy -Scope Process Bypass
+  .\reset_pipeline.ps1
