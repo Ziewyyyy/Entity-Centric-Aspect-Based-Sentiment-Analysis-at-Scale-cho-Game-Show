@@ -35,7 +35,11 @@ class SentimentAnalysisPipeline:
         self.entity_predictor = EntityPredictor()
 
         print("Loading Opinion Predictor...")
-        self.opinion_predictor = OpinionPredictor()
+        if os.getenv("ABSA_OPINION_CASCADE", "0") == "1":
+            from serving.cascade_opinion_predictor import ConfidenceBasedOpinionCascade
+            self.opinion_predictor = ConfidenceBasedOpinionCascade()
+        else:
+            self.opinion_predictor = OpinionPredictor()
 
         print("Loading Relation Predictor...")
         self.relation_predictor = RelationPredictor()
