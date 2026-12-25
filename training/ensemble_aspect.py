@@ -83,7 +83,7 @@ def phobert_probs(rows, model_dir, batch_size, max_length, device):
 
 def svm_probs(model, inputs, temperature):
     clf = model.named_steps["classifier"]
-    scores = model.decision_function(inputs)
+    scores = clf.decision_function(inputs)
     if scores.ndim == 1:
         scores = np.column_stack([-scores, scores])
     return align_columns(softmax(scores, temperature), clf.classes_, LABELS)
