@@ -186,7 +186,7 @@ class OpinionPredictor:
     # ========================================================
 
     @staticmethod
-    def decode_entities(text, words, predictions):
+    def decode_entities(text, words, predictions, confidences=None):
 
         opinions = []
 
@@ -206,10 +206,7 @@ class OpinionPredictor:
 
                 current = None
 
-        for word, label in zip(
-            words,
-            predictions,
-        ):
+        for i, (word, label) in enumerate(zip(words, predictions)):
 
             if label == "O":
                 flush()
@@ -240,6 +237,9 @@ class OpinionPredictor:
                 # Continue current BIO entity
                 current["end"] = word["end"]
 
+            if confidences is not None:
+                current["confidence"] = min(current.get("confidence", 1.0), confidences[i])
+
         flush()
 
         return opinions
@@ -249,7 +249,7 @@ class OpinionPredictor:
     # ========================================================
 
     @torch.inference_mode()
-    def predict(self, text):
+    def predict(self, text, include_confidence=False):
 
         if not isinstance(text, str):
             raise TypeError(
@@ -325,10 +325,16 @@ class OpinionPredictor:
         # Decode BIO
         # ----------------------------------------------------
 
+        confidences = None
+        if include_confidence:
+            logits = outputs.logits[0, encoded['word_positions'], :].float()
+            confidences = logits.softmax(dim=-1).max(dim=-1).values.cpu().tolist()
+
         opinions = self.decode_entities(
             text,
             words,
             word_predictions,
+            confidences,
         )
 
         return {
