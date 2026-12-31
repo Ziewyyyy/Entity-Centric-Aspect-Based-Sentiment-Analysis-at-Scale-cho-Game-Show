@@ -116,8 +116,10 @@ def relation_indices(rel, entities, opinions, predicted=False):
     return e, o
 
 
-def audit_data(data_root, split):
+def audit_data(data_root, split, leakage_policy="strict", report_dir=None):
     """Audit all task splits for ID/text leakage before scoring either model."""
+    if leakage_policy not in ("strict", "exclude-eval"):
+        raise ValueError(f"Unknown leakage policy: {leakage_policy}")
     data_root = Path(data_root)
     files = {}
     selected = {}
@@ -136,17 +138,60 @@ def audit_data(data_root, split):
                 if previous != (part, text):
                     raise ValueError(f"ID leakage or text inconsistency: {cid} ({task}/{part})")
                 normalized = normalize_text(text)
-                previous_split = by_text.setdefault(normalized, part)
-                if previous_split != part:
-                    raise ValueError(f"Cross-split normalized text leakage: {task}/{part}/{cid}, also {previous_split}")
+                by_text.setdefault(normalized, {}).setdefault(part, {}).setdefault(cid, set()).add(task)
                 within[part].setdefault(normalized, set()).add(cid)
             if part == split:
                 selected[task] = rows
 
+    # Report every conflict, rather than stopping at the first duplicate.
+    # Filtering is evaluation-only; original training artifacts and files remain unchanged.
+    conflicts = []
+    affected = {part: set() for part in SPLITS}
+    for normalized, parts in sorted(by_text.items()):
+        if len(parts) < 2:
+            continue
+        group = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+        for part in SPLITS:
+            for cid, task_names in sorted(parts.get(part, {}).items()):
+                affected[part].add(cid)
+                conflicts.append({"group_id": group, "split": part, "comment_id": cid,
+                                  "text": by_id[cid][1], "tasks": ", ".join(sorted(task_names))})
+    overlap = {
+        "policy": leakage_policy,
+        "duplicate_groups": len({r["group_id"] for r in conflicts}),
+        "affected_comment_counts": {p: len(ids) for p, ids in affected.items()},
+        "affected_comment_ids": {p: sorted(ids) for p, ids in affected.items()},
+        "selected_split": split,
+    }
+    if report_dir is not None:
+        write_json(report_dir / "split_overlap.json", overlap)
+        with (report_dir / "cross_split_duplicates.csv").open("w", encoding="utf-8-sig", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=["group_id", "split", "comment_id", "text", "tasks"])
+            writer.writeheader()
+            writer.writerows(conflicts)
+        print("Cross-split duplicate report:", report_dir / "cross_split_duplicates.csv")
+    if conflicts and leakage_policy == "strict":
+        raise ValueError(
+            f"Cross-split normalized text leakage: {overlap['duplicate_groups']} groups; "
+            f"affected comment counts: {overlap['affected_comment_counts']}. "
+            "Inspect cross_split_duplicates.csv. For an evaluation-only filtered subset, "
+            "explicitly use --leakage-policy exclude-eval. For a fully clean training experiment, "
+            "deduplicate, re-split and retrain all models."
+        )
+
+    original_relations = unique_comments(selected["relation"], "relation")
+    original_total = len(original_relations)
+    leak_ids = affected[split] if leakage_policy == "exclude-eval" else set()
+    if leak_ids:
+        for task in TASKS:
+            selected[task] = [row for row in selected[task] if comment_id(row) not in leak_ids]
+    excluded_leak_ids = sorted(set(original_relations) & leak_ids)
     audit = {
         "split": split,
         "data_root": str(data_root.resolve()),
         "source_files": files,
+        "split_overlap": overlap,
+        "leakage_excluded_comment_ids": excluded_leak_ids,
         "same_split_duplicate_text_groups": {
             s: sum(len(ids) > 1 for ids in groups.values()) for s, groups in within.items()
         },
@@ -208,11 +253,13 @@ def audit_data(data_root, split):
     # Orphans are inconsistent annotations. Do not score those comments.
     orphan_ids = {r["comment_id"] for r in audit["orphan_labels"]}
     samples = [sample for sample in samples if sample["comment_id"] not in orphan_ids]
-    audit["excluded_comment_ids"] = sorted(orphan_ids | {c["comment_id"] for c in audit["incomplete_comments"]})
-    audit["total_comments"] = len(relations)
+    audit["gold_excluded_comment_ids"] = sorted(orphan_ids | {c["comment_id"] for c in audit["incomplete_comments"]})
+    audit["excluded_comment_ids"] = sorted(set(audit["gold_excluded_comment_ids"]) | set(excluded_leak_ids))
+    audit["total_comments"] = original_total
     audit["scorable_comments"] = len(samples)
     audit["gold_quadruples"] = sum(len(s["quadruple"]) for s in samples)
     audit["comments_without_gold_quadruples"] = sum(not s["quadruple"] for s in samples)
+    audit["evaluation_scope"] = "filtered_subset" if audit["excluded_comment_ids"] else "full_split"
     return samples, audit
 
 
@@ -365,11 +412,13 @@ def load_pipeline(mode):
 
 
 def run(args, run_dir):
-    samples, audit = audit_data(args.data_root, args.split)
+    samples, audit = audit_data(args.data_root, args.split, args.leakage_policy, run_dir)
     write_json(run_dir / "gold_audit.json", audit)
     print(f"Gold: {audit['scorable_comments']}/{audit['total_comments']} scorable comments; "
-          f"{audit['gold_quadruples']} quadruples; {len(audit['excluded_comment_ids'])} incomplete/orphan comments.")
-    if audit["excluded_comment_ids"] and args.gold_policy == "strict":
+          f"{audit['gold_quadruples']} quadruples; "
+          f"{len(audit['leakage_excluded_comment_ids'])} overlap exclusions; "
+          f"{len(audit['gold_excluded_comment_ids'])} incomplete/orphan comments.")
+    if audit["gold_excluded_comment_ids"] and args.gold_policy == "strict":
         raise ValueError("Incomplete linked labels or orphan labels. Inspect gold_audit.json. "
                          "Correct annotations, or deliberately use --gold-policy exclude-comment "
                          "to exclude the same entire comments from both modes.")
@@ -381,7 +430,8 @@ def run(args, run_dir):
     out.mkdir()
     pipeline, config = load_pipeline(args.mode)
     result = evaluate(samples, pipeline.predict, out)
-    result.update(mode=args.mode, split=args.split, gold_policy=args.gold_policy, config=config,
+    result.update(mode=args.mode, split=args.split, gold_policy=args.gold_policy,
+                  leakage_policy=args.leakage_policy, config=config,
                   gold_audit=audit, matching="exact entity typed span + opinion span + positive link + aspect + sentiment")
     write_json(out / "metrics.json", result)
     q = result["metrics"]["quadruple"]
@@ -397,7 +447,7 @@ def run_both(args, run_dir):
         cmd = [sys.executable, "-X", "utf8", str(Path(__file__).resolve()),
                "--mode", mode, "--split", args.split, "--data-root", str(args.data_root.resolve()),
                "--output-root", str(args.output_root.resolve()), "--run-id", args.run_id,
-               "--gold-policy", args.gold_policy, "--child"]
+               "--gold-policy", args.gold_policy, "--leakage-policy", args.leakage_policy, "--child"]
         codes[mode] = subprocess.run(cmd, cwd=ROOT).returncode
     reports = {}
     for mode in codes:
@@ -412,19 +462,33 @@ def run_both(args, run_dir):
         raise ValueError("Data audit differs between modes; refusing comparison")
     valid = not any(codes.values())
     summary = {"status": "completed" if valid else "comparison_has_inference_errors",
-               "split": args.split, "gold_policy": args.gold_policy, "exit_codes": codes,
+               "split": args.split, "gold_policy": args.gold_policy, "leakage_policy": args.leakage_policy,
+               "original_comments": a["gold_audit"]["total_comments"],
+               "leakage_excluded_comments": len(a["gold_audit"]["leakage_excluded_comment_ids"]),
+               "gold_excluded_comments": len(a["gold_audit"]["gold_excluded_comment_ids"]),
+               "evaluation_scope": a["gold_audit"]["evaluation_scope"],
+               "dataset_cross_split_duplicate_groups": a["gold_audit"]["split_overlap"]["duplicate_groups"],
+               "exit_codes": codes,
                "models": {m: {"comments": r["comments"], "quadruple": r["metrics"]["quadruple"],
                               "inference_errors": len(r["inference_errors"]),
                               "mean_inference_ms": r["mean_inference_ms"]}
                           for m, r in reports.items()}}
     write_json(run_dir / "comparison.json", summary)
     with (run_dir / "comparison.csv").open("w", encoding="utf-8-sig", newline="") as f:
-        fields = ["mode", "comments", "tp", "fp", "fn", "gold", "predicted", "precision",
+        fields = ["mode", "comments", "original_comments", "leakage_excluded_comments",
+                  "gold_excluded_comments", "leakage_policy", "evaluation_scope",
+                  "dataset_cross_split_duplicate_groups", "tp", "fp", "fn", "gold", "predicted", "precision",
                   "recall", "f1", "inference_errors", "mean_inference_ms"]
         writer = csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         for mode, row in summary["models"].items():
             writer.writerow({"mode": mode, **row["quadruple"], "comments": row["comments"],
+                             "original_comments": summary["original_comments"],
+                             "leakage_excluded_comments": summary["leakage_excluded_comments"],
+                             "gold_excluded_comments": summary["gold_excluded_comments"],
+                             "leakage_policy": summary["leakage_policy"],
+                             "evaluation_scope": summary["evaluation_scope"],
+                             "dataset_cross_split_duplicate_groups": summary["dataset_cross_split_duplicate_groups"],
                              "inference_errors": row["inference_errors"],
                              "mean_inference_ms": row["mean_inference_ms"]})
     print("Comparison:", run_dir / "comparison.csv")
@@ -439,6 +503,8 @@ def main():
     parser.add_argument("--output-root", type=Path, default=ROOT / "data/analysis/quadruple_v5")
     parser.add_argument("--run-id", default=datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
     parser.add_argument("--gold-policy", choices=["strict", "exclude-comment"], default="strict")
+    parser.add_argument("--leakage-policy", choices=["strict", "exclude-eval"], default="strict",
+                        help="Strict rejects cross-split duplicates; exclude-eval evaluates only selected-split comments whose normalized text does not occur in any other split.")
     parser.add_argument("--check-data-only", action="store_true")
     parser.add_argument("--child", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
@@ -448,9 +514,9 @@ def main():
     run_dir.mkdir(parents=True, exist_ok=args.child)
     if args.mode == "both" and not args.check_data_only:
         # Audit before spawning; child runs independently verify the same files.
-        samples, audit = audit_data(args.data_root, args.split)
+        samples, audit = audit_data(args.data_root, args.split, args.leakage_policy, run_dir)
         write_json(run_dir / "gold_audit.json", audit)
-        if audit["excluded_comment_ids"] and args.gold_policy == "strict":
+        if audit["gold_excluded_comment_ids"] and args.gold_policy == "strict":
             raise ValueError(f"Incomplete gold; inspect {run_dir / 'gold_audit.json'}")
         if not samples or not audit["gold_quadruples"]:
             raise ValueError("No scorable comments or gold quadruples")
