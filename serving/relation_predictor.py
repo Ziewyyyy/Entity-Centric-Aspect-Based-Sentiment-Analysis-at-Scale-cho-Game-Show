@@ -18,7 +18,7 @@ if str(ROOT) not in sys.path:
 
 from serving import text_utils as tu
 
-MODEL_DIR = ROOT / "models" / "relation_phobert_v4"
+MODEL_DIR = ROOT / "models" / "relation_phobert_v5"
 
 LABELS = ["NO_RELATION", "HAS_OPINION"]
 MAX_LENGTH = 256
@@ -313,3 +313,4 @@ if __name__ == "__main__":
             indent=2,
         )
     )
+

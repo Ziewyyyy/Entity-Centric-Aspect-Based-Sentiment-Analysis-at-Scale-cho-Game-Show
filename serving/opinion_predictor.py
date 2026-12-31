@@ -21,7 +21,7 @@ from transformers import (
 
 ROOT = Path(__file__).resolve().parents[1]
 
-MODEL_DIR = ROOT / "models" / "opinion_phobert_v4"
+MODEL_DIR = ROOT / "models" / "opinion_phobert_v5"
 
 MAX_LENGTH = 256
 
@@ -382,3 +382,4 @@ if __name__ == "__main__":
                 indent=2,
             )
         )
+

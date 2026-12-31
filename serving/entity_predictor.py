@@ -10,7 +10,7 @@ from transformers import AutoModelForTokenClassification, AutoTokenizer
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_DIR = ROOT / "models" / "entity_phobert_v4"
+MODEL_DIR = ROOT / "models" / "entity_phobert_v5"
 DICTIONARY_PATH = ROOT / "annotation" / "entity_dictionary.json"
 
 MAX_LENGTH = 256
@@ -78,7 +78,7 @@ class EntityPredictor:
         self.aliases = self._load_aliases()
 
         print("Entity model loaded:", MODEL_DIR)
-        print("Entity model version: V4")
+        print("Entity model version: V5")
         print("Device:", self.device)
         print("Labels:", self.labels)
 
@@ -297,3 +297,4 @@ if __name__ == "__main__":
     for sample in samples:
         result = predictor.predict(sample)
         print(json.dumps(result, ensure_ascii=False, indent=2))
+
