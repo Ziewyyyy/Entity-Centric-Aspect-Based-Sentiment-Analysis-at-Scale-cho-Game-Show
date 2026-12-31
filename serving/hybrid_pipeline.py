@@ -5,7 +5,6 @@ from pathlib import Path
 
 import joblib
 import numpy as np
-import pandas as pd
 
 from training.baselines.train_crf_baseline import tokenize, features
 from serving.entity_predictor import EntityPredictor
@@ -13,39 +12,10 @@ from serving.opinion_predictor import OpinionPredictor
 from serving.relation_predictor import RelationPredictor
 
 ROOT = Path(__file__).resolve().parents[1]
-ASPECT_LABELS = [
-    "VOCAL", "DANCE", "PERFORMANCE", "VISUAL", "PERSONALITY",
-    "INTERACTION", "CONTENT", "PRODUCTION", "GENERAL", "POPULARITY",
-    "AWARD_RESULT",
-]
-SENTIMENT_LABELS = ["NEG", "NEU", "POS"]
-
-
-def _softmax(values):
-    x = np.asarray(values, dtype=np.float64)
-    x -= x.max()
-    e = np.exp(x)
-    return e / e.sum()
-
-
-def _probabilities(model, X, labels):
-    """Return normalized class scores aligned to the declared label order.
-
-    Call the fitted Pipeline, not the bare classifier: X contains raw inputs."""
-    clf = model.named_steps["classifier"]
-    if hasattr(model, "predict_proba"):
-        raw = model.predict_proba(X)[0]
-    else:
-        # LinearSVC scores are normalized, not calibrated probabilities.
-        raw = _softmax(model.decision_function(X)[0])
-    aligned = np.zeros(len(labels), dtype=np.float64)
-    for i, label in enumerate(clf.classes_):
-        if str(label) in labels:
-            aligned[labels.index(str(label))] = raw[i]
-    total = aligned.sum()
-    if total <= 0:
-        raise ValueError("TF-IDF classifier returned no probability mass for known labels")
-    return aligned / total
+from training.baselines.hybrid_features import (
+    ASPECT_LABELS, SENTIMENT_LABELS, aspect_inputs, sentiment_input,
+    class_scores, fuse_scores, model_paths, weights_path, load_weights,
+)
 
 
 def _decode_crf(text, tokens, tags, marginals, task):
@@ -89,25 +59,24 @@ class HybridABSAPipeline:
 
         entity_crf_path = Path(os.getenv("ABSA_ENTITY_CRF_MODEL", ROOT / "models/baselines/entity_crf_v5/model.joblib"))
         opinion_crf_path = Path(os.getenv("ABSA_OPINION_CRF_MODEL", ROOT / "models/baselines/opinion_crf_v5/model.joblib"))
-        aspect_svm_path = Path(os.getenv("ABSA_ASPECT_SVM_MODEL", ROOT / "models/baselines_v5/aspect_tfidf_svm/model.joblib"))
-        aspect_lgb_path = Path(os.getenv("ABSA_ASPECT_LIGHTGBM_MODEL", ROOT / "models/baselines_v5/aspect_tfidf_lightgbm/model.joblib"))
-        sentiment_svm_path = Path(os.getenv("ABSA_SENTIMENT_SVM_MODEL", ROOT / "models/baselines_v5/sentiment_tfidf_svm/model.joblib"))
-        sentiment_lgb_path = Path(os.getenv("ABSA_SENTIMENT_LIGHTGBM_MODEL", ROOT / "models/baselines_v5/sentiment_tfidf_lightgbm/model.joblib"))
-
-        for path in (entity_crf_path, opinion_crf_path, aspect_svm_path, aspect_lgb_path,
-                     sentiment_svm_path, sentiment_lgb_path):
+        paths = model_paths()
+        for path in (entity_crf_path, opinion_crf_path, *paths.values()):
             if not path.is_file():
                 raise FileNotFoundError(f"Required Hybrid model artifact not found: {path}")
+        self.weights_path = weights_path()
+        self.weight_config = load_weights(self.weights_path, paths)
+        self.aspect_weights = self.weight_config["tasks"]["aspect"]["weights"]
+        self.sentiment_weights = self.weight_config["tasks"]["sentiment"]["weights"]
 
         self.entity_crf = joblib.load(entity_crf_path)
         self.opinion_crf = joblib.load(opinion_crf_path)
         self.entity_phobert = EntityPredictor()
         self.opinion_phobert = OpinionPredictor()
         self.relation = RelationPredictor()
-        self.aspect_svm = joblib.load(aspect_svm_path)
-        self.aspect_lgb = joblib.load(aspect_lgb_path)
-        self.sentiment_svm = joblib.load(sentiment_svm_path)
-        self.sentiment_lgb = joblib.load(sentiment_lgb_path)
+        self.aspect_svm = joblib.load(paths["aspect_svm"])
+        self.aspect_lgb = joblib.load(paths["aspect_lightgbm"])
+        self.sentiment_svm = joblib.load(paths["sentiment_svm"])
+        self.sentiment_lgb = joblib.load(paths["sentiment_lightgbm"])
         print("Hybrid ABSA models loaded: CRF-first / PhoBERT fallback / TF-IDF SVM+LightGBM.")
 
     def _crf_spans(self, text, task):
@@ -142,26 +111,22 @@ class HybridABSAPipeline:
     def _aspect(self, text, opinion):
         row = {"text": text, "start": opinion["start"], "end": opinion["end"],
                "opinion": opinion["text"]}
-        frame = pd.DataFrame({
-            "context": [text[:row["start"]] + " <opinion> " + row["opinion"] +
-                        " </opinion> " + text[row["end"]:]],
-            "opinion": [row["opinion"]],
-        })
-        ps = _probabilities(self.aspect_svm, frame, ASPECT_LABELS)
-        pl = _probabilities(self.aspect_lgb, frame, ASPECT_LABELS)
-        probs = 0.5 * ps + 0.5 * pl
+        frame = aspect_inputs([row])
+        ps = class_scores(self.aspect_svm, frame, ASPECT_LABELS)[0]
+        pl = class_scores(self.aspect_lgb, frame, ASPECT_LABELS)[0]
+        probs = fuse_scores(ps, pl, self.aspect_weights)
         idx = int(np.argmax(probs))
         return {"aspect": ASPECT_LABELS[idx], "confidence": float(probs[idx]),
                 "scores": {label: float(probs[i]) for i, label in enumerate(ASPECT_LABELS)},
                 "model": "tfidf_svm_lightgbm_soft_voting"}
 
     def _sentiment(self, text, opinion, aspect):
-        start, end = opinion["start"], opinion["end"]
-        model_input = (text[:start] + " OP_START " + text[start:end] + " OP_END " +
-                       text[end:] + " TARGET_OPINION " + opinion["text"] + " ASPECT_" + aspect)
-        ps = _probabilities(self.sentiment_svm, [model_input], SENTIMENT_LABELS)
-        pl = _probabilities(self.sentiment_lgb, [model_input], SENTIMENT_LABELS)
-        probs = 0.5 * ps + 0.5 * pl
+        row = {"text": text, "start": opinion["start"], "end": opinion["end"],
+               "opinion": opinion["text"], "aspect": aspect}
+        model_input = [sentiment_input(row)]
+        ps = class_scores(self.sentiment_svm, model_input, SENTIMENT_LABELS)[0]
+        pl = class_scores(self.sentiment_lgb, model_input, SENTIMENT_LABELS)[0]
+        probs = fuse_scores(ps, pl, self.sentiment_weights)
         idx = int(np.argmax(probs))
         return {"sentiment": SENTIMENT_LABELS[idx], "confidence": float(probs[idx]),
                 "scores": {label: float(probs[i]) for i, label in enumerate(SENTIMENT_LABELS)},
@@ -212,4 +177,5 @@ class HybridABSAPipeline:
                 "model_trace": {"entity": entity_cascade, "opinion": opinion_cascade,
                                 "aspect": "tfidf_svm_lightgbm_soft_voting",
                                 "sentiment": "tfidf_svm_lightgbm_soft_voting"}}
+
 

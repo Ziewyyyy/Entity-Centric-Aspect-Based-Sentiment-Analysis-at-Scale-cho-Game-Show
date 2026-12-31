@@ -142,13 +142,30 @@ Các cổng được sử dụng:
 | Kafka | localhost:19092 |
 | PostgreSQL | localhost:5435 |
 | Elasticsearch | localhost:9200 |
-| PhoBERT AI Service | localhost:8001 |
+| ABSA AI Service | localhost:8001 |
 | Dashboard Backend | localhost:8002 |
 | React Dashboard | localhost:5173 |
 
-## 4. Khởi động PhoBERT AI Service
+## 4. Khởi động ABSA AI Service (Hybrid mặc định)
 
-Mở terminal mới và chạy:
+Sau khi có các model V5 (CRF, PhoBERT, TF-IDF SVM/LightGBM), chạy **một lần** để sinh trọng số:
+
+```powershell
+python -X utf8 training/tune_hybrid_weights.py
+```
+
+Script chỉ đọc `data/repaired_v4/aspect/val.jsonl` và
+`data/repaired_v4/sentiment/val.jsonl`, dùng model đã train, tìm riêng
+trọng số Aspect và Sentiment theo Macro F1 (lưới 0–1, bước 0.05).
+Sentiment dùng Aspect dự đoán, với opinion span gold. Các hàm tạo đầu vào
+và chuẩn hóa điểm được dùng chung với serving; model TF-IDF đã fit không bị thay đổi.
+Kết quả lưu tại `models/baselines_v5/hybrid_weights.json`, gồm các thử nghiệm,
+hash Validation và hash model. Serving yêu cầu JSON hợp lệ và cùng model artifacts;
+nếu thay model/dữ liệu Validation, chạy lại với `--overwrite`.
+Không dùng Test để chọn trọng số. Đây là tối ưu phân loại trên gold span,
+không phải tối ưu trực tiếp Quadruple F1.
+
+Mở terminal mới và chạy (không cần bật biến môi trường Hybrid):
 
 ```powershell
 python -X utf8 -m uvicorn serving.app:app --host 127.0.0.1 --port 8001
@@ -161,6 +178,35 @@ Truy cập Swagger UI để kiểm tra API:
 AI Service chịu trách nhiệm nhận diện thực thể, trích xuất
 khía cạnh, phân tích cảm xúc và xác định quan hệ giữa
 thực thể với ý kiến.
+
+Kiểm tra `/health`: mode mặc định là `hybrid_crf_phobert_tfidf`.
+Nếu từng đặt `ABSA_PIPELINE_MODE=phobert` trong terminal, xóa biến môi trường
+để quay về mặc định. Muốn chạy PhoBERT thuần, đặt `$env:ABSA_PIPELINE_MODE = "phobert"`.
+
+### Đánh giá và benchmark hai pipeline V5
+
+Sau khi cố định trọng số bằng Validation, chạy:
+
+```powershell
+python -X utf8 evaluation/evaluate_quadruple.py --mode both --split test --leakage-policy strict --gold-policy strict --run-id test-tuned-v5
+python -X utf8 evaluation/system_benchmark.py --mode both --split test --warmup 5 --run-id benchmark-tuned-v5
+```
+
+Benchmark mặc định dùng toàn bộ `data/repaired_v4/test.jsonl`; có thể dùng
+`--samples 100` nếu cần thử nhanh. Hai chế độ chạy tuần tự trong process
+riêng, dùng cùng nội dung và thứ tự comment, warm-up 5 comment đầu
+(không tính thời gian warm-up/loading), batch=1, đồng bộ CUDA trước/sau
+mỗi lần suy luận. Thống kê mean, median, P95, P99, throughput
+(comment/s = số comment / tổng thời gian suy luận), và số lần fallback
+Entity/Opinion, tổng fallback calls và số comment có ít nhất một fallback.
+PhoBERT thuần không dùng CRF nên fallback CRF bằng 0. Benchmark đo
+thời gian model pipeline, không bao gồm HTTP/Kafka/database. Nếu inference
+lỗi sẽ dừng, thay vì so sánh hai tập con khác nhau.
+
+Kết quả tại `data/analysis/system_benchmark_v5/test/benchmark-tuned-v5/`:
+`comparison.csv`, `comparison.json`, `input_manifest.json`, và
+`phobert/`, `hybrid/` chứa metrics và latency từng comment.
+Dùng run-id mới cho mỗi lần chạy. Không dùng kết quả Test để retune trọng số.
 
 ## 5. Khởi động Storage Consumer
 

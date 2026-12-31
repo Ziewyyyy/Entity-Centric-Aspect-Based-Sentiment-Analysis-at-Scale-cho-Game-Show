@@ -407,7 +407,10 @@ def load_pipeline(mode):
     if mode == "hybrid":
         config.update(entity_crf_threshold=pipeline.entity_threshold,
                       opinion_crf_threshold=pipeline.opinion_threshold,
-                      svm_weight=0.5, lightgbm_weight=0.5)
+                      aspect_weights=pipeline.aspect_weights,
+                      sentiment_weights=pipeline.sentiment_weights,
+                      weights_path=str(pipeline.weights_path.resolve()),
+                      weights_config=pipeline.weight_config)
     return pipeline, config
 
 
@@ -526,3 +529,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

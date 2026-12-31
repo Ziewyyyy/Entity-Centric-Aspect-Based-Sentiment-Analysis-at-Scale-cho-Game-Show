@@ -1,233 +1,190 @@
-
+"""Sequential, synchronized model-only latency benchmark on the same V5 comments."""
+import argparse
 import csv
+import hashlib
 import json
-import time
+import os
+import platform
 import statistics
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
 from pathlib import Path
 
-import torch
-
-from serving.app import SentimentAnalysisPipeline
-
-
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
-INPUT_FILE = ROOT / "data" / "labeled" / "entity" / "test.jsonl"
-OUTPUT_DIR = ROOT / "data" / "analysis" / "evaluation"
 
-MAX_SAMPLES = 100
-WARMUP_SAMPLES = 5
+def write_json(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def percentile(values, percent):
-    if not values:
-        return 0.0
-
-    sorted_values = sorted(values)
-
-    if len(sorted_values) == 1:
-        return sorted_values[0]
-
-    position = (len(sorted_values) - 1) * percent / 100
-    lower = int(position)
-    upper = min(lower + 1, len(sorted_values) - 1)
-
-    weight = position - lower
-
-    return (
-        sorted_values[lower] * (1 - weight)
-        + sorted_values[upper] * weight
-    )
+    ordered = sorted(values)
+    position = (len(ordered) - 1) * percent / 100
+    low = int(position)
+    high = min(low + 1, len(ordered) - 1)
+    return ordered[low] + (ordered[high] - ordered[low]) * (position - low)
 
 
-def load_comments():
-    comments = []
+def summarize(rows):
+    latencies = [r["latency_ms"] for r in rows]
+    count = len(rows)
+    if not count or any(v <= 0 for v in latencies):
+        raise ValueError("No valid latency measurements")
+    entity = sum(r["entity_fallback"] for r in rows)
+    opinion = sum(r["opinion_fallback"] for r in rows)
+    either = sum(r["entity_fallback"] or r["opinion_fallback"] for r in rows)
+    return {"comments": count, "mean_ms": statistics.mean(latencies),
+            "median_ms": statistics.median(latencies),
+            "p95_ms": percentile(latencies, 95), "p99_ms": percentile(latencies, 99),
+            "total_inference_seconds": sum(latencies) / 1000,
+            "throughput_comments_per_second": count * 1000 / sum(latencies),
+            "entity_fallback_count": entity, "opinion_fallback_count": opinion,
+            "total_fallback_calls": entity + opinion, "any_fallback_comments": either,
+            "entity_fallback_rate": entity / count, "opinion_fallback_rate": opinion / count}
 
-    with open(INPUT_FILE, "r", encoding="utf-8") as file:
-        for line in file:
-            if not line.strip():
-                continue
 
-            record = json.loads(line)
-
-            text = record.get("text")
-
-            if isinstance(text, str) and text.strip():
-                comments.append(text.strip())
-
-    return comments[:MAX_SAMPLES]
+def fallback_flags(result, mode):
+    if mode == "phobert":
+        return False, False
+    trace = result["model_trace"]
+    flags = tuple(trace[task]["fallback_used"] for task in ("entity", "opinion"))
+    if any(type(value) is not bool for value in flags):
+        raise ValueError("Missing or invalid CRF fallback trace")
+    return flags
 
 
-def synchronize_gpu():
-    if torch.cuda.is_available():
-        torch.cuda.synchronize()
+def load_comments(path, limit):
+    rows, seen = [], set()
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        if not line.strip():
+            continue
+        r = json.loads(line)
+        cid, text = str(r["comment_id"]), r["text"]
+        if not isinstance(text, str) or not text.strip() or cid in seen:
+            raise ValueError(f"Invalid or duplicate input comment: {cid}")
+        seen.add(cid)
+        # Preserve raw text exactly, including whitespace and character offsets.
+        rows.append({"comment_id": cid, "text": text})
+    if not rows:
+        raise ValueError("No benchmark input")
+    return rows[:limit] if limit else rows
+
+
+def worker(args):
+    import torch
+    from evaluation.evaluate_quadruple import load_pipeline
+
+    snapshot = args.worker_input
+    raw = snapshot.read_bytes()
+    comments = json.loads(raw)
+    out = snapshot.parent / args.mode
+    out.mkdir(exist_ok=False)
+
+    def sync():
+        if torch.cuda.is_available():
+            torch.cuda.synchronize()
+
+    sync()
+    start = time.perf_counter()
+    pipeline, config = load_pipeline(args.mode)
+    sync()
+    load_seconds = time.perf_counter() - start
+    warmup = min(args.warmup, len(comments))
+    rows = []
+    try:
+        with torch.inference_mode():
+            for sample in comments[:warmup]:
+                pipeline.predict(sample["text"])
+                sync()
+            # Identical ordered inputs; no printing or disk writes in measured interval.
+            for sample in comments:
+                sync()
+                start = time.perf_counter()
+                result = pipeline.predict(sample["text"])
+                sync()
+                latency = (time.perf_counter() - start) * 1000
+                entity, opinion = fallback_flags(result, args.mode)
+                rows.append({"comment_id": sample["comment_id"], "latency_ms": latency,
+                             "entity_fallback": entity, "opinion_fallback": opinion})
+    except Exception as exc:
+        write_json(out / "failure.json", {"error": repr(exc), "completed": len(rows)})
+        raise  # No misleading comparisons of different successful subsets.
+    metrics = {"mode": args.mode, "input_sha256": hashlib.sha256(raw).hexdigest(),
+               "warmup_comments": warmup, "model_loading_seconds": load_seconds,
+               "device": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "CPU",
+               "torch_version": str(torch.__version__), "platform": platform.platform(),
+               "torch_threads": torch.get_num_threads(), "config": config, **summarize(rows)}
+    write_json(out / "metrics.json", metrics)
+    with (out / "latencies.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"{args.mode}: mean={metrics['mean_ms']:.2f}ms, P95={metrics['p95_ms']:.2f}ms, "
+          f"throughput={metrics['throughput_comments_per_second']:.2f} comments/s", flush=True)
 
 
 def main():
-    print("=" * 65)
-    print("SYSTEM BENCHMARK - ENTITY-CENTRIC ABSA")
-    print("=" * 65)
-
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-
-    print("\n[1] Loading test comments...")
-
-    comments = load_comments()
-
-    if not comments:
-        raise RuntimeError(
-            f"No valid comments found in {INPUT_FILE}"
-        )
-
-    print(f"Number of comments: {len(comments)}")
-
-    print("\n[2] Loading pipeline...")
-
-    synchronize_gpu()
-    load_start = time.perf_counter()
-
-    pipeline = SentimentAnalysisPipeline()
-
-    synchronize_gpu()
-    load_time = time.perf_counter() - load_start
-
-    print(f"Model loading time: {load_time:.2f} seconds")
-
-    print("\n[3] Warm-up...")
-
-    warmup_count = min(WARMUP_SAMPLES, len(comments))
-
-    for i in range(warmup_count):
-        try:
-            pipeline.predict(comments[i])
-        except Exception as error:
-            print(f"Warm-up error: {error}")
-
-    synchronize_gpu()
-
-    print(f"Warm-up completed: {warmup_count} comments")
-
-    print("\n[4] Benchmarking...")
-
-    results = []
-    errors = []
-
-    for index, comment in enumerate(comments, start=1):
-        try:
-            synchronize_gpu()
-            start = time.perf_counter()
-
-            pipeline.predict(comment)
-
-            synchronize_gpu()
-            elapsed = time.perf_counter() - start
-
-            results.append({
-                "index": index,
-                "latency_seconds": elapsed,
-                "latency_ms": elapsed * 1000,
-                "text": comment,
-            })
-
-            print(
-                f"[{index}/{len(comments)}] "
-                f"{elapsed * 1000:.2f} ms"
-            )
-
-        except Exception as error:
-            errors.append({
-                "index": index,
-                "text": comment,
-                "error": str(error),
-            })
-
-            print(f"[{index}/{len(comments)}] ERROR: {error}")
-
-    if not results:
-        raise RuntimeError("No comments were successfully benchmarked.")
-
-    latencies = [
-        item["latency_seconds"]
-        for item in results
-    ]
-
-    total_time = sum(latencies)
-
-    metrics = {
-        "total_comments": len(comments),
-        "successful_comments": len(results),
-        "failed_comments": len(errors),
-        "model_loading_seconds": load_time,
-        "total_inference_seconds": total_time,
-        "latency": {
-            "mean_ms": statistics.mean(latencies) * 1000,
-            "median_ms": statistics.median(latencies) * 1000,
-            "min_ms": min(latencies) * 1000,
-            "max_ms": max(latencies) * 1000,
-            "p95_ms": percentile(latencies, 95) * 1000,
-            "p99_ms": percentile(latencies, 99) * 1000,
-        },
-        "throughput_comments_per_second": (
-            len(results) / total_time if total_time > 0 else 0
-        ),
-        "device": (
-            torch.cuda.get_device_name(0)
-            if torch.cuda.is_available()
-            else "CPU"
-        ),
-        "errors": errors,
-    }
-
-    print("\n[5] Saving benchmark results...")
-
-    json_path = OUTPUT_DIR / "system_benchmark.json"
-    csv_path = OUTPUT_DIR / "system_benchmark.csv"
-
-    with open(json_path, "w", encoding="utf-8") as file:
-        json.dump(
-            metrics,
-            file,
-            ensure_ascii=False,
-            indent=4,
-        )
-
-    with open(csv_path, "w", encoding="utf-8-sig", newline="") as file:
-        writer = csv.DictWriter(
-            file,
-            fieldnames=[
-                "index",
-                "latency_seconds",
-                "latency_ms",
-                "text",
-            ],
-        )
-
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--mode", choices=("phobert", "hybrid", "both"), default="both")
+    p.add_argument("--split", choices=("val", "test"), default="test")
+    p.add_argument("--data-root", type=Path, default=ROOT / "data/repaired_v4")
+    p.add_argument("--output-root", type=Path, default=ROOT / "data/analysis/system_benchmark_v5")
+    p.add_argument("--run-id", default=datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
+    p.add_argument("--samples", type=int, default=0, help="0 means all comments")
+    p.add_argument("--warmup", type=int, default=5)
+    p.add_argument("--worker-input", type=Path, help=argparse.SUPPRESS)
+    args = p.parse_args()
+    if args.samples < 0 or args.warmup < 0:
+        p.error("--samples and --warmup must be nonnegative")
+    if args.worker_input:
+        if args.mode == "both":
+            p.error("Worker requires one mode")
+        return worker(args)
+    if Path(args.run_id).name != args.run_id or args.run_id in ("", ".", ".."):
+        p.error("Invalid run ID")
+    source = args.data_root / f"{args.split}.jsonl"
+    comments = load_comments(source, args.samples)
+    out = args.output_root.resolve() / args.split / args.run_id
+    out.mkdir(parents=True, exist_ok=False)
+    snapshot = out / "benchmark_inputs.json"
+    write_json(snapshot, comments)
+    digest = hashlib.sha256(snapshot.read_bytes()).hexdigest()
+    write_json(out / "input_manifest.json", {
+        "split": args.split, "source": str(source.resolve()),
+        "source_sha256": hashlib.sha256(source.read_bytes()).hexdigest(),
+        "input_sha256": digest, "comments": len(comments),
+        "warmup_comments": min(args.warmup, len(comments)),
+        "protocol": "sequential batch=1, model-only, synchronized CUDA, load/warmup excluded",
+    })
+    modes = ("phobert", "hybrid") if args.mode == "both" else (args.mode,)
+    reports = []
+    for mode in modes:
+        # Fresh process per mode: no shared GPU allocations or cached app singleton.
+        subprocess.run([sys.executable, "-X", "utf8", str(Path(__file__).resolve()),
+                        "--mode", mode, "--warmup", str(args.warmup),
+                        "--worker-input", str(snapshot)], cwd=ROOT, check=True)
+        report = json.loads((out / mode / "metrics.json").read_text(encoding="utf-8"))
+        if (report["input_sha256"] != digest or report["comments"] != len(comments)
+                or report["warmup_comments"] != min(args.warmup, len(comments))):
+            raise RuntimeError("Benchmark inputs/warm-up differ")
+        if reports and any(report[k] != reports[0][k] for k in
+                           ("device", "torch_version", "torch_threads", "platform")):
+            raise RuntimeError("Benchmark environments differ")
+        reports.append(report)
+    write_json(out / "comparison.json", reports)
+    fields = ["mode", "comments", "warmup_comments", "device", "model_loading_seconds",
+              "mean_ms", "median_ms", "p95_ms", "p99_ms", "total_inference_seconds",
+              "throughput_comments_per_second", "entity_fallback_count", "opinion_fallback_count",
+              "total_fallback_calls", "any_fallback_comments", "entity_fallback_rate",
+              "opinion_fallback_rate"]
+    with (out / "comparison.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(results)
-
-    print("\n" + "=" * 65)
-    print("BENCHMARK COMPLETED")
-    print("=" * 65)
-
-    print(f"Device: {metrics['device']}")
-    print(f"Total comments: {metrics['total_comments']}")
-    print(f"Successful: {metrics['successful_comments']}")
-    print(f"Failed: {metrics['failed_comments']}")
-
-    print(f"\nModel loading: {load_time:.2f} seconds")
-    print(f"Total inference: {total_time:.2f} seconds")
-
-    print("\nLATENCY")
-    for name, value in metrics["latency"].items():
-        print(f"{name}: {value:.2f} ms")
-
-    print(
-        "\nThroughput: "
-        f"{metrics['throughput_comments_per_second']:.2f} comments/second"
-    )
-
-    print(f"\nJSON report: {json_path}")
-    print(f"CSV report: {csv_path}")
+        writer.writerows(reports)
+    print("Saved:", out)
 
 
 if __name__ == "__main__":

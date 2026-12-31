@@ -198,13 +198,13 @@ _inference_lock = threading.RLock()
 def get_pipeline() -> Union[SentimentAnalysisPipeline, FallbackABSAEngine]:
     global _pipeline, _pipeline_mode
     if _pipeline is None:
-        requested_mode = os.getenv("ABSA_PIPELINE_MODE", "phobert").strip().lower()
+        requested_mode = os.getenv("ABSA_PIPELINE_MODE", "hybrid").strip().lower()
         if requested_mode == "hybrid":
             # Hybrid is strict by design: never silently substitute the rule-based engine.
             from serving.hybrid_pipeline import HybridABSAPipeline
             _pipeline = HybridABSAPipeline()
             _pipeline_mode = "hybrid_crf_phobert_tfidf"
-        else:
+        elif requested_mode == "phobert":
             try:
                 _pipeline = SentimentAnalysisPipeline()
                 _pipeline_mode = "phobert"
@@ -217,6 +217,8 @@ def get_pipeline() -> Union[SentimentAnalysisPipeline, FallbackABSAEngine]:
                 )
                 _pipeline = FallbackABSAEngine()
                 _pipeline_mode = "fallback_rule_based"
+        else:
+            raise ValueError(f"Unknown ABSA_PIPELINE_MODE: {requested_mode}")
     return _pipeline
 
 
@@ -288,7 +290,7 @@ def main():
     print("ENTITY-CENTRIC ASPECT-BASED SENTIMENT ANALYSIS")
     print("=" * 60)
 
-    pipeline = SentimentAnalysisPipeline()
+    pipeline = get_pipeline()
 
     while True:
         print("\nEnter a comment (type 'exit' to quit):")
@@ -319,3 +321,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

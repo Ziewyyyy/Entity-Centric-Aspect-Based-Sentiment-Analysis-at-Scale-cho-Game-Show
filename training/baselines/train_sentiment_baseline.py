@@ -1,11 +1,16 @@
 """CPU sentiment baselines. Fit TF-IDF on train only; select on validation."""
 import argparse
+import sys
 import hashlib
 import json
 import re
 import time
 import unicodedata
 from pathlib import Path
+
+# Support direct script execution from the repository root.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from training.baselines.hybrid_features import sentiment_input
 
 import joblib
 import numpy as np
@@ -32,11 +37,7 @@ def read_rows(path):
     return rows
 
 
-def build_input(r):
-    t, s, e = r['text'], r['start'], r['end']
-    return (t[:s] + ' OP_START ' + t[s:e] + ' OP_END ' + t[e:]
-            + ' TARGET_OPINION ' + r['opinion'] + ' ASPECT_' + r['aspect'])
-
+build_input = sentiment_input
 
 def normalize(t):
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t).casefold()).strip()
@@ -141,4 +142,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 

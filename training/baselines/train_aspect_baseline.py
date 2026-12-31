@@ -1,10 +1,15 @@
 """Train TF-IDF + LinearSVC / LightGBM on the existing Aspect splits."""
 import argparse
+import sys
 import hashlib
 import json
 import time
 import unicodedata
 from pathlib import Path
+
+# Support direct script execution from the repository root.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from training.baselines.hybrid_features import aspect_inputs
 from collections import Counter
 
 import joblib
@@ -82,13 +87,7 @@ def load_data(directory, allow_oversampling=False):
     return data, hashes
 
 
-def make_inputs(rows):
-    # Same information as the PhoBERT classifier: full comment, marked target, opinion.
-    return pd.DataFrame({
-        "context": [r["text"][:r["start"]] + " <opinion> " + r["opinion"] + " </opinion> " + r["text"][r["end"]:] for r in rows],
-        "opinion": [r["opinion"] for r in rows],
-    })
-
+make_inputs = aspect_inputs
 
 def vectorizers():
     opts = dict(sublinear_tf=True, lowercase=True, strip_accents=None, min_df=1)
@@ -209,4 +208,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
