@@ -93,6 +93,7 @@ def main():
     p.add_argument('--data-dir', type=Path, default=Path('data/repaired_v4/sentiment'))
     p.add_argument('--output-dir', type=Path, default=Path('models/baselines'))
     p.add_argument('--validation-only', action='store_true')
+    p.add_argument('--class-weight-mode', choices=['search', 'none'], default='search')
     args = p.parse_args()
     names = ['train', 'val'] + ([] if args.validation_only else ['test'])
     paths = {n: args.data_dir / f'{n}.jsonl' for n in names}
@@ -112,6 +113,8 @@ def main():
         val = tfidf.transform(X['val'])
         best, best_score, trials = None, -1, []
         for clf in candidates(name):
+            if args.class_weight_mode == 'none' and clf.get_params().get('class_weight') is not None:
+                continue
             clf.fit(train, y['train'])
             score = f1_score(y['val'], clf.predict(val), labels=LABELS, average='macro', zero_division=0)
             trials.append({'params': clf.get_params(), 'val_macro_f1': score})
@@ -138,3 +141,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

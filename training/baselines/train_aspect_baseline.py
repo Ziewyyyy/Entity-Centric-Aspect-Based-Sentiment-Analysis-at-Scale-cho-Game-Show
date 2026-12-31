@@ -25,13 +25,13 @@ def text_key(text):
     return " ".join(unicodedata.normalize("NFC", text).casefold().split())
 
 
-def load_data(directory):
+def load_data(directory, allow_oversampling=False):
     data, hashes, ids, texts = {}, {}, {}, {}
     for split in SPLITS:
         path = directory / f"{split}.jsonl"
         raw = path.read_bytes()
         hashes[split] = hashlib.sha256(raw).hexdigest()
-        rows, by_id, seen_spans = [], {}, set()
+        rows, by_id, seen_spans, replica_ids = [], {}, {}, set()
         for i, line in enumerate(raw.decode("utf-8-sig").splitlines(), 1):
             if not line.strip():
                 continue
@@ -50,9 +50,25 @@ def load_data(directory):
             if cid in by_id and by_id[cid] != text:
                 raise ValueError(f"Conflicting comment texts: {loc}")
             key = (cid, a, b)
+            provenance = r.get("augmentation")
             if key in seen_spans:
-                raise ValueError(f"Duplicate/conflicting opinion span: {loc}")
-            seen_spans.add(key)
+                # Repetitions must be explicit, training-only, and identical to
+                # the original row after removing replica provenance.
+                replica = provenance if isinstance(provenance, dict) else {}
+                original = {k: v for k, v in r.items() if k != "augmentation"}
+                rid = replica.get("replica_id")
+                if not (allow_oversampling and split == "train"
+                        and replica.get("method") == "random_oversampling"
+                        and replica.get("source_comment_id") == cid
+                        and replica.get("source_start") == a and replica.get("source_end") == b
+                        and isinstance(rid, str) and rid and rid not in replica_ids
+                        and original == seen_spans[key]):
+                    raise ValueError(f"Duplicate/conflicting opinion span: {loc}")
+                replica_ids.add(rid)
+            else:
+                if "augmentation" in r:
+                    raise ValueError(f"Replica without original train row: {loc}")
+                seen_spans[key] = r
             by_id[cid] = text
             rows.append(r)
         if not rows:
@@ -125,6 +141,8 @@ def run_model(name, args, data, hashes, output):
     if missing:
         print("WARNING: labels absent in train (cannot be learned):", missing)
     models = candidates(name, args.seed, args.jobs)
+    if args.class_weight_mode == "none":
+        models = [(params, estimator) for params, estimator in models if params.get("class_weight") is None]
     start = time.perf_counter()
     vec = vectorizers()
     train_vec = vec.fit_transform(X["train"])
@@ -179,9 +197,11 @@ def main():
     parser.add_argument("--output-root", type=Path, default=ROOT / "models/baselines")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--jobs", type=int, default=4)
+    parser.add_argument("--allow-oversampling", action="store_true", help="Allow explicit identical training replicas only")
+    parser.add_argument("--class-weight-mode", choices=("search", "none"), default="search")
     args = parser.parse_args()
     names = ("svm", "lightgbm") if args.model == "both" else (args.model,)
-    data, hashes = load_data(args.data_dir)
+    data, hashes = load_data(args.data_dir, args.allow_oversampling)
     for name in names:
         output = args.output_root / f"aspect_tfidf_{name}"
         run_model(name, args, data, hashes, output)
@@ -189,3 +209,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
