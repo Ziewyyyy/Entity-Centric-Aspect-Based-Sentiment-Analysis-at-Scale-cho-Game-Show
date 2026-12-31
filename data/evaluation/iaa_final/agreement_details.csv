@@ -1,0 +1,844 @@
+﻿comment_id_a,comment_id_b,text,task,span_a,span_b,agreement
+9634,668,Hrk quá tài năngg,entity,"{""start"": 0, ""end"": 3, ""type"": ""ARTIST"", ""text"": ""Hrk""}","{""start"": 0, ""end"": 3, ""type"": ""ARTIST"", ""text"": ""Hrk""}",True
+9694,728,Hóng up Ngân Nga concert day 1,entity,"{""start"": 8, ""end"": 16, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 8, ""end"": 16, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9696,730,“Không có anh thì Hiếu sẽ về thứ hai”:))),entity,"{""start"": 18, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Hiếu""}","{""start"": 18, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Hiếu""}",True
+9721,755,"ngân như kéo dài mãi
+tiếng chuông ngân nga
+giọng nói ngân nga như hát",entity,"{""start"": 35, ""end"": 43, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",,False
+9721,755,"ngân như kéo dài mãi
+tiếng chuông ngân nga
+giọng nói ngân nga như hát",entity,"{""start"": 55, ""end"": 63, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",,False
+9721,755,"ngân như kéo dài mãi
+tiếng chuông ngân nga
+giọng nói ngân nga như hát",entity,,"{""start"": 34, ""end"": 43, ""type"": ""PERFORMANCE"", ""text"": "" ngân nga""}",False
+9674,708,Bé an ơi cháu phải trở lại rực rỡ hơn nở nụ cười thật tươi cháu nhé,entity,"{""start"": 3, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""an""}",,False
+9674,708,Bé an ơi cháu phải trở lại rực rỡ hơn nở nụ cười thật tươi cháu nhé,entity,,"{""start"": 2, ""end"": 5, ""type"": ""ARTIST"", ""text"": "" an""}",False
+9688,722,có thấy naomi đâu mng,entity,"{""start"": 8, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""naomi""}","{""start"": 8, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""naomi""}",True
+9732,766,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9732,766,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 7, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 7, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9732,766,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 22, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 22, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9732,766,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 29, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 29, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9732,766,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 39, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}","{""start"": 39, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}",True
+9599,633,Quá trời đánh ghen rồi gíp ơi,entity,"{""start"": 23, ""end"": 26, ""type"": ""ARTIST"", ""text"": ""gíp""}","{""start"": 23, ""end"": 26, ""type"": ""ARTIST"", ""text"": ""gíp""}",True
+9609,643,"negav cưng dữ , dễ thg, cả team đều xứng đáng top 1",entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9609,643,"negav cưng dữ , dễ thg, cả team đều xứng đáng top 1",entity,,"{""start"": 27, ""end"": 31, ""type"": ""TEAM"", ""text"": ""team""}",False
+9693,727,vũ thảo mỹ tuyệt vời,entity,"{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""vũ thảo mỹ""}","{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""vũ thảo mỹ""}",True
+9584,618,hurrykng rap cháy quá =)),entity,"{""start"": 0, ""end"": 8, ""type"": ""ARTIST"", ""text"": ""hurrykng""}","{""start"": 0, ""end"": 8, ""type"": ""ARTIST"", ""text"": ""hurrykng""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",entity,"{""start"": 43, ""end"": 48, ""type"": ""SHOW"", ""text"": ""mùa 1""}","{""start"": 43, ""end"": 48, ""type"": ""SHOW"", ""text"": ""mùa 1""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",entity,"{""start"": 196, ""end"": 199, ""type"": ""ARTIST"", ""text"": ""VTM""}",,False
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",entity,,"{""start"": 196, ""end"": 200, ""type"": ""ARTIST"", ""text"": ""VTM ""}",False
+9606,640,Negav Đặng Thành an mãi yêu mãi yêu,entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9606,640,Negav Đặng Thành an mãi yêu mãi yêu,entity,"{""start"": 6, ""end"": 19, ""type"": ""ARTIST"", ""text"": ""Đặng Thành an""}",,False
+9606,640,Negav Đặng Thành an mãi yêu mãi yêu,entity,,"{""start"": 6, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Đặng Thành an ""}",False
+9596,630,"mê khúc Negav rap nhất hihi, Gin nhảy đỉnhhh",entity,"{""start"": 8, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 8, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9596,630,"mê khúc Negav rap nhất hihi, Gin nhảy đỉnhhh",entity,"{""start"": 29, ""end"": 32, ""type"": ""ARTIST"", ""text"": ""Gin""}","{""start"": 29, ""end"": 32, ""type"": ""ARTIST"", ""text"": ""Gin""}",True
+9700,734,"Nice music 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 12, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 12, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9700,734,"Nice music 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 19, ""end"": 32, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 19, ""end"": 32, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9700,734,"Nice music 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 34, ""end"": 39, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 34, ""end"": 39, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9700,734,"Nice music 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 41, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 41, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9700,734,"Nice music 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 50, ""end"": 60, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}",,False
+9681,715,Cô nhớ và yêu cu cháu negav hiện tại giỏi và rất cố gắng,entity,"{""start"": 22, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 22, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9655,689,Gíp cute cực,entity,"{""start"": 0, ""end"": 3, ""type"": ""ARTIST"", ""text"": ""Gíp""}","{""start"": 0, ""end"": 3, ""type"": ""ARTIST"", ""text"": ""Gíp""}",True
+9549,583,mớinghre HURRYKNG trải lòng thấy ảnh kêu bài này ảnh tự viết huhu siêu hay và ấn tượng í,entity,"{""start"": 9, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}","{""start"": 9, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}",True
+9656,690,"Ngân nga
+3.048.360
+❤Gíp Gíp❤
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9656,690,"Ngân nga
+3.048.360
+❤Gíp Gíp❤
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 20, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""Gíp Gíp""}","{""start"": 20, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""Gíp Gíp""}",True
+9656,690,"Ngân nga
+3.048.360
+❤Gíp Gíp❤
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 29, ""end"": 34, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 29, ""end"": 34, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9656,690,"Ngân nga
+3.048.360
+❤Gíp Gíp❤
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 35, ""end"": 40, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 35, ""end"": 40, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9656,690,"Ngân nga
+3.048.360
+❤Gíp Gíp❤
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 41, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 41, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9656,690,"Ngân nga
+3.048.360
+❤Gíp Gíp❤
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 50, ""end"": 63, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 50, ""end"": 63, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9656,690,"Ngân nga
+3.048.360
+❤Gíp Gíp❤
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 64, ""end"": 74, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 64, ""end"": 74, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9637,671,Yêu nẹt con bé an,entity,"{""start"": 15, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""an""}","{""start"": 15, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""an""}",True
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",entity,"{""start"": 117, ""end"": 119, ""type"": ""ARTIST"", ""text"": ""AN""}","{""start"": 117, ""end"": 119, ""type"": ""ARTIST"", ""text"": ""AN""}",True
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",entity,"{""start"": 52, ""end"": 54, ""type"": ""ARTIST"", ""text"": ""An""}",,False
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",entity,"{""start"": 96, ""end"": 104, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",,False
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",entity,,"{""start"": 51, ""end"": 54, ""type"": ""ARTIST"", ""text"": "" An""}",False
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",entity,,"{""start"": 96, ""end"": 105, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga ""}",False
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 33, ""end"": 41, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 33, ""end"": 41, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 84, ""end"": 94, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 84, ""end"": 94, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 70, ""end"": 83, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 70, ""end"": 83, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 61, ""end"": 69, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 61, ""end"": 69, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 55, ""end"": 60, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 55, ""end"": 60, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 49, ""end"": 54, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 49, ""end"": 54, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9682,716,Bé an ơi cùng nắm tay anh em rồi vượt qua cơn bão này cháu nhé rực rỡ hơn thành công hơn cu cháu negav của cô nhé ❤️,entity,"{""start"": 97, ""end"": 102, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 97, ""end"": 102, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9682,716,Bé an ơi cùng nắm tay anh em rồi vượt qua cơn bão này cháu nhé rực rỡ hơn thành công hơn cu cháu negav của cô nhé ❤️,entity,"{""start"": 3, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""an""}",,False
+9682,716,Bé an ơi cùng nắm tay anh em rồi vượt qua cơn bão này cháu nhé rực rỡ hơn thành công hơn cu cháu negav của cô nhé ❤️,entity,,"{""start"": 2, ""end"": 5, ""type"": ""ARTIST"", ""text"": "" an""}",False
+9701,735,"Great song
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 11, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 11, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9701,735,"Great song
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 18, ""end"": 31, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 18, ""end"": 31, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9701,735,"Great song
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 33, ""end"": 38, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 33, ""end"": 38, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9701,735,"Great song
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 40, ""end"": 48, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 40, ""end"": 48, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9701,735,"Great song
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 49, ""end"": 59, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}",,False
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",entity,"{""start"": 28, ""end"": 31, ""type"": ""PERFORMANCE"", ""text"": ""nga""}",,False
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",entity,"{""start"": 215, ""end"": 218, ""type"": ""PERFORMANCE"", ""text"": ""nga""}",,False
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",entity,,"{""start"": 28, ""end"": 32, ""type"": ""ARTIST"", ""text"": ""nga ""}",False
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",entity,,"{""start"": 215, ""end"": 219, ""type"": ""ARTIST"", ""text"": ""nga ""}",False
+9572,606,"Bài hay quá trời, Isaac cuốn",entity,"{""start"": 18, ""end"": 23, ""type"": ""ARTIST"", ""text"": ""Isaac""}",,False
+9572,606,"Bài hay quá trời, Isaac cuốn",entity,,"{""start"": 17, ""end"": 23, ""type"": ""ARTIST"", ""text"": "" Isaac""}",False
+9737,771,"Ngày mai thứ bảy
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 36, ""end"": 41, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 36, ""end"": 41, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9737,771,"Ngày mai thứ bảy
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 43, ""end"": 56, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 43, ""end"": 56, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9737,771,"Ngày mai thứ bảy
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 58, ""end"": 63, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 58, ""end"": 63, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9737,771,"Ngày mai thứ bảy
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 65, ""end"": 73, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 65, ""end"": 73, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9737,771,"Ngày mai thứ bảy
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 74, ""end"": 84, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}","{""start"": 74, ""end"": 84, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}",True
+9640,674,"Ngân Nga
+Ngân Nga
+Ngân Nga",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",,False
+9640,674,"Ngân Nga
+Ngân Nga
+Ngân Nga",entity,"{""start"": 9, ""end"": 17, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",,False
+9640,674,"Ngân Nga
+Ngân Nga
+Ngân Nga",entity,"{""start"": 18, ""end"": 26, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",,False
+9640,674,"Ngân Nga
+Ngân Nga
+Ngân Nga",entity,,"{""start"": 0, ""end"": 26, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga\nNgân Nga\nNgân Nga""}",False
+9739,773,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9739,773,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 7, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 7, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9739,773,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 22, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 22, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9739,773,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 29, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 29, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9739,773,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 38, ""end"": 48, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}","{""start"": 38, ""end"": 48, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}",True
+9692,726,"Mấy bữa h fb Dang Thanh An tui theo dõi r mà sao h kiếm ko thấy nx ta, ai bt lí do thì nói cho tui nhe",entity,"{""start"": 13, ""end"": 26, ""type"": ""ARTIST"", ""text"": ""Dang Thanh An""}","{""start"": 13, ""end"": 26, ""type"": ""ARTIST"", ""text"": ""Dang Thanh An""}",True
+9591,625,Thíck cái cách anh Xái nựng mặt Gíp:)))),entity,"{""start"": 19, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Xái""}","{""start"": 19, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Xái""}",True
+9591,625,Thíck cái cách anh Xái nựng mặt Gíp:)))),entity,"{""start"": 32, ""end"": 35, ""type"": ""ARTIST"", ""text"": ""Gíp""}","{""start"": 32, ""end"": 35, ""type"": ""ARTIST"", ""text"": ""Gíp""}",True
+9673,707,Anh hieuthuhai ngơ ngác khi hurrykng cho thêm tên của mình vào bài hát để ss vs wean le,entity,"{""start"": 4, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""hieuthuhai""}","{""start"": 4, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""hieuthuhai""}",True
+9673,707,Anh hieuthuhai ngơ ngác khi hurrykng cho thêm tên của mình vào bài hát để ss vs wean le,entity,"{""start"": 80, ""end"": 87, ""type"": ""ARTIST"", ""text"": ""wean le""}","{""start"": 80, ""end"": 87, ""type"": ""ARTIST"", ""text"": ""wean le""}",True
+9673,707,Anh hieuthuhai ngơ ngác khi hurrykng cho thêm tên của mình vào bài hát để ss vs wean le,entity,"{""start"": 28, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""hurrykng""}",,False
+9673,707,Anh hieuthuhai ngơ ngác khi hurrykng cho thêm tên của mình vào bài hát để ss vs wean le,entity,,"{""start"": 28, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""hurrykng ""}",False
+9554,588,"Is this the game we play?
+Hiding from each other, no one won't face the other negav",entity,"{""start"": 79, ""end"": 84, ""type"": ""ARTIST"", ""text"": ""negav""}",,False
+9554,588,"Is this the game we play?
+Hiding from each other, no one won't face the other negav",entity,,"{""start"": 78, ""end"": 84, ""type"": ""ARTIST"", ""text"": "" negav""}",False
+9585,619,"Thích nhất câu 
+~ nếu ko có a thì hiếu sẽ trở thành thứ 2 ~",entity,"{""start"": 34, ""end"": 38, ""type"": ""ARTIST"", ""text"": ""hiếu""}",,False
+9622,656,Bài này mê hurrykng vaiz 💓💓💓🥲,entity,"{""start"": 11, ""end"": 19, ""type"": ""ARTIST"", ""text"": ""hurrykng""}","{""start"": 11, ""end"": 19, ""type"": ""ARTIST"", ""text"": ""hurrykng""}",True
+9708,742,"Hòa dòng xe vương theo gió nhẹ ngân nga ngân nga
+Đường về hôm nay không xa",entity,"{""start"": 31, ""end"": 39, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 31, ""end"": 39, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9708,742,"Hòa dòng xe vương theo gió nhẹ ngân nga ngân nga
+Đường về hôm nay không xa",entity,"{""start"": 40, ""end"": 48, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 40, ""end"": 48, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9645,679,"Ngân Nga
+Isaac",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9645,679,"Ngân Nga
+Isaac",entity,"{""start"": 9, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 9, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9613,647,Đặng Thành an,entity,"{""start"": 0, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""Đặng Thành an""}","{""start"": 0, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""Đặng Thành an""}",True
+9636,670,Đoạn anh gin tk làm tui mê quáaaaa,entity,"{""start"": 9, ""end"": 12, ""type"": ""ARTIST"", ""text"": ""gin""}","{""start"": 9, ""end"": 12, ""type"": ""ARTIST"", ""text"": ""gin""}",True
+9621,655,negav dthw quá,entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9660,694,an xinh iu qá i,entity,"{""start"": 0, ""end"": 2, ""type"": ""ARTIST"", ""text"": ""an""}","{""start"": 0, ""end"": 2, ""type"": ""ARTIST"", ""text"": ""an""}",True
+9628,662,Nghe nhìn Isaac biểu diễn không thể ngờ anh vừa mới truyền nước biển do ngo độc thực phẩm,entity,"{""start"": 10, ""end"": 15, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 10, ""end"": 15, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9563,597,Nghe đa nghi xong là phải quay lại nghe ngân nga,entity,"{""start"": 40, ""end"": 48, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 40, ""end"": 48, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9563,597,Nghe đa nghi xong là phải quay lại nghe ngân nga,entity,"{""start"": 5, ""end"": 12, ""type"": ""PERFORMANCE"", ""text"": ""đa nghi""}",,False
+9563,597,Nghe đa nghi xong là phải quay lại nghe ngân nga,entity,,"{""start"": 5, ""end"": 13, ""type"": ""PERFORMANCE"", ""text"": ""đa nghi ""}",False
+9579,613,Ê bả hôn anh xái luôn kìa😮,entity,"{""start"": 13, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""xái""}",,False
+9579,613,Ê bả hôn anh xái luôn kìa😮,entity,,"{""start"": 13, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""xái ""}",False
+9728,762,Anh Isaac quá tuyệt vời,entity,"{""start"": 4, ""end"": 9, ""type"": ""ARTIST"", ""text"": ""Isaac""}",,False
+9728,762,Anh Isaac quá tuyệt vời,entity,,"{""start"": 3, ""end"": 9, ""type"": ""ARTIST"", ""text"": "" Isaac""}",False
+9646,680,Mn nghe đan xen một vài bài của Negav để stream đc hiệu quả hơn nhé Nghe mấy nài cũ của anh cũng hay lắm,entity,"{""start"": 32, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 32, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 38, ""end"": 46, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 38, ""end"": 46, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 53, ""end"": 58, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 53, ""end"": 58, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 59, ""end"": 67, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 59, ""end"": 67, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 82, ""end"": 92, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 82, ""end"": 92, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 47, ""end"": 52, ""type"": ""ARTIST"", ""text"": ""Isaac""}",,False
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 68, ""end"": 81, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",,False
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,,"{""start"": 46, ""end"": 52, ""type"": ""ARTIST"", ""text"": "" Isaac""}",False
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,,"{""start"": 68, ""end"": 82, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt ""}",False
+9587,621,Negev với vữ thảo,entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Negev""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Negev""}",True
+9587,621,Negev với vữ thảo,entity,"{""start"": 10, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""vữ thảo""}","{""start"": 10, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""vữ thảo""}",True
+9690,724,Tôi negev 😢😢,entity,"{""start"": 4, ""end"": 9, ""type"": ""ARTIST"", ""text"": ""negev""}","{""start"": 4, ""end"": 9, ""type"": ""ARTIST"", ""text"": ""negev""}",True
+9558,592,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,entity,"{""start"": 49, ""end"": 54, ""type"": ""SHOW"", ""text"": ""mùa 1""}","{""start"": 49, ""end"": 54, ""type"": ""SHOW"", ""text"": ""mùa 1""}",True
+9558,592,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,entity,"{""start"": 333, ""end"": 346, ""type"": ""TEAM"", ""text"": ""team Ngân Nga""}","{""start"": 333, ""end"": 346, ""type"": ""TEAM"", ""text"": ""team Ngân Nga""}",True
+9657,691,"3040731
+Ngân Ngân say HI",entity,"{""start"": 8, ""end"": 17, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Ngân""}","{""start"": 8, ""end"": 17, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Ngân""}",True
+9657,691,"3040731
+Ngân Ngân say HI",entity,"{""start"": 18, ""end"": 24, ""type"": ""SHOW"", ""text"": ""say HI""}","{""start"": 18, ""end"": 24, ""type"": ""SHOW"", ""text"": ""say HI""}",True
+9687,721,"Thứ bảy tươi vui
+Ngân Nga hát ca
+Cố lên nhé",entity,"{""start"": 17, ""end"": 25, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",,False
+9687,721,"Thứ bảy tươi vui
+Ngân Nga hát ca
+Cố lên nhé",entity,,"{""start"": 17, ""end"": 26, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga ""}",False
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",entity,"{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",entity,"{""start"": 12, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 12, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",entity,"{""start"": 19, ""end"": 32, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 19, ""end"": 32, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",entity,"{""start"": 34, ""end"": 39, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 34, ""end"": 39, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",entity,"{""start"": 41, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}","{""start"": 41, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}",True
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",entity,"{""start"": 65, ""end"": 73, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 65, ""end"": 73, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9658,692,Cày cho bé An nào!,entity,"{""start"": 11, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""An""}",,False
+9658,692,Cày cho bé An nào!,entity,,"{""start"": 10, ""end"": 13, ""type"": ""ARTIST"", ""text"": "" An""}",False
+9715,749,"Ngân Nga
+2804131",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9552,586,"Come hold me, let's dream together
+Just you and I negav",entity,"{""start"": 51, ""end"": 56, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 51, ""end"": 56, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9648,682,"VẪN HAY NHƯ NGÀY ĐẦU,
+MÌNH NGÂN NGA NGÂN NGA",entity,"{""start"": 27, ""end"": 35, ""type"": ""PERFORMANCE"", ""text"": ""NGÂN NGA""}",,False
+9648,682,"VẪN HAY NHƯ NGÀY ĐẦU,
+MÌNH NGÂN NGA NGÂN NGA",entity,"{""start"": 36, ""end"": 44, ""type"": ""PERFORMANCE"", ""text"": ""NGÂN NGA""}",,False
+9648,682,"VẪN HAY NHƯ NGÀY ĐẦU,
+MÌNH NGÂN NGA NGÂN NGA",entity,,"{""start"": 27, ""end"": 44, ""type"": ""PERFORMANCE"", ""text"": ""NGÂN NGA NGÂN NGA""}",False
+9704,738,"Hold Up kể tên cho em lấy làm tin
+Negav legit thêm anh Xái và Gin",entity,"{""start"": 35, ""end"": 40, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 35, ""end"": 40, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9704,738,"Hold Up kể tên cho em lấy làm tin
+Negav legit thêm anh Xái và Gin",entity,"{""start"": 56, ""end"": 59, ""type"": ""ARTIST"", ""text"": ""Xái""}",,False
+9704,738,"Hold Up kể tên cho em lấy làm tin
+Negav legit thêm anh Xái và Gin",entity,"{""start"": 63, ""end"": 66, ""type"": ""ARTIST"", ""text"": ""Gin""}",,False
+9704,738,"Hold Up kể tên cho em lấy làm tin
+Negav legit thêm anh Xái và Gin",entity,,"{""start"": 55, ""end"": 60, ""type"": ""ARTIST"", ""text"": "" Xái ""}",False
+9704,738,"Hold Up kể tên cho em lấy làm tin
+Negav legit thêm anh Xái và Gin",entity,,"{""start"": 62, ""end"": 66, ""type"": ""ARTIST"", ""text"": "" Gin""}",False
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 41, ""end"": 46, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 41, ""end"": 46, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 47, ""end"": 52, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 47, ""end"": 52, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 53, ""end"": 61, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 53, ""end"": 61, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 62, ""end"": 75, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 62, ""end"": 75, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 76, ""end"": 86, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 76, ""end"": 86, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9626,660,Á negav vào bình luận kìa😊😊😊,entity,"{""start"": 2, ""end"": 7, ""type"": ""ARTIST"", ""text"": ""negav""}",,False
+9626,660,Á negav vào bình luận kìa😊😊😊,entity,,"{""start"": 1, ""end"": 8, ""type"": ""ARTIST"", ""text"": "" negav ""}",False
+9698,732,"Anh Xái cũng có nhiều bài hay mà mn đừng nói ảnh mờ nhạt nheeee, bài này nghe lại hay vãiiiiiiiii",entity,"{""start"": 4, ""end"": 7, ""type"": ""ARTIST"", ""text"": ""Xái""}",,False
+9698,732,"Anh Xái cũng có nhiều bài hay mà mn đừng nói ảnh mờ nhạt nheeee, bài này nghe lại hay vãiiiiiiiii",entity,,"{""start"": 4, ""end"": 8, ""type"": ""ARTIST"", ""text"": ""Xái ""}",False
+9615,649,Yêu thương cả tem yêu thương yêu thương,entity,,"{""start"": 13, ""end"": 17, ""type"": ""TEAM"", ""text"": "" tem""}",False
+9611,645,Negav yêu thương yêu thương,entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9588,622,Vũ Thảo My có bầu hả,entity,"{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",,False
+9588,622,Vũ Thảo My có bầu hả,entity,,"{""start"": 0, ""end"": 11, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My ""}",False
+9709,743,"2,834,188 Ngân Nga 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 10, ""end"": 18, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 10, ""end"": 18, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9709,743,"2,834,188 Ngân Nga 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 20, ""end"": 25, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 20, ""end"": 25, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9709,743,"2,834,188 Ngân Nga 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 27, ""end"": 40, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 27, ""end"": 40, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9709,743,"2,834,188 Ngân Nga 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 42, ""end"": 47, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 42, ""end"": 47, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9709,743,"2,834,188 Ngân Nga 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 49, ""end"": 57, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 49, ""end"": 57, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9607,641,Giờ Ngân Nga vẫn là chấp niệm lớn nhất của tui trong ATSH luôn ý.,entity,"{""start"": 4, ""end"": 12, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 4, ""end"": 12, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9607,641,Giờ Ngân Nga vẫn là chấp niệm lớn nhất của tui trong ATSH luôn ý.,entity,"{""start"": 53, ""end"": 57, ""type"": ""SHOW"", ""text"": ""ATSH""}","{""start"": 53, ""end"": 57, ""type"": ""SHOW"", ""text"": ""ATSH""}",True
+9705,739,"It's your boy Hurrykng they know
+Hey shawty don't you look at me?
+Từ đầu đến chân không chỉ áo phông quần jeans (hah)",entity,"{""start"": 14, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 14, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9641,675,"Ngân Nga
+Negav",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9641,675,"Ngân Nga
+Negav",entity,"{""start"": 9, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 9, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",entity,"{""start"": 194, ""end"": 199, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 194, ""end"": 199, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",entity,"{""start"": 230, ""end"": 233, ""type"": ""ARTIST"", ""text"": ""hrk""}","{""start"": 230, ""end"": 233, ""type"": ""ARTIST"", ""text"": ""hrk""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",entity,"{""start"": 269, ""end"": 274, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 269, ""end"": 274, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",entity,,"{""start"": 85, ""end"": 92, ""type"": ""SHOW"", ""text"": ""concept""}",False
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",entity,,"{""start"": 252, ""end"": 260, ""type"": ""PERFORMANCE"", ""text"": ""đoạn rap""}",False
+9683,717,"Sao mà tui mê outfit của gíp trong bài này quá à, nó cứ tròn tròn mập mập, nhìn y như cục bột biết chạy z á, cưng sao cho hết đây ko bt",entity,"{""start"": 25, ""end"": 28, ""type"": ""ARTIST"", ""text"": ""gíp""}",,False
+9683,717,"Sao mà tui mê outfit của gíp trong bài này quá à, nó cứ tròn tròn mập mập, nhìn y như cục bột biết chạy z á, cưng sao cho hết đây ko bt",entity,,"{""start"": 25, ""end"": 29, ""type"": ""ARTIST"", ""text"": ""gíp ""}",False
+9680,714,Lạy trời phật cho bé an negav vượt qua cơn bão này rồi rực rỡ hơn hạnh phúc trở lại với cháu bé an ơi ❤,entity,"{""start"": 96, ""end"": 98, ""type"": ""ARTIST"", ""text"": ""an""}","{""start"": 96, ""end"": 98, ""type"": ""ARTIST"", ""text"": ""an""}",True
+9680,714,Lạy trời phật cho bé an negav vượt qua cơn bão này rồi rực rỡ hơn hạnh phúc trở lại với cháu bé an ơi ❤,entity,"{""start"": 21, ""end"": 29, ""type"": ""ARTIST"", ""text"": ""an negav""}",,False
+9680,714,Lạy trời phật cho bé an negav vượt qua cơn bão này rồi rực rỡ hơn hạnh phúc trở lại với cháu bé an ơi ❤,entity,,"{""start"": 21, ""end"": 23, ""type"": ""ARTIST"", ""text"": ""an""}",False
+9680,714,Lạy trời phật cho bé an negav vượt qua cơn bão này rồi rực rỡ hơn hạnh phúc trở lại với cháu bé an ơi ❤,entity,,"{""start"": 24, ""end"": 29, ""type"": ""ARTIST"", ""text"": ""negav""}",False
+9561,595,Vũ Thảo My hôn Isaac,entity,"{""start"": 15, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 15, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9561,595,Vũ Thảo My hôn Isaac,entity,"{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",,False
+9561,595,Vũ Thảo My hôn Isaac,entity,,"{""start"": 0, ""end"": 11, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My ""}",False
+9675,709,ver HURRYKNG rap hay vãi chè omggggg 😱😱😱😱,entity,"{""start"": 4, ""end"": 12, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}","{""start"": 4, ""end"": 12, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}",True
+9610,644,Ngân nga ngân nga quá tuyệt vời negav ơi,entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9610,644,Ngân nga ngân nga quá tuyệt vời negav ơi,entity,"{""start"": 9, ""end"": 17, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 9, ""end"": 17, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9610,644,Ngân nga ngân nga quá tuyệt vời negav ơi,entity,"{""start"": 32, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""negav""}",,False
+9610,644,Ngân nga ngân nga quá tuyệt vời negav ơi,entity,,"{""start"": 31, ""end"": 37, ""type"": ""ARTIST"", ""text"": "" negav""}",False
+9667,701,Eo my hơi mặp,entity,"{""start"": 3, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""my""}","{""start"": 3, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""my""}",True
+9689,723,Tôi đang đồng hành cùng các bạn hãy tin vào một ngày Negav sẽ trở lại,entity,"{""start"": 53, ""end"": 58, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 53, ""end"": 58, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",entity,"{""start"": 50, ""end"": 62, ""type"": ""SHOW"", ""text"": ""vũ trụ sayhi""}","{""start"": 50, ""end"": 62, ""type"": ""SHOW"", ""text"": ""vũ trụ sayhi""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",entity,"{""start"": 161, ""end"": 169, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 161, ""end"": 169, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",entity,"{""start"": 225, ""end"": 233, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 225, ""end"": 233, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",entity,"{""start"": 241, ""end"": 246, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 241, ""end"": 246, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",entity,"{""start"": 251, ""end"": 253, ""type"": ""PERFORMANCE"", ""text"": ""NN""}","{""start"": 251, ""end"": 253, ""type"": ""PERFORMANCE"", ""text"": ""NN""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",entity,"{""start"": 23, ""end"": 28, ""type"": ""SHOW"", ""text"": ""mùa 1""}",,False
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",entity,,"{""start"": 23, ""end"": 29, ""type"": ""SHOW"", ""text"": ""mùa 1 ""}",False
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",entity,"{""start"": 4, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 4, ""end"": 14, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",entity,"{""start"": 38, ""end"": 46, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 38, ""end"": 46, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",entity,"{""start"": 69, ""end"": 74, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 69, ""end"": 74, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",entity,"{""start"": 88, ""end"": 103, ""type"": ""SHOW"", ""text"": ""anh trai say hi""}","{""start"": 88, ""end"": 103, ""type"": ""SHOW"", ""text"": ""anh trai say hi""}",True
+9565,599,Từ ĐA NGHI ở ATSH mùa 2 quay lại đây vì Negav... tự nhiên gợi nhớ đến stage này quá huhu,entity,"{""start"": 3, ""end"": 10, ""type"": ""PERFORMANCE"", ""text"": ""ĐA NGHI""}","{""start"": 3, ""end"": 10, ""type"": ""PERFORMANCE"", ""text"": ""ĐA NGHI""}",True
+9565,599,Từ ĐA NGHI ở ATSH mùa 2 quay lại đây vì Negav... tự nhiên gợi nhớ đến stage này quá huhu,entity,"{""start"": 13, ""end"": 23, ""type"": ""SHOW"", ""text"": ""ATSH mùa 2""}","{""start"": 13, ""end"": 23, ""type"": ""SHOW"", ""text"": ""ATSH mùa 2""}",True
+9565,599,Từ ĐA NGHI ở ATSH mùa 2 quay lại đây vì Negav... tự nhiên gợi nhớ đến stage này quá huhu,entity,"{""start"": 40, ""end"": 45, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 40, ""end"": 45, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9676,710,Nhớ bé an nge tất cả những bài hát của bé an ❤,entity,"{""start"": 7, ""end"": 9, ""type"": ""ARTIST"", ""text"": ""an""}",,False
+9676,710,Nhớ bé an nge tất cả những bài hát của bé an ❤,entity,"{""start"": 42, ""end"": 44, ""type"": ""ARTIST"", ""text"": ""an""}",,False
+9568,602,Issac hôn vũ thảo my,entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Issac""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Issac""}",True
+9568,602,Issac hôn vũ thảo my,entity,"{""start"": 10, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""vũ thảo my""}",,False
+9568,602,Issac hôn vũ thảo my,entity,,"{""start"": 9, ""end"": 20, ""type"": ""ARTIST"", ""text"": "" vũ thảo my""}",False
+9666,700,"Ngân nga check
+3.005.870
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9666,700,"Ngân nga check
+3.005.870
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 25, ""end"": 30, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 25, ""end"": 30, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9666,700,"Ngân nga check
+3.005.870
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 31, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 31, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9666,700,"Ngân nga check
+3.005.870
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 37, ""end"": 45, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 37, ""end"": 45, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9666,700,"Ngân nga check
+3.005.870
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 46, ""end"": 59, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 46, ""end"": 59, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9666,700,"Ngân nga check
+3.005.870
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 60, ""end"": 70, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 60, ""end"": 70, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9670,704,"Ngân nga check
+2.989.600
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9670,704,"Ngân nga check
+2.989.600
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 25, ""end"": 30, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 25, ""end"": 30, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9670,704,"Ngân nga check
+2.989.600
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 31, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 31, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9670,704,"Ngân nga check
+2.989.600
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 37, ""end"": 45, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 37, ""end"": 45, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9670,704,"Ngân nga check
+2.989.600
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 46, ""end"": 59, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 46, ""end"": 59, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9670,704,"Ngân nga check
+2.989.600
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 60, ""end"": 70, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 60, ""end"": 70, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9713,747,"Ngân nga check
+2.814.420
+Quá tuyệt vời, bé nga nhà tui quá hay lunnnnn",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9713,747,"Ngân nga check
+2.814.420
+Quá tuyệt vời, bé nga nhà tui quá hay lunnnnn",entity,"{""start"": 43, ""end"": 46, ""type"": ""PERFORMANCE"", ""text"": ""nga""}","{""start"": 43, ""end"": 46, ""type"": ""PERFORMANCE"", ""text"": ""nga""}",True
+9731,765,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My
+Sẽ đưa bé Ngân Nga lên 3M luôn",entity,"{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 0, ""end"": 5, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9731,765,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My
+Sẽ đưa bé Ngân Nga lên 3M luôn",entity,"{""start"": 7, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 7, ""end"": 20, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9731,765,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My
+Sẽ đưa bé Ngân Nga lên 3M luôn",entity,"{""start"": 29, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 29, ""end"": 37, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9731,765,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My
+Sẽ đưa bé Ngân Nga lên 3M luôn",entity,"{""start"": 22, ""end"": 27, ""type"": ""ARTIST"", ""text"": ""Negav""}",,False
+9731,765,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My
+Sẽ đưa bé Ngân Nga lên 3M luôn",entity,,"{""start"": 22, ""end"": 28, ""type"": ""ARTIST"", ""text"": ""Negav,""}",False
+9731,765,"Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My
+Sẽ đưa bé Ngân Nga lên 3M luôn",entity,,"{""start"": 39, ""end"": 49, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}",False
+9595,629,Hurrykhang sáng chóiiii,entity,"{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""Hurrykhang""}","{""start"": 0, ""end"": 10, ""type"": ""ARTIST"", ""text"": ""Hurrykhang""}",True
+9722,756,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 32, ""end"": 40, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",,False
+9722,756,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 41, ""end"": 46, ""type"": ""ARTIST"", ""text"": ""Isaac""}",,False
+9722,756,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 47, ""end"": 52, ""type"": ""ARTIST"", ""text"": ""Negav""}",,False
+9722,756,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 53, ""end"": 61, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",,False
+9722,756,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 62, ""end"": 75, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",,False
+9722,756,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",entity,"{""start"": 76, ""end"": 86, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",,False
+9671,705,Ông khang ổng khịa từ ng này tới ng khác-),entity,"{""start"": 4, ""end"": 9, ""type"": ""ARTIST"", ""text"": ""khang""}","{""start"": 4, ""end"": 9, ""type"": ""ARTIST"", ""text"": ""khang""}",True
+9684,718,"Ngân Nga 
+2.915.529
+Cố lên nhé, em vẫn ở đây đợi, anh ko một mình đâu",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9727,761,Ngồi ngân nga ở cuối chân trời bao la,entity,"{""start"": 5, ""end"": 13, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 5, ""end"": 13, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9574,608,Thích nhất đoạn chị My hôn anh Xái,entity,"{""start"": 20, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""My""}","{""start"": 20, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""My""}",True
+9574,608,Thích nhất đoạn chị My hôn anh Xái,entity,"{""start"": 31, ""end"": 34, ""type"": ""ARTIST"", ""text"": ""Xái""}",,False
+9574,608,Thích nhất đoạn chị My hôn anh Xái,entity,,"{""start"": 30, ""end"": 34, ""type"": ""ARTIST"", ""text"": "" Xái""}",False
+9685,719,Giọng anh Xái ngọt quá zị,entity,"{""start"": 10, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""Xái""}","{""start"": 10, ""end"": 13, ""type"": ""ARTIST"", ""text"": ""Xái""}",True
+9735,769,"Chúc mừng top five
+Hieu Thu 2
+Rhyder
+Quang Hùng
+Isaac
+Đức Phúc",entity,"{""start"": 19, ""end"": 29, ""type"": ""ARTIST"", ""text"": ""Hieu Thu 2""}","{""start"": 19, ""end"": 29, ""type"": ""ARTIST"", ""text"": ""Hieu Thu 2""}",True
+9735,769,"Chúc mừng top five
+Hieu Thu 2
+Rhyder
+Quang Hùng
+Isaac
+Đức Phúc",entity,"{""start"": 30, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""Rhyder""}","{""start"": 30, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""Rhyder""}",True
+9735,769,"Chúc mừng top five
+Hieu Thu 2
+Rhyder
+Quang Hùng
+Isaac
+Đức Phúc",entity,"{""start"": 37, ""end"": 47, ""type"": ""ARTIST"", ""text"": ""Quang Hùng""}","{""start"": 37, ""end"": 47, ""type"": ""ARTIST"", ""text"": ""Quang Hùng""}",True
+9735,769,"Chúc mừng top five
+Hieu Thu 2
+Rhyder
+Quang Hùng
+Isaac
+Đức Phúc",entity,"{""start"": 48, ""end"": 53, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 48, ""end"": 53, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9735,769,"Chúc mừng top five
+Hieu Thu 2
+Rhyder
+Quang Hùng
+Isaac
+Đức Phúc",entity,"{""start"": 54, ""end"": 62, ""type"": ""ARTIST"", ""text"": ""Đức Phúc""}","{""start"": 54, ""end"": 62, ""type"": ""ARTIST"", ""text"": ""Đức Phúc""}",True
+9600,634,giọng của cái bạn gái kia với hurykang hợp với cái bài này cực  kì thề luôn ấy nó mang hơi thở của usuk. mình chỉ ước bỏ hết để lại 2 con người này thể hiện bài thôi,entity,"{""start"": 30, ""end"": 38, ""type"": ""ARTIST"", ""text"": ""hurykang""}","{""start"": 30, ""end"": 38, ""type"": ""ARTIST"", ""text"": ""hurykang""}",True
+9711,745,"Ngân nga hay quá 
+Negav tuyệt v",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9711,745,"Ngân nga hay quá 
+Negav tuyệt v",entity,"{""start"": 18, ""end"": 23, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 18, ""end"": 23, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9642,676,"Ngân Nga
+Hurrykng",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9642,676,"Ngân Nga
+Hurrykng",entity,"{""start"": 9, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 9, ""end"": 17, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9707,741,"Chờ đèn xanh anh hôn khẽ lòng réo ngân nga ngân nga
+Tựa nhịp vui cha cha cha ngân nga ngân nga",entity,"{""start"": 43, ""end"": 51, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 43, ""end"": 51, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9707,741,"Chờ đèn xanh anh hôn khẽ lòng réo ngân nga ngân nga
+Tựa nhịp vui cha cha cha ngân nga ngân nga",entity,"{""start"": 34, ""end"": 42, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 34, ""end"": 42, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9707,741,"Chờ đèn xanh anh hôn khẽ lòng réo ngân nga ngân nga
+Tựa nhịp vui cha cha cha ngân nga ngân nga",entity,"{""start"": 87, ""end"": 95, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 87, ""end"": 95, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9707,741,"Chờ đèn xanh anh hôn khẽ lòng réo ngân nga ngân nga
+Tựa nhịp vui cha cha cha ngân nga ngân nga",entity,"{""start"": 78, ""end"": 86, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}","{""start"": 78, ""end"": 86, ""type"": ""PERFORMANCE"", ""text"": ""ngân nga""}",True
+9643,677,"Ngân Nga
+Vũ Thảo My",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9643,677,"Ngân Nga
+Vũ Thảo My",entity,"{""start"": 9, ""end"": 19, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}","{""start"": 9, ""end"": 19, ""type"": ""ARTIST"", ""text"": ""Vũ Thảo My""}",True
+9555,589,"Đối với mình, đây là 1 trong những bài hát hay nhất ATSH mùa 1. Và đây cũng là tiết mục perforance mình thích nhất.",entity,"{""start"": 52, ""end"": 62, ""type"": ""SHOW"", ""text"": ""ATSH mùa 1""}","{""start"": 52, ""end"": 62, ""type"": ""SHOW"", ""text"": ""ATSH mùa 1""}",True
+9571,605,"Bài underrated nhất ATSH. Đoạn nào cũng hay, cũng bắt tai luôn. Giờ vẫn cày hằng ngày",entity,"{""start"": 20, ""end"": 24, ""type"": ""SHOW"", ""text"": ""ATSH""}","{""start"": 20, ""end"": 24, ""type"": ""SHOW"", ""text"": ""ATSH""}",True
+9602,636,Sao mỗi lần t nghe bài này nhìn măt con Thảo My mà t lại ghét,entity,"{""start"": 40, ""end"": 47, ""type"": ""ARTIST"", ""text"": ""Thảo My""}",,False
+9602,636,Sao mỗi lần t nghe bài này nhìn măt con Thảo My mà t lại ghét,entity,,"{""start"": 39, ""end"": 47, ""type"": ""ARTIST"", ""text"": "" Thảo My""}",False
+9553,587,"And we wouldn't have a heartbeat
+'Cause we wouldn't know what a beat was negav",entity,"{""start"": 74, ""end"": 79, ""type"": ""ARTIST"", ""text"": ""negav""}","{""start"": 74, ""end"": 79, ""type"": ""ARTIST"", ""text"": ""negav""}",True
+9632,666,"Giọng bé Gíp ngọt u mê ,một bài hát mà cả phần nhìn và nghe quá đã. 
+Các thành viên  toả sáng.",entity,"{""start"": 9, ""end"": 12, ""type"": ""ARTIST"", ""text"": ""Gíp""}","{""start"": 9, ""end"": 12, ""type"": ""ARTIST"", ""text"": ""Gíp""}",True
+9644,678,"Ngân Nga
+Gin Tuấn Kiệt",entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân Nga""}",True
+9644,678,"Ngân Nga
+Gin Tuấn Kiệt",entity,"{""start"": 9, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 9, ""end"": 22, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9738,772,"Thứ sáu vui tươi
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 36, ""end"": 41, ""type"": ""ARTIST"", ""text"": ""Isaac""}","{""start"": 36, ""end"": 41, ""type"": ""ARTIST"", ""text"": ""Isaac""}",True
+9738,772,"Thứ sáu vui tươi
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 43, ""end"": 56, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}","{""start"": 43, ""end"": 56, ""type"": ""ARTIST"", ""text"": ""Gin Tuấn Kiệt""}",True
+9738,772,"Thứ sáu vui tươi
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 58, ""end"": 63, ""type"": ""ARTIST"", ""text"": ""Negav""}","{""start"": 58, ""end"": 63, ""type"": ""ARTIST"", ""text"": ""Negav""}",True
+9738,772,"Thứ sáu vui tươi
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 65, ""end"": 73, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}","{""start"": 65, ""end"": 73, ""type"": ""ARTIST"", ""text"": ""Hurrykng""}",True
+9738,772,"Thứ sáu vui tươi
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,"{""start"": 74, ""end"": 84, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}","{""start"": 74, ""end"": 84, ""type"": ""ARTIST"", ""text"": ""Vu Thao My""}",True
+9738,772,"Thứ sáu vui tươi
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",entity,,"{""start"": 8, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""vui tươi""}",False
+9581,615,2Khang rap hát quá đỉnhhhh❤,entity,"{""start"": 0, ""end"": 6, ""type"": ""ARTIST"", ""text"": ""2Khang""}","{""start"": 0, ""end"": 6, ""type"": ""ARTIST"", ""text"": ""2Khang""}",True
+9716,750,dính cứng ngắc đoạn rap của HURRYKNG lun ấy,entity,"{""start"": 28, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}","{""start"": 28, ""end"": 36, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}",True
+9612,646,❤❤❤NEGAV,entity,"{""start"": 3, ""end"": 8, ""type"": ""ARTIST"", ""text"": ""NEGAV""}","{""start"": 3, ""end"": 8, ""type"": ""ARTIST"", ""text"": ""NEGAV""}",True
+9740,774,"Không có chỗ nào chê được luôn. Khoái cái màu của Khang dễ sợ, nghe bao nhiêu lần vẫn dính",entity,"{""start"": 50, ""end"": 55, ""type"": ""ARTIST"", ""text"": ""Khang""}","{""start"": 50, ""end"": 55, ""type"": ""ARTIST"", ""text"": ""Khang""}",True
+9633,667,Ver của HURRYKNG đỉnh thật sự,entity,"{""start"": 8, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}","{""start"": 8, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""HURRYKNG""}",True
+9729,763,Ngân nga đỉnh quá,entity,"{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}","{""start"": 0, ""end"": 8, ""type"": ""PERFORMANCE"", ""text"": ""Ngân nga""}",True
+9638,672,Nẹt ga ơi nhớ em,entity,"{""start"": 0, ""end"": 6, ""type"": ""ARTIST"", ""text"": ""Nẹt ga""}","{""start"": 0, ""end"": 6, ""type"": ""ARTIST"", ""text"": ""Nẹt ga""}",True
+9573,607,Giờ vẫn không hiểu sao cái bài này thắng được Ngáo Ngơ với Regret 😂,entity,"{""start"": 46, ""end"": 54, ""type"": ""PERFORMANCE"", ""text"": ""Ngáo Ngơ""}","{""start"": 46, ""end"": 54, ""type"": ""PERFORMANCE"", ""text"": ""Ngáo Ngơ""}",True
+9573,607,Giờ vẫn không hiểu sao cái bài này thắng được Ngáo Ngơ với Regret 😂,entity,"{""start"": 59, ""end"": 65, ""type"": ""PERFORMANCE"", ""text"": ""Regret""}","{""start"": 59, ""end"": 65, ""type"": ""PERFORMANCE"", ""text"": ""Regret""}",True
+9620,654,Thảo My hay quá. Nghe bài này giống nghe mấy bài nhạc Paris By Night ngày xưa.,entity,"{""start"": 0, ""end"": 7, ""type"": ""ARTIST"", ""text"": ""Thảo My""}","{""start"": 0, ""end"": 7, ""type"": ""ARTIST"", ""text"": ""Thảo My""}",True
+9647,681,I love you Issac,entity,"{""start"": 11, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""Issac""}","{""start"": 11, ""end"": 16, ""type"": ""ARTIST"", ""text"": ""Issac""}",True
+9724,758,Hay hay,opinion,"{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Hay hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Hay hay"", ""aspect"": null, ""sentiment"": null}",False
+9566,600,Wow hay quá,opinion,"{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""Wow hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""Wow hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9717,751,"Clair de Lune (Debussy): Giai điệu êm dịu, mang đến cảm giác yên bình.",opinion,"{""start"": 35, ""end"": 41, ""type"": ""OPINION"", ""text"": ""êm dịu"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9717,751,"Clair de Lune (Debussy): Giai điệu êm dịu, mang đến cảm giác yên bình.",opinion,"{""start"": 43, ""end"": 69, ""type"": ""OPINION"", ""text"": ""mang đến cảm giác yên bình"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9717,751,"Clair de Lune (Debussy): Giai điệu êm dịu, mang đến cảm giác yên bình.",opinion,,"{""start"": 34, ""end"": 41, ""type"": ""OPINION"", ""text"": "" êm dịu"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9717,751,"Clair de Lune (Debussy): Giai điệu êm dịu, mang đến cảm giác yên bình.",opinion,,"{""start"": 43, ""end"": 70, ""type"": ""OPINION"", ""text"": ""mang đến cảm giác yên bình."", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9634,668,Hrk quá tài năngg,opinion,"{""start"": 4, ""end"": 17, ""type"": ""OPINION"", ""text"": ""quá tài năngg"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 4, ""end"": 17, ""type"": ""OPINION"", ""text"": ""quá tài năngg"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9694,728,Hóng up Ngân Nga concert day 1,opinion,"{""start"": 0, ""end"": 4, ""type"": ""OPINION"", ""text"": ""Hóng"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 4, ""type"": ""OPINION"", ""text"": ""Hóng"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9721,755,"ngân như kéo dài mãi
+tiếng chuông ngân nga
+giọng nói ngân nga như hát",opinion,,"{""start"": 55, ""end"": 63, ""type"": ""OPINION"", ""text"": ""ngân nga"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",False
+9674,708,Bé an ơi cháu phải trở lại rực rỡ hơn nở nụ cười thật tươi cháu nhé,opinion,"{""start"": 27, ""end"": 37, ""type"": ""OPINION"", ""text"": ""rực rỡ hơn"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 27, ""end"": 37, ""type"": ""OPINION"", ""text"": ""rực rỡ hơn"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9674,708,Bé an ơi cháu phải trở lại rực rỡ hơn nở nụ cười thật tươi cháu nhé,opinion,"{""start"": 41, ""end"": 58, ""type"": ""OPINION"", ""text"": ""nụ cười thật tươi"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",,False
+9674,708,Bé an ơi cháu phải trở lại rực rỡ hơn nở nụ cười thật tươi cháu nhé,opinion,,"{""start"": 41, ""end"": 59, ""type"": ""OPINION"", ""text"": ""nụ cười thật tươi "", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",False
+9569,603,Vãi,opinion,"{""start"": 0, ""end"": 3, ""type"": ""OPINION"", ""text"": ""Vãi"", ""aspect"": ""GENERAL"", ""sentiment"": ""NEU""}","{""start"": 0, ""end"": 3, ""type"": ""OPINION"", ""text"": ""Vãi"", ""aspect"": ""GENERAL"", ""sentiment"": ""NEU""}",True
+9599,633,Quá trời đánh ghen rồi gíp ơi,opinion,"{""start"": 0, ""end"": 8, ""type"": ""OPINION"", ""text"": ""Quá trời"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 8, ""type"": ""OPINION"", ""text"": ""Quá trời"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9609,643,"negav cưng dữ , dễ thg, cả team đều xứng đáng top 1",opinion,"{""start"": 6, ""end"": 13, ""type"": ""OPINION"", ""text"": ""cưng dữ"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 6, ""end"": 13, ""type"": ""OPINION"", ""text"": ""cưng dữ"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9609,643,"negav cưng dữ , dễ thg, cả team đều xứng đáng top 1",opinion,"{""start"": 16, ""end"": 22, ""type"": ""OPINION"", ""text"": ""dễ thg"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 16, ""end"": 22, ""type"": ""OPINION"", ""text"": ""dễ thg"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9609,643,"negav cưng dữ , dễ thg, cả team đều xứng đáng top 1",opinion,"{""start"": 36, ""end"": 51, ""type"": ""OPINION"", ""text"": ""xứng đáng top 1"", ""aspect"": ""AWARD_RESULT"", ""sentiment"": ""POS""}","{""start"": 36, ""end"": 51, ""type"": ""OPINION"", ""text"": ""xứng đáng top 1"", ""aspect"": ""AWARD_RESULT"", ""sentiment"": ""POS""}",True
+9693,727,vũ thảo mỹ tuyệt vời,opinion,"{""start"": 11, ""end"": 20, ""type"": ""OPINION"", ""text"": ""tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 11, ""end"": 20, ""type"": ""OPINION"", ""text"": ""tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9618,652,hay nha,opinion,"{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""hay nha"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""hay nha"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9584,618,hurrykng rap cháy quá =)),opinion,"{""start"": 13, ""end"": 21, ""type"": ""OPINION"", ""text"": ""cháy quá"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 13, ""end"": 21, ""type"": ""OPINION"", ""text"": ""cháy quá"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",opinion,"{""start"": 28, ""end"": 42, ""type"": ""OPINION"", ""text"": ""ánh trăng sáng"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 28, ""end"": 42, ""type"": ""OPINION"", ""text"": ""ánh trăng sáng"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",opinion,"{""start"": 110, ""end"": 113, ""type"": ""OPINION"", ""text"": ""đẹp"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}","{""start"": 110, ""end"": 113, ""type"": ""OPINION"", ""text"": ""đẹp"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",opinion,"{""start"": 119, ""end"": 137, ""type"": ""OPINION"", ""text"": ""rất là streetstyle"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}","{""start"": 119, ""end"": 137, ""type"": ""OPINION"", ""text"": ""rất là streetstyle"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",opinion,"{""start"": 155, ""end"": 195, ""type"": ""OPINION"", ""text"": ""kh giống khách mời mà giống band 5 người"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 155, ""end"": 195, ""type"": ""OPINION"", ""text"": ""kh giống khách mời mà giống band 5 người"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",opinion,"{""start"": 211, ""end"": 220, ""type"": ""OPINION"", ""text"": ""thần luôn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 211, ""end"": 220, ""type"": ""OPINION"", ""text"": ""thần luôn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",opinion,"{""start"": 82, ""end"": 92, ""type"": ""OPINION"", ""text"": ""quá hợp gu"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9544,578,"2 năm qua và bài này vẫn là ánh trăng sáng mùa 1 của t
+đầu tiên chắc chắn là nhạc quá hợp gu, vũ tạo sân khấy đẹp nhìn rất là streetstyle, khách mời nhưng kh giống khách mời mà giống band 5 người
+VTM bài này là thần luôn",opinion,,"{""start"": 77, ""end"": 92, ""type"": ""OPINION"", ""text"": ""nhạc quá hợp gu"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9606,640,Negav Đặng Thành an mãi yêu mãi yêu,opinion,"{""start"": 20, ""end"": 35, ""type"": ""OPINION"", ""text"": ""mãi yêu mãi yêu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 20, ""end"": 35, ""type"": ""OPINION"", ""text"": ""mãi yêu mãi yêu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9596,630,"mê khúc Negav rap nhất hihi, Gin nhảy đỉnhhh",opinion,"{""start"": 38, ""end"": 44, ""type"": ""OPINION"", ""text"": ""đỉnhhh"", ""aspect"": ""DANCE"", ""sentiment"": ""POS""}","{""start"": 38, ""end"": 44, ""type"": ""OPINION"", ""text"": ""đỉnhhh"", ""aspect"": ""DANCE"", ""sentiment"": ""POS""}",True
+9596,630,"mê khúc Negav rap nhất hihi, Gin nhảy đỉnhhh",opinion,"{""start"": 0, ""end"": 2, ""type"": ""OPINION"", ""text"": ""mê"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",,False
+9596,630,"mê khúc Negav rap nhất hihi, Gin nhảy đỉnhhh",opinion,,"{""start"": 0, ""end"": 3, ""type"": ""OPINION"", ""text"": ""mê "", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",False
+9700,734,"Nice music 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",opinion,,"{""start"": 0, ""end"": 4, ""type"": ""OPINION"", ""text"": ""Nice"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}",False
+9580,614,"bài này rap châm biếm đỉnh, nhấn nhá đoạn hook hay, intro cuốn, cấu trúc bài sáng tạo mà bị underrated lắm luôn í",opinion,"{""start"": 22, ""end"": 26, ""type"": ""OPINION"", ""text"": ""đỉnh"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 22, ""end"": 26, ""type"": ""OPINION"", ""text"": ""đỉnh"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9580,614,"bài này rap châm biếm đỉnh, nhấn nhá đoạn hook hay, intro cuốn, cấu trúc bài sáng tạo mà bị underrated lắm luôn í",opinion,"{""start"": 58, ""end"": 62, ""type"": ""OPINION"", ""text"": ""cuốn"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 58, ""end"": 62, ""type"": ""OPINION"", ""text"": ""cuốn"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9580,614,"bài này rap châm biếm đỉnh, nhấn nhá đoạn hook hay, intro cuốn, cấu trúc bài sáng tạo mà bị underrated lắm luôn í",opinion,"{""start"": 77, ""end"": 85, ""type"": ""OPINION"", ""text"": ""sáng tạo"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 77, ""end"": 85, ""type"": ""OPINION"", ""text"": ""sáng tạo"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9580,614,"bài này rap châm biếm đỉnh, nhấn nhá đoạn hook hay, intro cuốn, cấu trúc bài sáng tạo mà bị underrated lắm luôn í",opinion,"{""start"": 47, ""end"": 50, ""type"": ""OPINION"", ""text"": ""hay"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}",,False
+9580,614,"bài này rap châm biếm đỉnh, nhấn nhá đoạn hook hay, intro cuốn, cấu trúc bài sáng tạo mà bị underrated lắm luôn í",opinion,"{""start"": 89, ""end"": 113, ""type"": ""OPINION"", ""text"": ""bị underrated lắm luôn í"", ""aspect"": ""POPULARITY"", ""sentiment"": ""NEG""}",,False
+9580,614,"bài này rap châm biếm đỉnh, nhấn nhá đoạn hook hay, intro cuốn, cấu trúc bài sáng tạo mà bị underrated lắm luôn í",opinion,,"{""start"": 46, ""end"": 50, ""type"": ""OPINION"", ""text"": "" hay"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}",False
+9580,614,"bài này rap châm biếm đỉnh, nhấn nhá đoạn hook hay, intro cuốn, cấu trúc bài sáng tạo mà bị underrated lắm luôn í",opinion,,"{""start"": 89, ""end"": 111, ""type"": ""OPINION"", ""text"": ""bị underrated lắm luôn"", ""aspect"": ""POPULARITY"", ""sentiment"": ""POS""}",False
+9681,715,Cô nhớ và yêu cu cháu negav hiện tại giỏi và rất cố gắng,opinion,"{""start"": 10, ""end"": 13, ""type"": ""OPINION"", ""text"": ""yêu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 10, ""end"": 13, ""type"": ""OPINION"", ""text"": ""yêu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9681,715,Cô nhớ và yêu cu cháu negav hiện tại giỏi và rất cố gắng,opinion,"{""start"": 37, ""end"": 41, ""type"": ""OPINION"", ""text"": ""giỏi"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9681,715,Cô nhớ và yêu cu cháu negav hiện tại giỏi và rất cố gắng,opinion,"{""start"": 45, ""end"": 56, ""type"": ""OPINION"", ""text"": ""rất cố gắng"", ""aspect"": ""PERSONALITY"", ""sentiment"": ""POS""}",,False
+9681,715,Cô nhớ và yêu cu cháu negav hiện tại giỏi và rất cố gắng,opinion,,"{""start"": 37, ""end"": 56, ""type"": ""OPINION"", ""text"": ""giỏi và rất cố gắng"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9655,689,Gíp cute cực,opinion,"{""start"": 4, ""end"": 12, ""type"": ""OPINION"", ""text"": ""cute cực"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 4, ""end"": 12, ""type"": ""OPINION"", ""text"": ""cute cực"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9617,651,Bài hát hay quá luôn ạ nghiện,opinion,"{""start"": 8, ""end"": 22, ""type"": ""OPINION"", ""text"": ""hay quá luôn ạ"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9617,651,Bài hát hay quá luôn ạ nghiện,opinion,"{""start"": 23, ""end"": 29, ""type"": ""OPINION"", ""text"": ""nghiện"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9617,651,Bài hát hay quá luôn ạ nghiện,opinion,,"{""start"": 8, ""end"": 15, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9549,583,mớinghre HURRYKNG trải lòng thấy ảnh kêu bài này ảnh tự viết huhu siêu hay và ấn tượng í,opinion,"{""start"": 61, ""end"": 74, ""type"": ""OPINION"", ""text"": ""huhu siêu hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 61, ""end"": 74, ""type"": ""OPINION"", ""text"": ""huhu siêu hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9549,583,mớinghre HURRYKNG trải lòng thấy ảnh kêu bài này ảnh tự viết huhu siêu hay và ấn tượng í,opinion,"{""start"": 78, ""end"": 88, ""type"": ""OPINION"", ""text"": ""ấn tượng í"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9549,583,mớinghre HURRYKNG trải lòng thấy ảnh kêu bài này ảnh tự viết huhu siêu hay và ấn tượng í,opinion,,"{""start"": 78, ""end"": 86, ""type"": ""OPINION"", ""text"": ""ấn tượng"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9659,693,Sân khấu đẹp. Nhảy đẹp hát hay rap chất. Tài năng quá đi👏👏👍,opinion,"{""start"": 27, ""end"": 30, ""type"": ""OPINION"", ""text"": ""hay"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 27, ""end"": 30, ""type"": ""OPINION"", ""text"": ""hay"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9659,693,Sân khấu đẹp. Nhảy đẹp hát hay rap chất. Tài năng quá đi👏👏👍,opinion,"{""start"": 35, ""end"": 39, ""type"": ""OPINION"", ""text"": ""chất"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 35, ""end"": 39, ""type"": ""OPINION"", ""text"": ""chất"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9659,693,Sân khấu đẹp. Nhảy đẹp hát hay rap chất. Tài năng quá đi👏👏👍,opinion,"{""start"": 41, ""end"": 56, ""type"": ""OPINION"", ""text"": ""Tài năng quá đi"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 41, ""end"": 56, ""type"": ""OPINION"", ""text"": ""Tài năng quá đi"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9659,693,Sân khấu đẹp. Nhảy đẹp hát hay rap chất. Tài năng quá đi👏👏👍,opinion,"{""start"": 9, ""end"": 12, ""type"": ""OPINION"", ""text"": ""đẹp"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}",,False
+9659,693,Sân khấu đẹp. Nhảy đẹp hát hay rap chất. Tài năng quá đi👏👏👍,opinion,"{""start"": 19, ""end"": 22, ""type"": ""OPINION"", ""text"": ""đẹp"", ""aspect"": ""DANCE"", ""sentiment"": ""POS""}",,False
+9659,693,Sân khấu đẹp. Nhảy đẹp hát hay rap chất. Tài năng quá đi👏👏👍,opinion,,"{""start"": 8, ""end"": 12, ""type"": ""OPINION"", ""text"": "" đẹp"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}",False
+9659,693,Sân khấu đẹp. Nhảy đẹp hát hay rap chất. Tài năng quá đi👏👏👍,opinion,,"{""start"": 19, ""end"": 23, ""type"": ""OPINION"", ""text"": ""đẹp "", ""aspect"": ""DANCE"", ""sentiment"": ""POS""}",False
+9637,671,Yêu nẹt con bé an,opinion,"{""start"": 0, ""end"": 3, ""type"": ""OPINION"", ""text"": ""Yêu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 3, ""type"": ""OPINION"", ""text"": ""Yêu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",opinion,"{""start"": 58, ""end"": 74, ""type"": ""OPINION"", ""text"": ""nụ cười vui tươi"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",,False
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",opinion,"{""start"": 76, ""end"": 89, ""type"": ""OPINION"", ""text"": ""hồn nhiên như"", ""aspect"": ""PERSONALITY"", ""sentiment"": ""POS""}",,False
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",opinion,,"{""start"": 55, ""end"": 74, ""type"": ""OPINION"", ""text"": ""nở nụ cười vui tươi"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",False
+9691,725,"Mong rằng tui vẫn còn có thể nhìn thấy trên môi của An nở nụ cười vui tươi, hồn nhiên như ở bài Ngân Nga này. CỐ LÊN AN NHÉ!",opinion,,"{""start"": 75, ""end"": 85, ""type"": ""OPINION"", ""text"": "" hồn nhiên"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",False
+9672,706,Bài mang chất hiphop quá là đỉnh luôn.Lâu lắm mới có bài nghe đỉnh như vậy với mình❤,opinion,"{""start"": 9, ""end"": 37, ""type"": ""OPINION"", ""text"": ""chất hiphop quá là đỉnh luôn"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 9, ""end"": 37, ""type"": ""OPINION"", ""text"": ""chất hiphop quá là đỉnh luôn"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9672,706,Bài mang chất hiphop quá là đỉnh luôn.Lâu lắm mới có bài nghe đỉnh như vậy với mình❤,opinion,"{""start"": 62, ""end"": 83, ""type"": ""OPINION"", ""text"": ""đỉnh như vậy với mình"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 62, ""end"": 83, ""type"": ""OPINION"", ""text"": ""đỉnh như vậy với mình"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,"{""start"": 9, ""end"": 15, ""type"": ""OPINION"", ""text"": ""vui vẻ"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 9, ""end"": 15, ""type"": ""OPINION"", ""text"": ""vui vẻ"", ""aspect"": null, ""sentiment"": null}",False
+9736,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,"{""start"": 19, ""end"": 27, ""type"": ""OPINION"", ""text"": ""tốt lành"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 19, ""end"": 27, ""type"": ""OPINION"", ""text"": ""tốt lành"", ""aspect"": null, ""sentiment"": null}",False
+9718,752,"Lullaby (Brahms): Bản nhạc ru kinh điển với giai điệu nhẹ nhàng, sâu lắng.",opinion,"{""start"": 30, ""end"": 39, ""type"": ""OPINION"", ""text"": ""kinh điển"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 30, ""end"": 39, ""type"": ""OPINION"", ""text"": ""kinh điển"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9718,752,"Lullaby (Brahms): Bản nhạc ru kinh điển với giai điệu nhẹ nhàng, sâu lắng.",opinion,"{""start"": 54, ""end"": 73, ""type"": ""OPINION"", ""text"": ""nhẹ nhàng, sâu lắng"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9718,752,"Lullaby (Brahms): Bản nhạc ru kinh điển với giai điệu nhẹ nhàng, sâu lắng.",opinion,,"{""start"": 54, ""end"": 74, ""type"": ""OPINION"", ""text"": ""nhẹ nhàng, sâu lắng."", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9682,716,Bé an ơi cùng nắm tay anh em rồi vượt qua cơn bão này cháu nhé rực rỡ hơn thành công hơn cu cháu negav của cô nhé ❤️,opinion,"{""start"": 63, ""end"": 88, ""type"": ""OPINION"", ""text"": ""rực rỡ hơn thành công hơn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 63, ""end"": 88, ""type"": ""OPINION"", ""text"": ""rực rỡ hơn thành công hơn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9627,661,Ngày nào cũng nghe. Nhạc thế giới mà vi.ew VN là đây.,opinion,"{""start"": 0, ""end"": 18, ""type"": ""OPINION"", ""text"": ""Ngày nào cũng nghe"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 18, ""type"": ""OPINION"", ""text"": ""Ngày nào cũng nghe"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9701,735,"Great song
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",opinion,,"{""start"": 0, ""end"": 6, ""type"": ""OPINION"", ""text"": ""Great "", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}",False
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",opinion,"{""start"": 60, ""end"": 74, ""type"": ""OPINION"", ""text"": ""keo lì như thế"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 60, ""end"": 74, ""type"": ""OPINION"", ""text"": ""keo lì như thế"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",opinion,"{""start"": 169, ""end"": 207, ""type"": ""OPINION"", ""text"": ""nghe hoài ko chán nên là cứ phải ở đây"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 169, ""end"": 207, ""type"": ""OPINION"", ""text"": ""nghe hoài ko chán nên là cứ phải ở đây"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",opinion,"{""start"": 89, ""end"": 143, ""type"": ""OPINION"", ""text"": ""bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx"", ""aspect"": ""GENERAL"", ""sentiment"": ""NEU""}",,False
+9679,713,"Đã 2 tháng tui ở đây với bé nga gòi, tui ko nghĩ tui có thể keo lì như thế do trc h nghe bài nào thấy hay thì cx nghe mấy lần r thôi ko nghe nx nhma còn bài này thì lại nghe hoài ko chán nên là cứ phải ở đây với bé nga mãi thôi",opinion,,"{""start"": 97, ""end"": 143, ""type"": ""OPINION"", ""text"": ""thấy hay thì cx nghe mấy lần r thôi ko nghe nx"", ""aspect"": ""GENERAL"", ""sentiment"": ""NEU""}",False
+9572,606,"Bài hay quá trời, Isaac cuốn",opinion,"{""start"": 4, ""end"": 16, ""type"": ""OPINION"", ""text"": ""hay quá trời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 4, ""end"": 16, ""type"": ""OPINION"", ""text"": ""hay quá trời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9572,606,"Bài hay quá trời, Isaac cuốn",opinion,"{""start"": 24, ""end"": 28, ""type"": ""OPINION"", ""text"": ""cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 24, ""end"": 28, ""type"": ""OPINION"", ""text"": ""cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9593,627,U40. Lần đầu tiên tui có idol. Cày view cho idol suốt 2 giờ. Để đây 10n nữa xem lại. Há há,opinion,"{""start"": 22, ""end"": 29, ""type"": ""OPINION"", ""text"": ""có idol"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 22, ""end"": 29, ""type"": ""OPINION"", ""text"": ""có idol"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9734,768,"thích bài ni nhất trong số các livestage, top 1 lòng tôi!!!!!",opinion,"{""start"": 0, ""end"": 5, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 5, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9734,768,"thích bài ni nhất trong số các livestage, top 1 lòng tôi!!!!!",opinion,"{""start"": 42, ""end"": 56, ""type"": ""OPINION"", ""text"": ""top 1 lòng tôi"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",,False
+9734,768,"thích bài ni nhất trong số các livestage, top 1 lòng tôi!!!!!",opinion,,"{""start"": 41, ""end"": 53, ""type"": ""OPINION"", ""text"": "" top 1 lòng "", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",False
+9591,625,Thíck cái cách anh Xái nựng mặt Gíp:)))),opinion,"{""start"": 0, ""end"": 14, ""type"": ""OPINION"", ""text"": ""Thíck cái cách"", ""aspect"": null, ""sentiment"": null}","{""start"": 0, ""end"": 14, ""type"": ""OPINION"", ""text"": ""Thíck cái cách"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9559,593,quả bóng rổ chất thế,opinion,"{""start"": 12, ""end"": 20, ""type"": ""OPINION"", ""text"": ""chất thế"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 12, ""end"": 20, ""type"": ""OPINION"", ""text"": ""chất thế"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9673,707,Anh hieuthuhai ngơ ngác khi hurrykng cho thêm tên của mình vào bài hát để ss vs wean le,opinion,"{""start"": 15, ""end"": 23, ""type"": ""OPINION"", ""text"": ""ngơ ngác"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEU""}","{""start"": 15, ""end"": 23, ""type"": ""OPINION"", ""text"": ""ngơ ngác"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEU""}",True
+9604,638,Hay nha,opinion,"{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Hay nha"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Hay nha"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9714,748,nghe đoạn la la la hơi giống no more dream á  (ykr ạ),opinion,"{""start"": 19, ""end"": 42, ""type"": ""OPINION"", ""text"": ""hơi giống no more dream"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEU""}","{""start"": 19, ""end"": 42, ""type"": ""OPINION"", ""text"": ""hơi giống no more dream"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEU""}",True
+9639,673,Coi bài này bao lần mà vẫn thấy cuốn 5/11/2024,opinion,"{""start"": 0, ""end"": 36, ""type"": ""OPINION"", ""text"": ""Coi bài này bao lần mà vẫn thấy cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 36, ""type"": ""OPINION"", ""text"": ""Coi bài này bao lần mà vẫn thấy cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9585,619,"Thích nhất câu 
+~ nếu ko có a thì hiếu sẽ trở thành thứ 2 ~",opinion,"{""start"": 0, ""end"": 10, ""type"": ""OPINION"", ""text"": ""Thích nhất"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 10, ""type"": ""OPINION"", ""text"": ""Thích nhất"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9622,656,Bài này mê hurrykng vaiz 💓💓💓🥲,opinion,"{""start"": 8, ""end"": 10, ""type"": ""OPINION"", ""text"": ""mê"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 10, ""type"": ""OPINION"", ""text"": ""mê"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9636,670,Đoạn anh gin tk làm tui mê quáaaaa,opinion,"{""start"": 24, ""end"": 34, ""type"": ""OPINION"", ""text"": ""mê quáaaaa"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 24, ""end"": 34, ""type"": ""OPINION"", ""text"": ""mê quáaaaa"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9621,655,negav dthw quá,opinion,"{""start"": 6, ""end"": 14, ""type"": ""OPINION"", ""text"": ""dthw quá"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 6, ""end"": 14, ""type"": ""OPINION"", ""text"": ""dthw quá"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9660,694,an xinh iu qá i,opinion,"{""start"": 3, ""end"": 15, ""type"": ""OPINION"", ""text"": ""xinh iu qá i"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 3, ""end"": 15, ""type"": ""OPINION"", ""text"": ""xinh iu qá i"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9628,662,Nghe nhìn Isaac biểu diễn không thể ngờ anh vừa mới truyền nước biển do ngo độc thực phẩm,opinion,"{""start"": 26, ""end"": 89, ""type"": ""OPINION"", ""text"": ""không thể ngờ anh vừa mới truyền nước biển do ngo độc thực phẩm"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}","{""start"": 26, ""end"": 89, ""type"": ""OPINION"", ""text"": ""không thể ngờ anh vừa mới truyền nước biển do ngo độc thực phẩm"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}",True
+9728,762,Anh Isaac quá tuyệt vời,opinion,"{""start"": 10, ""end"": 23, ""type"": ""OPINION"", ""text"": ""quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 10, ""end"": 23, ""type"": ""OPINION"", ""text"": ""quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9646,680,Mn nghe đan xen một vài bài của Negav để stream đc hiệu quả hơn nhé Nghe mấy nài cũ của anh cũng hay lắm,opinion,"{""start"": 48, ""end"": 63, ""type"": ""OPINION"", ""text"": ""đc hiệu quả hơn"", ""aspect"": ""POPULARITY"", ""sentiment"": ""POS""}","{""start"": 48, ""end"": 63, ""type"": ""OPINION"", ""text"": ""đc hiệu quả hơn"", ""aspect"": ""POPULARITY"", ""sentiment"": ""POS""}",True
+9646,680,Mn nghe đan xen một vài bài của Negav để stream đc hiệu quả hơn nhé Nghe mấy nài cũ của anh cũng hay lắm,opinion,"{""start"": 97, ""end"": 104, ""type"": ""OPINION"", ""text"": ""hay lắm"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 97, ""end"": 104, ""type"": ""OPINION"", ""text"": ""hay lắm"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9608,642,nghe quài không chánnnnn,opinion,"{""start"": 0, ""end"": 24, ""type"": ""OPINION"", ""text"": ""nghe quài không chánnnnn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 24, ""type"": ""OPINION"", ""text"": ""nghe quài không chánnnnn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,"{""start"": 24, ""end"": 30, ""type"": ""OPINION"", ""text"": ""vui vẻ"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9733,767,"Một ngày thứ 2 đầu tuần vui vẻ nha mn
+Ngân Nga Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,,"{""start"": 24, ""end"": 31, ""type"": ""OPINION"", ""text"": ""vui vẻ "", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9619,653,top1 lòng t,opinion,"{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""top1 lòng t"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""top1 lòng t"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9558,592,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,opinion,"{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Nhớ quá"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Nhớ quá"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9558,592,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,opinion,"{""start"": 205, ""end"": 242, ""type"": ""OPINION"", ""text"": ""rất tuyệt vời rất giỏi rất kiên cường"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 205, ""end"": 242, ""type"": ""OPINION"", ""text"": ""rất tuyệt vời rất giỏi rất kiên cường"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9558,592,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,opinion,"{""start"": 264, ""end"": 277, ""type"": ""OPINION"", ""text"": ""quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 264, ""end"": 277, ""type"": ""OPINION"", ""text"": ""quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9558,592,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,opinion,"{""start"": 351, ""end"": 372, ""type"": ""OPINION"", ""text"": ""mỉm cười như ngày đầu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 351, ""end"": 372, ""type"": ""OPINION"", ""text"": ""mỉm cười như ngày đầu"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9725,759,"màu nhạc bài này rất lạ, cực thích",opinion,"{""start"": 17, ""end"": 23, ""type"": ""OPINION"", ""text"": ""rất lạ"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEU""}","{""start"": 17, ""end"": 23, ""type"": ""OPINION"", ""text"": ""rất lạ"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEU""}",True
+9725,759,"màu nhạc bài này rất lạ, cực thích",opinion,"{""start"": 25, ""end"": 34, ""type"": ""OPINION"", ""text"": ""cực thích"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 25, ""end"": 34, ""type"": ""OPINION"", ""text"": ""cực thích"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9687,721,"Thứ bảy tươi vui
+Ngân Nga hát ca
+Cố lên nhé",opinion,"{""start"": 8, ""end"": 16, ""type"": ""OPINION"", ""text"": ""tươi vui"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 16, ""type"": ""OPINION"", ""text"": ""tươi vui"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9677,711,Nghe đã quá ❤,opinion,"{""start"": 5, ""end"": 11, ""type"": ""OPINION"", ""text"": ""đã quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9677,711,Nghe đã quá ❤,opinion,,"{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""Nghe đã quá"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",False
+9624,658,bài này hay,opinion,"{""start"": 8, ""end"": 11, ""type"": ""OPINION"", ""text"": ""hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 11, ""type"": ""OPINION"", ""text"": ""hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9557,591,Nghe bài này buổi sáng mood lên vùn vụt... đã đã,opinion,"{""start"": 23, ""end"": 39, ""type"": ""OPINION"", ""text"": ""mood lên vùn vụt"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 23, ""end"": 39, ""type"": ""OPINION"", ""text"": ""mood lên vùn vụt"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9557,591,Nghe bài này buổi sáng mood lên vùn vụt... đã đã,opinion,"{""start"": 43, ""end"": 48, ""type"": ""OPINION"", ""text"": ""đã đã"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 43, ""end"": 48, ""type"": ""OPINION"", ""text"": ""đã đã"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9590,624,4/2025 nghe lại vẫn cuốn,opinion,"{""start"": 16, ""end"": 24, ""type"": ""OPINION"", ""text"": ""vẫn cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 16, ""end"": 24, ""type"": ""OPINION"", ""text"": ""vẫn cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",opinion,"{""start"": 50, ""end"": 63, ""type"": ""OPINION"", ""text"": ""rất tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 50, ""end"": 63, ""type"": ""OPINION"", ""text"": ""rất tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",opinion,"{""start"": 74, ""end"": 81, ""type"": ""OPINION"", ""text"": ""quá hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9730,764,"Vũ Thảo My, Isaac, Gin Tuấn Kiệt, Negav, HURRYKNG rất tuyệt vời, Ngân Nga quá hay",opinion,,"{""start"": 73, ""end"": 81, ""type"": ""OPINION"", ""text"": "" quá hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9582,616,vẫn cuốn,opinion,"{""start"": 0, ""end"": 8, ""type"": ""OPINION"", ""text"": ""vẫn cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 8, ""type"": ""OPINION"", ""text"": ""vẫn cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9695,729,Bài này hay quá! 🎉🎉🎉,opinion,"{""start"": 8, ""end"": 15, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9695,729,Bài này hay quá! 🎉🎉🎉,opinion,,"{""start"": 8, ""end"": 17, ""type"": ""OPINION"", ""text"": ""hay quá! "", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9648,682,"VẪN HAY NHƯ NGÀY ĐẦU,
+MÌNH NGÂN NGA NGÂN NGA",opinion,"{""start"": 0, ""end"": 20, ""type"": ""OPINION"", ""text"": ""VẪN HAY NHƯ NGÀY ĐẦU"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 20, ""type"": ""OPINION"", ""text"": ""VẪN HAY NHƯ NGÀY ĐẦU"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9704,738,"Hold Up kể tên cho em lấy làm tin
+Negav legit thêm anh Xái và Gin",opinion,"{""start"": 41, ""end"": 46, ""type"": ""OPINION"", ""text"": ""legit"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 41, ""end"": 46, ""type"": ""OPINION"", ""text"": ""legit"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9586,620,bài này hay vỡi á,opinion,"{""start"": 8, ""end"": 17, ""type"": ""OPINION"", ""text"": ""hay vỡi á"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9586,620,bài này hay vỡi á,opinion,,"{""start"": 8, ""end"": 15, ""type"": ""OPINION"", ""text"": ""hay vỡi"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,"{""start"": 8, ""end"": 14, ""type"": ""OPINION"", ""text"": ""vui vẻ"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,"{""start"": 18, ""end"": 26, ""type"": ""OPINION"", ""text"": ""tốt lành"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,,"{""start"": 8, ""end"": 15, ""type"": ""OPINION"", ""text"": ""vui vẻ "", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9741,775,"Thứ sáu vui vẻ và tốt lành nhé mọi người
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,,"{""start"": 17, ""end"": 26, ""type"": ""OPINION"", ""text"": "" tốt lành"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9698,732,"Anh Xái cũng có nhiều bài hay mà mn đừng nói ảnh mờ nhạt nheeee, bài này nghe lại hay vãiiiiiiiii",opinion,"{""start"": 82, ""end"": 97, ""type"": ""OPINION"", ""text"": ""hay vãiiiiiiiii"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 82, ""end"": 97, ""type"": ""OPINION"", ""text"": ""hay vãiiiiiiiii"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9698,732,"Anh Xái cũng có nhiều bài hay mà mn đừng nói ảnh mờ nhạt nheeee, bài này nghe lại hay vãiiiiiiiii",opinion,"{""start"": 13, ""end"": 29, ""type"": ""OPINION"", ""text"": ""có nhiều bài hay"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9698,732,"Anh Xái cũng có nhiều bài hay mà mn đừng nói ảnh mờ nhạt nheeee, bài này nghe lại hay vãiiiiiiiii",opinion,"{""start"": 36, ""end"": 56, ""type"": ""OPINION"", ""text"": ""đừng nói ảnh mờ nhạt"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""NEG""}",,False
+9698,732,"Anh Xái cũng có nhiều bài hay mà mn đừng nói ảnh mờ nhạt nheeee, bài này nghe lại hay vãiiiiiiiii",opinion,,"{""start"": 13, ""end"": 32, ""type"": ""OPINION"", ""text"": ""có nhiều bài hay mà"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9698,732,"Anh Xái cũng có nhiều bài hay mà mn đừng nói ảnh mờ nhạt nheeee, bài này nghe lại hay vãiiiiiiiii",opinion,,"{""start"": 49, ""end"": 63, ""type"": ""OPINION"", ""text"": ""mờ nhạt nheeee"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""NEG""}",False
+9665,699,bài này hay quá trời luôn mà ko hit nhỉ,opinion,"{""start"": 29, ""end"": 39, ""type"": ""OPINION"", ""text"": ""ko hit nhỉ"", ""aspect"": ""POPULARITY"", ""sentiment"": ""NEG""}","{""start"": 29, ""end"": 39, ""type"": ""OPINION"", ""text"": ""ko hit nhỉ"", ""aspect"": ""POPULARITY"", ""sentiment"": ""NEG""}",True
+9665,699,bài này hay quá trời luôn mà ko hit nhỉ,opinion,"{""start"": 8, ""end"": 25, ""type"": ""OPINION"", ""text"": ""hay quá trời luôn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9665,699,bài này hay quá trời luôn mà ko hit nhỉ,opinion,,"{""start"": 7, ""end"": 20, ""type"": ""OPINION"", ""text"": "" hay quá trời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9551,585,hay vaio,opinion,"{""start"": 0, ""end"": 8, ""type"": ""OPINION"", ""text"": ""hay vaio"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 8, ""type"": ""OPINION"", ""text"": ""hay vaio"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9615,649,Yêu thương cả tem yêu thương yêu thương,opinion,"{""start"": 18, ""end"": 39, ""type"": ""OPINION"", ""text"": ""yêu thương yêu thương"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 18, ""end"": 39, ""type"": ""OPINION"", ""text"": ""yêu thương yêu thương"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9615,649,Yêu thương cả tem yêu thương yêu thương,opinion,"{""start"": 0, ""end"": 10, ""type"": ""OPINION"", ""text"": ""Yêu thương"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",,False
+9615,649,Yêu thương cả tem yêu thương yêu thương,opinion,,"{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""Yêu thương "", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",False
+9611,645,Negav yêu thương yêu thương,opinion,"{""start"": 6, ""end"": 27, ""type"": ""OPINION"", ""text"": ""yêu thương yêu thương"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 6, ""end"": 27, ""type"": ""OPINION"", ""text"": ""yêu thương yêu thương"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9607,641,Giờ Ngân Nga vẫn là chấp niệm lớn nhất của tui trong ATSH luôn ý.,opinion,"{""start"": 20, ""end"": 38, ""type"": ""OPINION"", ""text"": ""chấp niệm lớn nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 20, ""end"": 38, ""type"": ""OPINION"", ""text"": ""chấp niệm lớn nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,"{""start"": 50, ""end"": 57, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 50, ""end"": 57, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,"{""start"": 146, ""end"": 158, ""type"": ""OPINION"", ""text"": ""quá sôi động"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 146, ""end"": 158, ""type"": ""OPINION"", ""text"": ""quá sôi động"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,"{""start"": 206, ""end"": 223, ""type"": ""OPINION"", ""text"": ""thật sự k hợp lắm"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEG""}","{""start"": 206, ""end"": 223, ""type"": ""OPINION"", ""text"": ""thật sự k hợp lắm"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEG""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,"{""start"": 279, ""end"": 297, ""type"": ""OPINION"", ""text"": ""tụt mood khá nhiều"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEG""}","{""start"": 279, ""end"": 297, ""type"": ""OPINION"", ""text"": ""tụt mood khá nhiều"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEG""}",True
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,"{""start"": 59, ""end"": 81, ""type"": ""OPINION"", ""text"": ""Tất cả mọi thứ đều hay"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,"{""start"": 160, ""end"": 184, ""type"": ""OPINION"", ""text"": ""Nếu có tiếc thì chỉ tiếc"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEG""}",,False
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,"{""start"": 238, ""end"": 245, ""type"": ""OPINION"", ""text"": ""rất hợp"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,,"{""start"": 58, ""end"": 81, ""type"": ""OPINION"", ""text"": "" Tất cả mọi thứ đều hay"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,,"{""start"": 110, ""end"": 117, ""type"": ""OPINION"", ""text"": ""bắt tai"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",False
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,,"{""start"": 242, ""end"": 245, ""type"": ""OPINION"", ""text"": ""hợp"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9577,611,"t k phải fan ctrinh nhưng lâu lâu vẫn nghe lại vì hay quá. Tất cả mọi thứ đều hay từ concept bắt mắt tới nhạc bắt tai, con beat old school đc làm quá sôi động. Nếu có tiếc thì chỉ tiếc đoạn của negav, nghe thật sự k hợp lắm, đoạn hrk thì rất hợp nhưng đoạn rap đầu của negav làm tụt mood khá nhiều",opinion,,"{""start"": 160, ""end"": 185, ""type"": ""OPINION"", ""text"": ""Nếu có tiếc thì chỉ tiếc "", ""aspect"": ""CONTENT"", ""sentiment"": ""NEG""}",False
+9653,687,thích cái cách mấy ổng khịa 26 anh trai kia,opinion,"{""start"": 0, ""end"": 5, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 5, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9683,717,"Sao mà tui mê outfit của gíp trong bài này quá à, nó cứ tròn tròn mập mập, nhìn y như cục bột biết chạy z á, cưng sao cho hết đây ko bt",opinion,"{""start"": 11, ""end"": 13, ""type"": ""OPINION"", ""text"": ""mê"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 11, ""end"": 13, ""type"": ""OPINION"", ""text"": ""mê"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9683,717,"Sao mà tui mê outfit của gíp trong bài này quá à, nó cứ tròn tròn mập mập, nhìn y như cục bột biết chạy z á, cưng sao cho hết đây ko bt",opinion,"{""start"": 53, ""end"": 73, ""type"": ""OPINION"", ""text"": ""cứ tròn tròn mập mập"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEU""}","{""start"": 53, ""end"": 73, ""type"": ""OPINION"", ""text"": ""cứ tròn tròn mập mập"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEU""}",True
+9683,717,"Sao mà tui mê outfit của gíp trong bài này quá à, nó cứ tròn tròn mập mập, nhìn y như cục bột biết chạy z á, cưng sao cho hết đây ko bt",opinion,"{""start"": 80, ""end"": 107, ""type"": ""OPINION"", ""text"": ""y như cục bột biết chạy z á"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEU""}","{""start"": 80, ""end"": 107, ""type"": ""OPINION"", ""text"": ""y như cục bột biết chạy z á"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEU""}",True
+9683,717,"Sao mà tui mê outfit của gíp trong bài này quá à, nó cứ tròn tròn mập mập, nhìn y như cục bột biết chạy z á, cưng sao cho hết đây ko bt",opinion,"{""start"": 109, ""end"": 135, ""type"": ""OPINION"", ""text"": ""cưng sao cho hết đây ko bt"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 109, ""end"": 135, ""type"": ""OPINION"", ""text"": ""cưng sao cho hết đây ko bt"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9635,669,Tsaooo 1 bài nhạc vừa hay vừa vui vẻ tràn đầy sức sống như này lại ít người biết đếnnnnn whyyyy,opinion,"{""start"": 18, ""end"": 62, ""type"": ""OPINION"", ""text"": ""vừa hay vừa vui vẻ tràn đầy sức sống như này"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9635,669,Tsaooo 1 bài nhạc vừa hay vừa vui vẻ tràn đầy sức sống như này lại ít người biết đếnnnnn whyyyy,opinion,"{""start"": 67, ""end"": 88, ""type"": ""OPINION"", ""text"": ""ít người biết đếnnnnn"", ""aspect"": ""POPULARITY"", ""sentiment"": ""NEG""}",,False
+9635,669,Tsaooo 1 bài nhạc vừa hay vừa vui vẻ tràn đầy sức sống như này lại ít người biết đếnnnnn whyyyy,opinion,,"{""start"": 18, ""end"": 95, ""type"": ""OPINION"", ""text"": ""vừa hay vừa vui vẻ tràn đầy sức sống như này lại ít người biết đếnnnnn whyyyy"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9742,776,Thích đoạn beat cuối bài nhất. Làm nhớ các bài của MJ,opinion,"{""start"": 0, ""end"": 5, ""type"": ""OPINION"", ""text"": ""Thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 5, ""type"": ""OPINION"", ""text"": ""Thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9576,610,bài này cuống hay vãiiiii,opinion,"{""start"": 8, ""end"": 25, ""type"": ""OPINION"", ""text"": ""cuống hay vãiiiii"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 25, ""type"": ""OPINION"", ""text"": ""cuống hay vãiiiii"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9680,714,Lạy trời phật cho bé an negav vượt qua cơn bão này rồi rực rỡ hơn hạnh phúc trở lại với cháu bé an ơi ❤,opinion,"{""start"": 55, ""end"": 65, ""type"": ""OPINION"", ""text"": ""rực rỡ hơn"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",,False
+9680,714,Lạy trời phật cho bé an negav vượt qua cơn bão này rồi rực rỡ hơn hạnh phúc trở lại với cháu bé an ơi ❤,opinion,"{""start"": 66, ""end"": 83, ""type"": ""OPINION"", ""text"": ""hạnh phúc trở lại"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",,False
+9680,714,Lạy trời phật cho bé an negav vượt qua cơn bão này rồi rực rỡ hơn hạnh phúc trở lại với cháu bé an ơi ❤,opinion,,"{""start"": 55, ""end"": 83, ""type"": ""OPINION"", ""text"": ""rực rỡ hơn hạnh phúc trở lại"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",False
+9567,601,Chắc hai người thích nhau nhưng không làm rõ haha,opinion,"{""start"": 15, ""end"": 49, ""type"": ""OPINION"", ""text"": ""thích nhau nhưng không làm rõ haha"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEU""}","{""start"": 15, ""end"": 49, ""type"": ""OPINION"", ""text"": ""thích nhau nhưng không làm rõ haha"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEU""}",True
+9601,635,"Theo đánh giá thật của mình thì bài này ko hay bằng các bài trước đó, mấy bài trước có cùng giai điệu, ý là các đoạn trong mỗi bài cùng giai điệu nên khá dễ học thuộc, còn cái bài này ko cùng giai điệu nên khó học thuộc ý",opinion,"{""start"": 150, ""end"": 166, ""type"": ""OPINION"", ""text"": ""khá dễ học thuộc"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 150, ""end"": 166, ""type"": ""OPINION"", ""text"": ""khá dễ học thuộc"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9601,635,"Theo đánh giá thật của mình thì bài này ko hay bằng các bài trước đó, mấy bài trước có cùng giai điệu, ý là các đoạn trong mỗi bài cùng giai điệu nên khá dễ học thuộc, còn cái bài này ko cùng giai điệu nên khó học thuộc ý",opinion,"{""start"": 206, ""end"": 221, ""type"": ""OPINION"", ""text"": ""khó học thuộc ý"", ""aspect"": ""CONTENT"", ""sentiment"": ""NEG""}","{""start"": 206, ""end"": 221, ""type"": ""OPINION"", ""text"": ""khó học thuộc ý"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9601,635,"Theo đánh giá thật của mình thì bài này ko hay bằng các bài trước đó, mấy bài trước có cùng giai điệu, ý là các đoạn trong mỗi bài cùng giai điệu nên khá dễ học thuộc, còn cái bài này ko cùng giai điệu nên khó học thuộc ý",opinion,"{""start"": 40, ""end"": 51, ""type"": ""OPINION"", ""text"": ""ko hay bằng"", ""aspect"": ""GENERAL"", ""sentiment"": ""NEG""}",,False
+9601,635,"Theo đánh giá thật của mình thì bài này ko hay bằng các bài trước đó, mấy bài trước có cùng giai điệu, ý là các đoạn trong mỗi bài cùng giai điệu nên khá dễ học thuộc, còn cái bài này ko cùng giai điệu nên khó học thuộc ý",opinion,,"{""start"": 39, ""end"": 51, ""type"": ""OPINION"", ""text"": "" ko hay bằng"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9556,590,hay phết không đùa đc,opinion,"{""start"": 0, ""end"": 21, ""type"": ""OPINION"", ""text"": ""hay phết không đùa đc"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 21, ""type"": ""OPINION"", ""text"": ""hay phết không đùa đc"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9675,709,ver HURRYKNG rap hay vãi chè omggggg 😱😱😱😱,opinion,"{""start"": 17, ""end"": 36, ""type"": ""OPINION"", ""text"": ""hay vãi chè omggggg"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",,False
+9675,709,ver HURRYKNG rap hay vãi chè omggggg 😱😱😱😱,opinion,,"{""start"": 17, ""end"": 37, ""type"": ""OPINION"", ""text"": ""hay vãi chè omggggg "", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",False
+9610,644,Ngân nga ngân nga quá tuyệt vời negav ơi,opinion,"{""start"": 18, ""end"": 31, ""type"": ""OPINION"", ""text"": ""quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 18, ""end"": 31, ""type"": ""OPINION"", ""text"": ""quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9723,757,Hay mà không hit 😢,opinion,"{""start"": 7, ""end"": 16, ""type"": ""OPINION"", ""text"": ""không hit"", ""aspect"": ""POPULARITY"", ""sentiment"": ""NEG""}","{""start"": 7, ""end"": 16, ""type"": ""OPINION"", ""text"": ""không hit"", ""aspect"": ""POPULARITY"", ""sentiment"": ""NEG""}",True
+9723,757,Hay mà không hit 😢,opinion,"{""start"": 0, ""end"": 3, ""type"": ""OPINION"", ""text"": ""Hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9723,757,Hay mà không hit 😢,opinion,,"{""start"": 0, ""end"": 4, ""type"": ""OPINION"", ""text"": ""Hay "", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9667,701,Eo my hơi mặp,opinion,"{""start"": 6, ""end"": 13, ""type"": ""OPINION"", ""text"": ""hơi mặp"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEU""}","{""start"": 6, ""end"": 13, ""type"": ""OPINION"", ""text"": ""hơi mặp"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEU""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",opinion,"{""start"": 8, ""end"": 22, ""type"": ""OPINION"", ""text"": ""yêu thích nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 22, ""type"": ""OPINION"", ""text"": ""yêu thích nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",opinion,"{""start"": 94, ""end"": 108, ""type"": ""OPINION"", ""text"": ""tiếc nuối nhất"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEG""}","{""start"": 94, ""end"": 108, ""type"": ""OPINION"", ""text"": ""tiếc nuối nhất"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEG""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",opinion,"{""start"": 235, ""end"": 240, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 235, ""end"": 240, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",opinion,"{""start"": 69, ""end"": 87, ""type"": ""OPINION"", ""text"": ""thích lắm lắm luôn"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",,False
+9546,580,"Bài hát yêu thích nhất mùa 1 và cũng là nói chung vũ trụ sayhi luôn, thích lắm lắm luôn. Điều tiếc nuối nhất là đi được cc D3 nhưng không thể đi được D4 để nghe Ngân nga trực tiếp trên sân khấu cc. Ưóc gì tổ chức D10 và diễn Ngân nga, thích Negav của NN lắm",opinion,,"{""start"": 69, ""end"": 82, ""type"": ""OPINION"", ""text"": ""thích lắm lắm"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",False
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",opinion,"{""start"": 58, ""end"": 63, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}","{""start"": 58, ""end"": 63, ""type"": ""OPINION"", ""text"": ""thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",True
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",opinion,"{""start"": 19, ""end"": 27, ""type"": ""OPINION"", ""text"": ""hay nhất"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",,False
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",opinion,"{""start"": 78, ""end"": 87, ""type"": ""OPINION"", ""text"": ""rất thích"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",,False
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",opinion,,"{""start"": 15, ""end"": 26, ""type"": ""OPINION"", ""text"": ""hát hay nhấ"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",False
+9616,650,"Chị Vũ Thảo My hát hay nhất trong bài ngân nga và em cũng thích anh 
+Isaac em rất thích anh trai say hi.",opinion,,"{""start"": 78, ""end"": 88, ""type"": ""OPINION"", ""text"": ""rất thích "", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",False
+9565,599,Từ ĐA NGHI ở ATSH mùa 2 quay lại đây vì Negav... tự nhiên gợi nhớ đến stage này quá huhu,opinion,"{""start"": 49, ""end"": 65, ""type"": ""OPINION"", ""text"": ""tự nhiên gợi nhớ"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}","{""start"": 49, ""end"": 65, ""type"": ""OPINION"", ""text"": ""tự nhiên gợi nhớ"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}",True
+9598,632,Tẹt vời,opinion,"{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Tẹt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""Tẹt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9652,686,bài này underrated quó,opinion,"{""start"": 8, ""end"": 22, ""type"": ""OPINION"", ""text"": ""underrated quó"", ""aspect"": ""POPULARITY"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 22, ""type"": ""OPINION"", ""text"": ""underrated quó"", ""aspect"": ""POPULARITY"", ""sentiment"": ""POS""}",True
+9550,584,"Sân khấu coi 80 lần vẫn rợn da gà, quá chấn động",opinion,"{""start"": 24, ""end"": 33, ""type"": ""OPINION"", ""text"": ""rợn da gà"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}","{""start"": 24, ""end"": 33, ""type"": ""OPINION"", ""text"": ""rợn da gà"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}",True
+9550,584,"Sân khấu coi 80 lần vẫn rợn da gà, quá chấn động",opinion,"{""start"": 35, ""end"": 48, ""type"": ""OPINION"", ""text"": ""quá chấn động"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}","{""start"": 35, ""end"": 48, ""type"": ""OPINION"", ""text"": ""quá chấn động"", ""aspect"": ""PRODUCTION"", ""sentiment"": ""POS""}",True
+9712,746,Thấy bài này hay cực luôn á hay nhất khúc rap của 2 mà sao thấy nhiều người toxic quá à😢,opinion,"{""start"": 76, ""end"": 87, ""type"": ""OPINION"", ""text"": ""toxic quá à"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEG""}","{""start"": 76, ""end"": 87, ""type"": ""OPINION"", ""text"": ""toxic quá à"", ""aspect"": ""INTERACTION"", ""sentiment"": ""NEG""}",True
+9712,746,Thấy bài này hay cực luôn á hay nhất khúc rap của 2 mà sao thấy nhiều người toxic quá à😢,opinion,"{""start"": 13, ""end"": 27, ""type"": ""OPINION"", ""text"": ""hay cực luôn á"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9712,746,Thấy bài này hay cực luôn á hay nhất khúc rap của 2 mà sao thấy nhiều người toxic quá à😢,opinion,"{""start"": 28, ""end"": 36, ""type"": ""OPINION"", ""text"": ""hay nhất"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9712,746,Thấy bài này hay cực luôn á hay nhất khúc rap của 2 mà sao thấy nhiều người toxic quá à😢,opinion,,"{""start"": 13, ""end"": 36, ""type"": ""OPINION"", ""text"": ""hay cực luôn á hay nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9564,598,hay quá tôi bị ngiền bài này hihi,opinion,"{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 7, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9564,598,hay quá tôi bị ngiền bài này hihi,opinion,"{""start"": 12, ""end"": 20, ""type"": ""OPINION"", ""text"": ""bị ngiền"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9564,598,hay quá tôi bị ngiền bài này hihi,opinion,,"{""start"": 15, ""end"": 28, ""type"": ""OPINION"", ""text"": ""ngiền bài này"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9713,747,"Ngân nga check
+2.814.420
+Quá tuyệt vời, bé nga nhà tui quá hay lunnnnn",opinion,"{""start"": 25, ""end"": 38, ""type"": ""OPINION"", ""text"": ""Quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 25, ""end"": 38, ""type"": ""OPINION"", ""text"": ""Quá tuyệt vời"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9713,747,"Ngân nga check
+2.814.420
+Quá tuyệt vời, bé nga nhà tui quá hay lunnnnn",opinion,"{""start"": 55, ""end"": 70, ""type"": ""OPINION"", ""text"": ""quá hay lunnnnn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9713,747,"Ngân nga check
+2.814.420
+Quá tuyệt vời, bé nga nhà tui quá hay lunnnnn",opinion,,"{""start"": 54, ""end"": 70, ""type"": ""OPINION"", ""text"": "" quá hay lunnnnn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9595,629,Hurrykhang sáng chóiiii,opinion,"{""start"": 11, ""end"": 23, ""type"": ""OPINION"", ""text"": ""sáng chóiiii"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}","{""start"": 11, ""end"": 23, ""type"": ""OPINION"", ""text"": ""sáng chóiiii"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",True
+9722,756,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",opinion,"{""start"": 11, ""end"": 26, ""type"": ""OPINION"", ""text"": ""vui vẻ tốt lành"", ""aspect"": ""GENERAL"", ""sentiment"": null}",,False
+9574,608,Thích nhất đoạn chị My hôn anh Xái,opinion,"{""start"": 0, ""end"": 10, ""type"": ""OPINION"", ""text"": ""Thích nhất"", ""aspect"": null, ""sentiment"": null}","{""start"": 0, ""end"": 10, ""type"": ""OPINION"", ""text"": ""Thích nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9685,719,Giọng anh Xái ngọt quá zị,opinion,"{""start"": 14, ""end"": 25, ""type"": ""OPINION"", ""text"": ""ngọt quá zị"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 14, ""end"": 25, ""type"": ""OPINION"", ""text"": ""ngọt quá zị"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9600,634,giọng của cái bạn gái kia với hurykang hợp với cái bài này cực  kì thề luôn ấy nó mang hơi thở của usuk. mình chỉ ước bỏ hết để lại 2 con người này thể hiện bài thôi,opinion,"{""start"": 39, ""end"": 42, ""type"": ""OPINION"", ""text"": ""hợp"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 39, ""end"": 42, ""type"": ""OPINION"", ""text"": ""hợp"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9600,634,giọng của cái bạn gái kia với hurykang hợp với cái bài này cực  kì thề luôn ấy nó mang hơi thở của usuk. mình chỉ ước bỏ hết để lại 2 con người này thể hiện bài thôi,opinion,"{""start"": 67, ""end"": 103, ""type"": ""OPINION"", ""text"": ""thề luôn ấy nó mang hơi thở của usuk"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",,False
+9600,634,giọng của cái bạn gái kia với hurykang hợp với cái bài này cực  kì thề luôn ấy nó mang hơi thở của usuk. mình chỉ ước bỏ hết để lại 2 con người này thể hiện bài thôi,opinion,,"{""start"": 59, ""end"": 104, ""type"": ""OPINION"", ""text"": ""cực  kì thề luôn ấy nó mang hơi thở của usuk."", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",False
+9711,745,"Ngân nga hay quá 
+Negav tuyệt v",opinion,"{""start"": 9, ""end"": 16, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 9, ""end"": 16, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9711,745,"Ngân nga hay quá 
+Negav tuyệt v",opinion,"{""start"": 24, ""end"": 31, ""type"": ""OPINION"", ""text"": ""tuyệt v"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 24, ""end"": 31, ""type"": ""OPINION"", ""text"": ""tuyệt v"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9578,612,"Bài ta nói nó slay, nó hay, nó ma mị, cuốn từ qua tới giờ vẫn thấy hay",opinion,"{""start"": 23, ""end"": 26, ""type"": ""OPINION"", ""text"": ""hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 23, ""end"": 26, ""type"": ""OPINION"", ""text"": ""hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9578,612,"Bài ta nói nó slay, nó hay, nó ma mị, cuốn từ qua tới giờ vẫn thấy hay",opinion,"{""start"": 31, ""end"": 36, ""type"": ""OPINION"", ""text"": ""ma mị"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 31, ""end"": 36, ""type"": ""OPINION"", ""text"": ""ma mị"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9578,612,"Bài ta nói nó slay, nó hay, nó ma mị, cuốn từ qua tới giờ vẫn thấy hay",opinion,"{""start"": 38, ""end"": 70, ""type"": ""OPINION"", ""text"": ""cuốn từ qua tới giờ vẫn thấy hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 38, ""end"": 70, ""type"": ""OPINION"", ""text"": ""cuốn từ qua tới giờ vẫn thấy hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9578,612,"Bài ta nói nó slay, nó hay, nó ma mị, cuốn từ qua tới giờ vẫn thấy hay",opinion,"{""start"": 11, ""end"": 18, ""type"": ""OPINION"", ""text"": ""nó slay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9578,612,"Bài ta nói nó slay, nó hay, nó ma mị, cuốn từ qua tới giờ vẫn thấy hay",opinion,,"{""start"": 14, ""end"": 18, ""type"": ""OPINION"", ""text"": ""slay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9603,637,Hay điennnn,opinion,"{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""Hay điennnn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 11, ""type"": ""OPINION"", ""text"": ""Hay điennnn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9555,589,"Đối với mình, đây là 1 trong những bài hát hay nhất ATSH mùa 1. Và đây cũng là tiết mục perforance mình thích nhất.",opinion,"{""start"": 43, ""end"": 51, ""type"": ""OPINION"", ""text"": ""hay nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 43, ""end"": 51, ""type"": ""OPINION"", ""text"": ""hay nhất"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9555,589,"Đối với mình, đây là 1 trong những bài hát hay nhất ATSH mùa 1. Và đây cũng là tiết mục perforance mình thích nhất.",opinion,"{""start"": 104, ""end"": 114, ""type"": ""OPINION"", ""text"": ""thích nhất"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}","{""start"": 104, ""end"": 114, ""type"": ""OPINION"", ""text"": ""thích nhất"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}",True
+9571,605,"Bài underrated nhất ATSH. Đoạn nào cũng hay, cũng bắt tai luôn. Giờ vẫn cày hằng ngày",opinion,"{""start"": 4, ""end"": 19, ""type"": ""OPINION"", ""text"": ""underrated nhất"", ""aspect"": ""POPULARITY"", ""sentiment"": ""POS""}","{""start"": 4, ""end"": 19, ""type"": ""OPINION"", ""text"": ""underrated nhất"", ""aspect"": ""POPULARITY"", ""sentiment"": ""POS""}",True
+9571,605,"Bài underrated nhất ATSH. Đoạn nào cũng hay, cũng bắt tai luôn. Giờ vẫn cày hằng ngày",opinion,"{""start"": 26, ""end"": 62, ""type"": ""OPINION"", ""text"": ""Đoạn nào cũng hay, cũng bắt tai luôn"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 26, ""end"": 62, ""type"": ""OPINION"", ""text"": ""Đoạn nào cũng hay, cũng bắt tai luôn"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9602,636,Sao mỗi lần t nghe bài này nhìn măt con Thảo My mà t lại ghét,opinion,"{""start"": 57, ""end"": 61, ""type"": ""OPINION"", ""text"": ""ghét"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEG""}",,False
+9602,636,Sao mỗi lần t nghe bài này nhìn măt con Thảo My mà t lại ghét,opinion,,"{""start"": 56, ""end"": 61, ""type"": ""OPINION"", ""text"": "" ghét"", ""aspect"": ""VISUAL"", ""sentiment"": ""NEG""}",False
+9560,594,Quán quân cái look này nó cưng gì đâu á,opinion,"{""start"": 23, ""end"": 39, ""type"": ""OPINION"", ""text"": ""nó cưng gì đâu á"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",,False
+9560,594,Quán quân cái look này nó cưng gì đâu á,opinion,,"{""start"": 26, ""end"": 39, ""type"": ""OPINION"", ""text"": ""cưng gì đâu á"", ""aspect"": ""VISUAL"", ""sentiment"": ""POS""}",False
+9632,666,"Giọng bé Gíp ngọt u mê ,một bài hát mà cả phần nhìn và nghe quá đã. 
+Các thành viên  toả sáng.",opinion,"{""start"": 13, ""end"": 22, ""type"": ""OPINION"", ""text"": ""ngọt u mê"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 13, ""end"": 22, ""type"": ""OPINION"", ""text"": ""ngọt u mê"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9632,666,"Giọng bé Gíp ngọt u mê ,một bài hát mà cả phần nhìn và nghe quá đã. 
+Các thành viên  toả sáng.",opinion,"{""start"": 60, ""end"": 66, ""type"": ""OPINION"", ""text"": ""quá đã"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 60, ""end"": 66, ""type"": ""OPINION"", ""text"": ""quá đã"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9632,666,"Giọng bé Gíp ngọt u mê ,một bài hát mà cả phần nhìn và nghe quá đã. 
+Các thành viên  toả sáng.",opinion,"{""start"": 85, ""end"": 93, ""type"": ""OPINION"", ""text"": ""toả sáng"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}","{""start"": 85, ""end"": 93, ""type"": ""OPINION"", ""text"": ""toả sáng"", ""aspect"": ""PERFORMANCE"", ""sentiment"": ""POS""}",True
+9614,648,Nge mãi không chán,opinion,"{""start"": 0, ""end"": 18, ""type"": ""OPINION"", ""text"": ""Nge mãi không chán"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 18, ""type"": ""OPINION"", ""text"": ""Nge mãi không chán"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9548,582,"nhạc sau 2 năm nghe lại vẫn thấy hay, ko bao giờ outmeta",opinion,"{""start"": 38, ""end"": 56, ""type"": ""OPINION"", ""text"": ""ko bao giờ outmeta"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 38, ""end"": 56, ""type"": ""OPINION"", ""text"": ""ko bao giờ outmeta"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9548,582,"nhạc sau 2 năm nghe lại vẫn thấy hay, ko bao giờ outmeta",opinion,"{""start"": 28, ""end"": 36, ""type"": ""OPINION"", ""text"": ""thấy hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9548,582,"nhạc sau 2 năm nghe lại vẫn thấy hay, ko bao giờ outmeta",opinion,,"{""start"": 24, ""end"": 36, ""type"": ""OPINION"", ""text"": ""vẫn thấy hay"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9738,772,"Thứ sáu vui tươi
+Great performance 
+Isaac, Gin Tuấn Kiệt, Negav, Hurrykng
+Vu Thao My",opinion,"{""start"": 8, ""end"": 16, ""type"": ""OPINION"", ""text"": ""vui tươi"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9581,615,2Khang rap hát quá đỉnhhhh❤,opinion,"{""start"": 15, ""end"": 26, ""type"": ""OPINION"", ""text"": ""quá đỉnhhhh"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 15, ""end"": 26, ""type"": ""OPINION"", ""text"": ""quá đỉnhhhh"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9716,750,dính cứng ngắc đoạn rap của HURRYKNG lun ấy,opinion,"{""start"": 0, ""end"": 14, ""type"": ""OPINION"", ""text"": ""dính cứng ngắc"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 14, ""type"": ""OPINION"", ""text"": ""dính cứng ngắc"", ""aspect"": ""VOCAL"", ""sentiment"": ""POS""}",True
+9740,774,"Không có chỗ nào chê được luôn. Khoái cái màu của Khang dễ sợ, nghe bao nhiêu lần vẫn dính",opinion,"{""start"": 0, ""end"": 30, ""type"": ""OPINION"", ""text"": ""Không có chỗ nào chê được luôn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 0, ""end"": 30, ""type"": ""OPINION"", ""text"": ""Không có chỗ nào chê được luôn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9740,774,"Không có chỗ nào chê được luôn. Khoái cái màu của Khang dễ sợ, nghe bao nhiêu lần vẫn dính",opinion,"{""start"": 32, ""end"": 37, ""type"": ""OPINION"", ""text"": ""Khoái"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 32, ""end"": 37, ""type"": ""OPINION"", ""text"": ""Khoái"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9740,774,"Không có chỗ nào chê được luôn. Khoái cái màu của Khang dễ sợ, nghe bao nhiêu lần vẫn dính",opinion,"{""start"": 63, ""end"": 90, ""type"": ""OPINION"", ""text"": ""nghe bao nhiêu lần vẫn dính"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9740,774,"Không có chỗ nào chê được luôn. Khoái cái màu của Khang dễ sợ, nghe bao nhiêu lần vẫn dính",opinion,,"{""start"": 62, ""end"": 90, ""type"": ""OPINION"", ""text"": "" nghe bao nhiêu lần vẫn dính"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",False
+9662,696,0:25 meeeeee,opinion,"{""start"": 5, ""end"": 12, ""type"": ""OPINION"", ""text"": ""meeeeee"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",,False
+9650,684,buổi sáng nghe là năng lượng cả ngày,opinion,"{""start"": 18, ""end"": 36, ""type"": ""OPINION"", ""text"": ""năng lượng cả ngày"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 18, ""end"": 36, ""type"": ""OPINION"", ""text"": ""năng lượng cả ngày"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9633,667,Ver của HURRYKNG đỉnh thật sự,opinion,"{""start"": 17, ""end"": 29, ""type"": ""OPINION"", ""text"": ""đỉnh thật sự"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 17, ""end"": 29, ""type"": ""OPINION"", ""text"": ""đỉnh thật sự"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9629,663,Fan anh trai sát hại dư tay🎉❤                  tôi nè❤,opinion,"{""start"": 0, ""end"": 3, ""type"": ""OPINION"", ""text"": ""Fan"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",,False
+9729,763,Ngân nga đỉnh quá,opinion,"{""start"": 9, ""end"": 17, ""type"": ""OPINION"", ""text"": ""đỉnh quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 9, ""end"": 17, ""type"": ""OPINION"", ""text"": ""đỉnh quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9743,777,Beat bài này nẩy quá. Hay nha,opinion,"{""start"": 13, ""end"": 20, ""type"": ""OPINION"", ""text"": ""nẩy quá"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}","{""start"": 13, ""end"": 20, ""type"": ""OPINION"", ""text"": ""nẩy quá"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",True
+9743,777,Beat bài này nẩy quá. Hay nha,opinion,"{""start"": 22, ""end"": 29, ""type"": ""OPINION"", ""text"": ""Hay nha"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 22, ""end"": 29, ""type"": ""OPINION"", ""text"": ""Hay nha"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9562,596,Tận 8.11.2025 nghe lại vẫn bao cuốn❤,opinion,"{""start"": 27, ""end"": 35, ""type"": ""OPINION"", ""text"": ""bao cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 27, ""end"": 35, ""type"": ""OPINION"", ""text"": ""bao cuốn"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9620,654,Thảo My hay quá. Nghe bài này giống nghe mấy bài nhạc Paris By Night ngày xưa.,opinion,"{""start"": 8, ""end"": 15, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 15, ""type"": ""OPINION"", ""text"": ""hay quá"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9620,654,Thảo My hay quá. Nghe bài này giống nghe mấy bài nhạc Paris By Night ngày xưa.,opinion,"{""start"": 30, ""end"": 77, ""type"": ""OPINION"", ""text"": ""giống nghe mấy bài nhạc Paris By Night ngày xưa"", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",,False
+9620,654,Thảo My hay quá. Nghe bài này giống nghe mấy bài nhạc Paris By Night ngày xưa.,opinion,,"{""start"": 30, ""end"": 78, ""type"": ""OPINION"", ""text"": ""giống nghe mấy bài nhạc Paris By Night ngày xưa."", ""aspect"": ""CONTENT"", ""sentiment"": ""POS""}",False
+9647,681,I love you Issac,opinion,"{""start"": 2, ""end"": 6, ""type"": ""OPINION"", ""text"": ""love"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",,False
+9647,681,I love you Issac,opinion,,"{""start"": 1, ""end"": 6, ""type"": ""OPINION"", ""text"": "" love"", ""aspect"": ""INTERACTION"", ""sentiment"": ""POS""}",False
+9605,639,"Bài này mãi đỉnh, my guu",opinion,"{""start"": 8, ""end"": 16, ""type"": ""OPINION"", ""text"": ""mãi đỉnh"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 8, ""end"": 16, ""type"": ""OPINION"", ""text"": ""mãi đỉnh"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True
+9605,639,"Bài này mãi đỉnh, my guu",opinion,"{""start"": 18, ""end"": 24, ""type"": ""OPINION"", ""text"": ""my guu"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}","{""start"": 18, ""end"": 24, ""type"": ""OPINION"", ""text"": ""my guu"", ""aspect"": ""GENERAL"", ""sentiment"": ""POS""}",True

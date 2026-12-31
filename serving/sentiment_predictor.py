@@ -28,7 +28,6 @@ ASPECTS = {
     "INTERACTION",
     "PERSONALITY",
     "AWARD_RESULT",
-    "EDITING",
 }
 
 MAX_LENGTH = 192

@@ -1,0 +1,17 @@
+﻿annotator,task_id,comment,comment_id,start,end,opinion,field,issue,found_labels,in_common
+A,9574,Thích nhất đoạn chị My hôn anh Xái,UgytnGYtZ6ky9Vz6fTl4AaABAg,0,10,Thích nhất,aspect,missing_or_invalid,[],True
+A,9574,Thích nhất đoạn chị My hôn anh Xái,UgytnGYtZ6ky9Vz6fTl4AaABAg,0,10,Thích nhất,sentiment,missing_or_invalid,[],True
+A,9591,Thíck cái cách anh Xái nựng mặt Gíp:)))),Ugwx69c3csPYJ1zhrIB4AaABAg,0,14,Thíck cái cách,aspect,missing_or_invalid,[],True
+A,9591,Thíck cái cách anh Xái nựng mặt Gíp:)))),Ugwx69c3csPYJ1zhrIB4AaABAg,0,14,Thíck cái cách,sentiment,missing_or_invalid,[],True
+A,9722,"Ngày thứ 5 vui vẻ tốt lành cùng ngân nga
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",UgyoRcQXRum_a7zfrYF4AaABAg,11,26,vui vẻ tốt lành,sentiment,missing_or_invalid,[],True
+B,758,Hay hay,Ugw1yilSsYQJXVI9h_x4AaABAg,0,7,Hay hay,aspect,missing_or_invalid,[],True
+B,758,Hay hay,Ugw1yilSsYQJXVI9h_x4AaABAg,0,7,Hay hay,sentiment,missing_or_invalid,[],True
+B,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",UgwdkxOidymtVasX27t4AaABAg,9,15,vui vẻ,aspect,missing_or_invalid,[],True
+B,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",UgwdkxOidymtVasX27t4AaABAg,9,15,vui vẻ,sentiment,missing_or_invalid,[],True
+B,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",UgwdkxOidymtVasX27t4AaABAg,19,27,tốt lành,aspect,missing_or_invalid,[],True
+B,770,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",UgwdkxOidymtVasX27t4AaABAg,19,27,tốt lành,sentiment,missing_or_invalid,[],True

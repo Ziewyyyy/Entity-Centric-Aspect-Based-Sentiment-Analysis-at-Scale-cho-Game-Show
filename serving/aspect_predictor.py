@@ -54,7 +54,6 @@ LABELS = [
     "INTERACTION",
     "CONTENT",
     "PRODUCTION",
-    "EDITING",
     "GENERAL",
     "POPULARITY",
     "AWARD_RESULT",

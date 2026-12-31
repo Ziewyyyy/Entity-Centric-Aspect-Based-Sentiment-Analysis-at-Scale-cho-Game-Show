@@ -1,0 +1,77 @@
+{
+  "comments_a": 200,
+  "comments_b": 200,
+  "common_comments": 200,
+  "only_a": 0,
+  "only_b": 0,
+  "span_metrics": {
+    "entity_exact": {
+      "matched": 191,
+      "a_spans": 241,
+      "b_spans": 233,
+      "precision_b_vs_a": 0.8197424892703863,
+      "recall_b_vs_a": 0.7925311203319502,
+      "f1": 0.8059071729957806
+    },
+    "entity_partial": {
+      "matched": 222,
+      "a_spans": 241,
+      "b_spans": 233,
+      "precision_b_vs_a": 0.9527896995708155,
+      "recall_b_vs_a": 0.921161825726141,
+      "f1": 0.9367088607594937
+    },
+    "opinion_exact": {
+      "matched": 143,
+      "a_spans": 202,
+      "b_spans": 197,
+      "precision_b_vs_a": 0.7258883248730964,
+      "recall_b_vs_a": 0.7079207920792079,
+      "f1": 0.7167919799498746
+    },
+    "opinion_partial": {
+      "matched": 190,
+      "a_spans": 202,
+      "b_spans": 197,
+      "precision_b_vs_a": 0.9644670050761421,
+      "recall_b_vs_a": 0.9405940594059405,
+      "f1": 0.9523809523809523
+    }
+  },
+  "label_metrics": {
+    "aspect": {
+      "matched_opinions": 143,
+      "valid_pairs": 138,
+      "excluded_pairs": 5,
+      "excluded_breakdown": {
+        "b_only": 3,
+        "a_only": 2
+      },
+      "coverage": 0.965034965034965,
+      "agreement": 1.0,
+      "kappa": 1.0
+    },
+    "sentiment": {
+      "matched_opinions": 143,
+      "valid_pairs": 138,
+      "excluded_pairs": 5,
+      "excluded_breakdown": {
+        "b_only": 3,
+        "a_only": 2
+      },
+      "coverage": 0.965034965034965,
+      "agreement": 0.9927536231884058,
+      "kappa": 0.962561041779707
+    }
+  },
+  "annotation_issues": {
+    "all_files": 11,
+    "common_comments": 11,
+    "by_annotator_and_field": {
+      "A_aspect": 2,
+      "A_sentiment": 3,
+      "B_aspect": 3,
+      "B_sentiment": 3
+    }
+  }
+}
