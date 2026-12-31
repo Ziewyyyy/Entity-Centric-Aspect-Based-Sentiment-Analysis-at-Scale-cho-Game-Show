@@ -109,7 +109,38 @@ class QuadrupleTests(unittest.TestCase):
             root = Path(directory)
             fixture(root, leak=True)
             with self.assertRaisesRegex(ValueError, "leakage"):
-                audit_data(root, "val")
+                audit_data(root, "val", report_dir=root)
+            report = json.loads((root / "split_overlap.json").read_text(encoding="utf-8"))
+            self.assertEqual(report["duplicate_groups"], 1)
+            self.assertEqual(report["affected_comment_ids"]["val"], ["v1"])
+            csv = (root / "cross_split_duplicates.csv").read_text(encoding="utf-8-sig")
+            self.assertIn("v1", csv)
+            self.assertIn("other_id", csv)
+
+    def test_exclude_eval_preserves_clean_gold_and_original_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            fixture(root)
+            # Different ID and case/space variation, from another split/task.
+            write_rows(root / "aspect/test.jsonl",
+                       [{"comment_id": "test_id", "text": "  ĐANG   XEM.  "}])
+            original = (root / "relation/val.jsonl").read_bytes()
+            samples, audit = audit_data(root, "val", "exclude-eval", root)
+            self.assertEqual([s["comment_id"] for s in samples], ["v1"])
+            self.assertEqual(audit["leakage_excluded_comment_ids"], ["v2"])
+            self.assertEqual(audit["gold_excluded_comment_ids"], [])
+            self.assertEqual(audit["total_comments"], 2)
+            self.assertEqual(audit["scorable_comments"], 1)
+            self.assertEqual(audit["gold_quadruples"], 3)
+            self.assertEqual((root / "relation/val.jsonl").read_bytes(), original)
+
+    def test_exclude_eval_still_rejects_duplicate_ids_across_splits(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            fixture(root)
+            write_rows(root / "train.jsonl", [dict(BASE, entities=[E1, E2])])
+            with self.assertRaisesRegex(ValueError, "ID leakage"):
+                audit_data(root, "val", "exclude-eval")
 
     def test_prediction_error_counts_as_miss(self):
         with tempfile.TemporaryDirectory() as directory:

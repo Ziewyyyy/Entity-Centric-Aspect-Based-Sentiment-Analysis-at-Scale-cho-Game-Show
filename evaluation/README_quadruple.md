@@ -19,9 +19,42 @@ A positive gold relation without both class labels, or a label at an unknown
 opinion offset, is an incomplete comment. The default strict policy stops
 and writes `gold_audit.json` for such comments. Correct annotations first
 (or explicitly use `--gold-policy exclude-comment` for **both** pipelines;
-report the excluded count/IDs and the resulting evaluation subset). Cross-split
-leakage, contradictory labels, offset/text mismatches, and inconsistent
-comment sets stop evaluation; they are never silently discarded.
+report the excluded count/IDs and the resulting evaluation subset). Duplicate
+IDs across splits, contradictory labels, offset/text mismatches, and
+inconsistent comment sets stop evaluation; they are never silently discarded.
+
+### When comments have duplicate text across splits
+
+The default `--leakage-policy strict` detects every normalized-text duplicate
+group across train/val/test and writes `cross_split_duplicates.csv` and
+`split_overlap.json` before stopping. The CSV lists original text, split,
+comment ID, and task names in each group. For example:
+
+```powershell
+python -X utf8 evaluation/evaluate_quadruple.py --split val --check-data-only --run-id duplicate-audit
+```
+
+For a clean **filtered evaluation subset of already-trained V5 models**:
+
+```powershell
+python -X utf8 evaluation/evaluate_quadruple.py --split val --check-data-only --leakage-policy exclude-eval --run-id val-filter-audit
+python -X utf8 evaluation/evaluate_quadruple.py --mode both --split val --leakage-policy exclude-eval --run-id val-filtered-v5
+python -X utf8 evaluation/evaluate_quadruple.py --mode both --split test --leakage-policy exclude-eval --run-id test-filtered-v5
+```
+
+The option excludes all comments in the selected split whose normalized text
+appears in any other split across any of the five tasks. The same comment IDs
+are excluded from all selected task files in memory, for both models. No
+annotation, JSONL split, model or weight is modified. Duplicate IDs and other
+data integrity errors still stop evaluation. Use validation for configuration
+selection and run test only after freezing configuration.
+
+Report these scores as a filtered subset (or full split if none was removed);
+include original and evaluated counts, exclusion counts, and overlap status.
+This does not undo the potential effect of duplicate validation examples
+on earlier model selection, nor make the original trained dataset clean.
+For a fully clean experiment, deduplicate and re-split the merged labeled
+dataset before retraining all models on the same new splits.
 
 ## 2. Run baseline on validation
 
@@ -64,7 +97,8 @@ unmatched gold tuple. Inference sees raw text only.
 
 `data/analysis/quadruple_v5/<split>/<run-id>/` includes:
 
-- `gold_audit.json`: source SHA-256, coverage and any incomplete comments.
+- `gold_audit.json`: source SHA-256, coverage, leakage exclusions and any incomplete comments.
+- `cross_split_duplicates.csv`, `split_overlap.json`: all normalized-text duplicate groups across splits.
 - `phobert/metrics.json`, `hybrid/metrics.json`: exact micro metrics for
   entity, opinion, relation and quadruple, model file metadata, timing and
   threshold/configuration information.
