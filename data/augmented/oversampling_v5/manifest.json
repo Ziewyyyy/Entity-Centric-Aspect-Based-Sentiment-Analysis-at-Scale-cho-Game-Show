@@ -1,0 +1,156 @@
+{
+  "source": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\data\\repaired_v4",
+  "method": "random_oversampling",
+  "seed": 42,
+  "ratios": {
+    "aspect": 0.3,
+    "sentiment": 0.35
+  },
+  "max_multiplier": 3,
+  "cleanup": {
+    "heldout_overlap_ids": [
+      "Ugzjc5HW6IFvvOMV0EV4AaABAg"
+    ],
+    "within_train_duplicate_ids": [
+      "UgwtGVPJbp3lBi0b9_R4AaABAg",
+      "Ugx0ywztKTUDSEe4uRJ4AaABAg"
+    ],
+    "within_train_duplicate_groups": [
+      {
+        "kept_comment_id": "UgwMq_JazZGWvoPcMex4AaABAg",
+        "dropped_comment_ids": [
+          "Ugx0ywztKTUDSEe4uRJ4AaABAg"
+        ]
+      },
+      {
+        "kept_comment_id": "UgwFSCrNzZaj7lwb_454AaABAg",
+        "dropped_comment_ids": [
+          "UgwtGVPJbp3lBi0b9_R4AaABAg"
+        ]
+      }
+    ]
+  },
+  "source_sha256": {
+    "entity/train": "4b4d02fa4f8c0cadb6c9dfdfaf34e3160aa5145e8a170587269d3387083e0eb5",
+    "entity/val": "5dc4fa926b54542c9c5d810e0481995b5bba34ba3d849ecbe31358dbb5280cbd",
+    "entity/test": "dc8fa5a5b67968b1f45faf4f4071e8515b8b450911186c8e1e33d2692ca95392",
+    "opinion/train": "3bb29dc23dcc3b3b8360ad361c61c5ea0e43dd8c3e782b79739786a031ff01b1",
+    "opinion/val": "c1aa5a87df9b41b006c8778781987861e59d26d719d64d7c92c21e1e007271ba",
+    "opinion/test": "e4b0868a53a21914657c5c1904f157b14aff63aa027af36a5baceacd4f3d5221",
+    "relation/train": "55e921ce6a2d03b9bf21dc9309b247e15e0ec5b9d1ff6964214450499e857a34",
+    "relation/val": "6530f439afa04d9cb47ee02d99dee8312a57b7564d16dc3ff13243cd7e19d2a2",
+    "relation/test": "bfcd777db2f58bef146a50058cfb0ec2a7629c51ffadf667aa6c89138cf87565",
+    "aspect/train": "2ee66a38bce1a1727c07cc51a8e049bcaa95b2075b4b0befb0ca819b84c7c116",
+    "aspect/val": "34ee9294d6b1f001f0a0cd3cd20827ff8194fa5d18e8863fff494ba194706d12",
+    "aspect/test": "f6192e7963a4571a5c95a51c0c09a9d35be7190b3e1fb8836c72d6d94fc0719f",
+    "sentiment/train": "b292be3d4bc038358d141c08616198ddd4f1b2794486ae5d86a485bfa522ef51",
+    "sentiment/val": "f1061673c38c76ff4af70f7bca412eefcc5ef2f8901f8f640f447729433b245b",
+    "sentiment/test": "897fc558aecc710ce947720d6510aeafb1468029e6059b0342e987c178ac9e7f"
+  },
+  "tasks": {
+    "aspect": {
+      "before": {
+        "AWARD_RESULT": 100,
+        "CONTENT": 357,
+        "DANCE": 73,
+        "GENERAL": 934,
+        "INTERACTION": 295,
+        "PERFORMANCE": 152,
+        "PERSONALITY": 133,
+        "POPULARITY": 106,
+        "PRODUCTION": 130,
+        "VISUAL": 212,
+        "VOCAL": 439
+      },
+      "target": {
+        "AWARD_RESULT": 281,
+        "CONTENT": 357,
+        "DANCE": 219,
+        "GENERAL": 934,
+        "INTERACTION": 295,
+        "PERFORMANCE": 281,
+        "PERSONALITY": 281,
+        "POPULARITY": 281,
+        "PRODUCTION": 281,
+        "VISUAL": 281,
+        "VOCAL": 439
+      },
+      "after": {
+        "AWARD_RESULT": 281,
+        "CONTENT": 357,
+        "DANCE": 219,
+        "GENERAL": 934,
+        "INTERACTION": 295,
+        "PERFORMANCE": 281,
+        "PERSONALITY": 281,
+        "POPULARITY": 281,
+        "PRODUCTION": 281,
+        "VISUAL": 281,
+        "VOCAL": 439
+      },
+      "added_rows": 999,
+      "original_train_rows": 2932,
+      "control_train_rows": 2931,
+      "oversampled_train_rows": 3930,
+      "removed": {
+        "removed_comment_rows": 1
+      },
+      "heldout_rows": {
+        "val": 618,
+        "test": 585
+      },
+      "files": {
+        "control": {
+          "train": "8f8599fc09a7409987f3ea6cdbb9d9e212791b2018ca2ee1de13874b373211be",
+          "val": "34ee9294d6b1f001f0a0cd3cd20827ff8194fa5d18e8863fff494ba194706d12",
+          "test": "f6192e7963a4571a5c95a51c0c09a9d35be7190b3e1fb8836c72d6d94fc0719f"
+        },
+        "oversampled": {
+          "train": "045ccc2df407106535ea6aa476e35c9dad4a5cfde7da68c2c90729e386dd6310",
+          "val": "34ee9294d6b1f001f0a0cd3cd20827ff8194fa5d18e8863fff494ba194706d12",
+          "test": "f6192e7963a4571a5c95a51c0c09a9d35be7190b3e1fb8836c72d6d94fc0719f"
+        }
+      }
+    },
+    "sentiment": {
+      "before": {
+        "NEG": 291,
+        "NEU": 80,
+        "POS": 2560
+      },
+      "target": {
+        "NEG": 873,
+        "NEU": 240,
+        "POS": 2560
+      },
+      "after": {
+        "NEG": 873,
+        "NEU": 240,
+        "POS": 2560
+      },
+      "added_rows": 742,
+      "original_train_rows": 2932,
+      "control_train_rows": 2931,
+      "oversampled_train_rows": 3673,
+      "removed": {
+        "removed_comment_rows": 1
+      },
+      "heldout_rows": {
+        "val": 619,
+        "test": 585
+      },
+      "files": {
+        "control": {
+          "train": "ed97665ae36bd1c5b27c875bc48e41738f4a38e832dcb72f0dd27a15cb0cd775",
+          "val": "f1061673c38c76ff4af70f7bca412eefcc5ef2f8901f8f640f447729433b245b",
+          "test": "897fc558aecc710ce947720d6510aeafb1468029e6059b0342e987c178ac9e7f"
+        },
+        "oversampled": {
+          "train": "4ba5efb6eb729cf0716edf5b6ea209d2163d06b41a44270e5cf38415b052f21c",
+          "val": "f1061673c38c76ff4af70f7bca412eefcc5ef2f8901f8f640f447729433b245b",
+          "test": "897fc558aecc710ce947720d6510aeafb1468029e6059b0342e987c178ac9e7f"
+        }
+      }
+    }
+  }
+}
