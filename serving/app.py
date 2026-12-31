@@ -198,18 +198,25 @@ _inference_lock = threading.RLock()
 def get_pipeline() -> Union[SentimentAnalysisPipeline, FallbackABSAEngine]:
     global _pipeline, _pipeline_mode
     if _pipeline is None:
-        try:
-            _pipeline = SentimentAnalysisPipeline()
-            _pipeline_mode = "phobert"
-        except (FileNotFoundError, OSError) as error:
-            if os.getenv("ABSA_STRICT_MODELS", "0") == "1":
-                raise
-            LOGGER.warning(
-                "PhoBERT model weights missing (%s); falling back to FallbackABSAEngine",
-                error,
-            )
-            _pipeline = FallbackABSAEngine()
-            _pipeline_mode = "fallback_rule_based"
+        requested_mode = os.getenv("ABSA_PIPELINE_MODE", "phobert").strip().lower()
+        if requested_mode == "hybrid":
+            # Hybrid is strict by design: never silently substitute the rule-based engine.
+            from serving.hybrid_pipeline import HybridABSAPipeline
+            _pipeline = HybridABSAPipeline()
+            _pipeline_mode = "hybrid_crf_phobert_tfidf"
+        else:
+            try:
+                _pipeline = SentimentAnalysisPipeline()
+                _pipeline_mode = "phobert"
+            except (FileNotFoundError, OSError) as error:
+                if os.getenv("ABSA_STRICT_MODELS", "0") == "1":
+                    raise
+                LOGGER.warning(
+                    "PhoBERT model weights missing (%s); falling back to FallbackABSAEngine",
+                    error,
+                )
+                _pipeline = FallbackABSAEngine()
+                _pipeline_mode = "fallback_rule_based"
     return _pipeline
 
 
