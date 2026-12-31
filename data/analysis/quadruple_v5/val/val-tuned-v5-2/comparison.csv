@@ -1,0 +1,3 @@
+﻿mode,comments,original_comments,leakage_excluded_comments,gold_excluded_comments,leakage_policy,evaluation_scope,dataset_cross_split_duplicate_groups,tp,fp,fn,gold,predicted,precision,recall,f1,inference_errors,mean_inference_ms
+phobert,466,466,0,0,strict,full_split,0,249,310,293,542,559,0.44543828264758495,0.45940959409594095,0.45231607629427795,0,85.56625922740598
+hybrid,466,466,0,0,strict,full_split,0,203,340,339,542,543,0.3738489871086556,0.37453874538745385,0.3741935483870968,0,67.50465944207673

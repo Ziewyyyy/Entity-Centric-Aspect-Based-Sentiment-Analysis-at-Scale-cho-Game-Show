@@ -1,0 +1,47 @@
+{
+  "status": "completed",
+  "split": "val",
+  "gold_policy": "strict",
+  "leakage_policy": "strict",
+  "original_comments": 466,
+  "leakage_excluded_comments": 0,
+  "gold_excluded_comments": 0,
+  "evaluation_scope": "full_split",
+  "dataset_cross_split_duplicate_groups": 0,
+  "exit_codes": {
+    "phobert": 0,
+    "hybrid": 0
+  },
+  "models": {
+    "phobert": {
+      "comments": 466,
+      "quadruple": {
+        "tp": 249,
+        "fp": 310,
+        "fn": 293,
+        "gold": 542,
+        "predicted": 559,
+        "precision": 0.44543828264758495,
+        "recall": 0.45940959409594095,
+        "f1": 0.45231607629427795
+      },
+      "inference_errors": 0,
+      "mean_inference_ms": 85.56625922740598
+    },
+    "hybrid": {
+      "comments": 466,
+      "quadruple": {
+        "tp": 203,
+        "fp": 340,
+        "fn": 339,
+        "gold": 542,
+        "predicted": 543,
+        "precision": 0.3738489871086556,
+        "recall": 0.37453874538745385,
+        "f1": 0.3741935483870968
+      },
+      "inference_errors": 0,
+      "mean_inference_ms": 67.50465944207673
+    }
+  }
+}

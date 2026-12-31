@@ -1,0 +1,185 @@
+{
+  "status": "completed",
+  "comments": 466,
+  "inference_errors": [],
+  "exact_comment_match": 0.5858369098712446,
+  "mean_inference_ms": 85.56625922740598,
+  "fallback_comments": {},
+  "metrics": {
+    "entity": {
+      "tp": 460,
+      "fp": 39,
+      "fn": 52,
+      "gold": 512,
+      "predicted": 499,
+      "precision": 0.9218436873747495,
+      "recall": 0.8984375,
+      "f1": 0.9099901088031652
+    },
+    "opinion": {
+      "tp": 420,
+      "fp": 263,
+      "fn": 198,
+      "gold": 618,
+      "predicted": 683,
+      "precision": 0.6149341142020498,
+      "recall": 0.6796116504854369,
+      "f1": 0.6456571867794004
+    },
+    "relation": {
+      "tp": 322,
+      "fp": 237,
+      "fn": 220,
+      "gold": 542,
+      "predicted": 559,
+      "precision": 0.5760286225402504,
+      "recall": 0.5940959409594095,
+      "f1": 0.5849227974568574
+    },
+    "quadruple": {
+      "tp": 249,
+      "fp": 310,
+      "fn": 293,
+      "gold": 542,
+      "predicted": 559,
+      "precision": 0.44543828264758495,
+      "recall": 0.45940959409594095,
+      "f1": 0.45231607629427795
+    }
+  },
+  "mode": "phobert",
+  "split": "val",
+  "gold_policy": "strict",
+  "leakage_policy": "strict",
+  "config": {
+    "actual_mode": "phobert",
+    "model_files": {
+      "entity": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\entity_phobert_v5\\model.safetensors",
+        "bytes": 537682332,
+        "modified_ns": 1798700677209166100
+      },
+      "opinion": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\opinion_phobert_v5\\model.safetensors",
+        "bytes": 537663868,
+        "modified_ns": 1798703456859058300
+      },
+      "relation": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\relation_phobert_v5\\model.safetensors",
+        "bytes": 540035672,
+        "modified_ns": 1798704901370589100
+      },
+      "aspect": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\aspect_phobert_v5\\model.safetensors",
+        "bytes": 540057212,
+        "modified_ns": 1798702672213021900
+      },
+      "sentiment": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\sentiment_phobert_v5\\model.safetensors",
+        "bytes": 540032604,
+        "modified_ns": 1798706815744931200
+      }
+    },
+    "relation_threshold": 0.4,
+    "opinion_cascade": false
+  },
+  "gold_audit": {
+    "split": "val",
+    "data_root": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\data\\repaired_v4",
+    "source_files": {
+      "entity/train": {
+        "rows": 2186,
+        "sha256": "5abbc5e833ca9bab6e8fa89bb19f80923980865550d81314aa6e456f963e6241"
+      },
+      "entity/val": {
+        "rows": 466,
+        "sha256": "aa8a5a8ff5e79e214d38411a19a3686810f191f14fe0e1ca477dd50d3e4602de"
+      },
+      "entity/test": {
+        "rows": 470,
+        "sha256": "dc8fa5a5b67968b1f45faf4f4071e8515b8b450911186c8e1e33d2692ca95392"
+      },
+      "opinion/train": {
+        "rows": 2186,
+        "sha256": "9a72a0706e222523deb1d14613c78f9b34b719236cf93b197192d535587ec435"
+      },
+      "opinion/val": {
+        "rows": 466,
+        "sha256": "c6a201d43ae9aba25acfeebb60c2371bc8147b6504ef9a493f4e70aa5a2c7c02"
+      },
+      "opinion/test": {
+        "rows": 470,
+        "sha256": "e4b0868a53a21914657c5c1904f157b14aff63aa027af36a5baceacd4f3d5221"
+      },
+      "relation/train": {
+        "rows": 2186,
+        "sha256": "be02dedb4f8086a10b3f3cf7d0bfdf85175ce50e86ee132325d793e3abcccf33"
+      },
+      "relation/val": {
+        "rows": 466,
+        "sha256": "98e18a9790e49279bb95b7afdea4daeacc32bc9d7205c507c53dea09e0d9f921"
+      },
+      "relation/test": {
+        "rows": 470,
+        "sha256": "bfcd777db2f58bef146a50058cfb0ec2a7629c51ffadf667aa6c89138cf87565"
+      },
+      "aspect/train": {
+        "rows": 2932,
+        "sha256": "2ee66a38bce1a1727c07cc51a8e049bcaa95b2075b4b0befb0ca819b84c7c116"
+      },
+      "aspect/val": {
+        "rows": 617,
+        "sha256": "53abde837e70612d72cb371fc6ff92a72790bfd601266ba17300613511084a99"
+      },
+      "aspect/test": {
+        "rows": 585,
+        "sha256": "f6192e7963a4571a5c95a51c0c09a9d35be7190b3e1fb8836c72d6d94fc0719f"
+      },
+      "sentiment/train": {
+        "rows": 2932,
+        "sha256": "b292be3d4bc038358d141c08616198ddd4f1b2794486ae5d86a485bfa522ef51"
+      },
+      "sentiment/val": {
+        "rows": 617,
+        "sha256": "0e62958f4469b8c29ccfd4fd5a4294b2ed2ac3795f1423d9c2838584bc4c49c4"
+      },
+      "sentiment/test": {
+        "rows": 585,
+        "sha256": "897fc558aecc710ce947720d6510aeafb1468029e6059b0342e987c178ac9e7f"
+      }
+    },
+    "split_overlap": {
+      "policy": "strict",
+      "duplicate_groups": 0,
+      "affected_comment_counts": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "affected_comment_ids": {
+        "train": [],
+        "val": [],
+        "test": []
+      },
+      "selected_split": "val"
+    },
+    "leakage_excluded_comment_ids": [],
+    "same_split_duplicate_text_groups": {
+      "train": 2,
+      "val": 0,
+      "test": 0
+    },
+    "label_rows_trimmed": {},
+    "duplicate_label_rows": {},
+    "incomplete_comments": [],
+    "orphan_labels": [],
+    "gold_excluded_comment_ids": [],
+    "excluded_comment_ids": [],
+    "total_comments": 466,
+    "scorable_comments": 466,
+    "gold_quadruples": 542,
+    "comments_without_gold_quadruples": 195,
+    "evaluation_scope": "full_split"
+  },
+  "matching": "exact entity typed span + opinion span + positive link + aspect + sentiment"
+}

@@ -1,0 +1,9 @@
+{
+  "split": "test",
+  "source": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\data\\repaired_v4\\test.jsonl",
+  "source_sha256": "dc8fa5a5b67968b1f45faf4f4071e8515b8b450911186c8e1e33d2692ca95392",
+  "input_sha256": "8984216d7c71b1d44b2a8b8644a2febfcedb7bcc3eb0c4a5086d12125ad07ced",
+  "comments": 470,
+  "warmup_comments": 5,
+  "protocol": "sequential batch=1, model-only, synchronized CUDA, load/warmup excluded"
+}

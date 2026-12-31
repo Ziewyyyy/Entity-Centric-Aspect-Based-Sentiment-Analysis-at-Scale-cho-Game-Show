@@ -1,0 +1,3 @@
+﻿mode,comments,warmup_comments,device,model_loading_seconds,mean_ms,median_ms,p95_ms,p99_ms,total_inference_seconds,throughput_comments_per_second,entity_fallback_count,opinion_fallback_count,total_fallback_calls,any_fallback_comments,entity_fallback_rate,opinion_fallback_rate
+phobert,470,5,NVIDIA GeForce RTX 3050 Ti Laptop GPU,9.821657600001345,74.63999914903748,50.12865000026068,191.47306000177196,627.2903809993297,35.08079960004761,13.397642167750421,0,0,0,0,0.0,0.0
+hybrid,470,5,NVIDIA GeForce RTX 3050 Ti Laptop GPU,11.000791800001025,57.11945468086769,34.93665000132751,156.53185500195832,573.9418669994124,26.846143700007815,17.507169940383772,191,315,506,362,0.40638297872340423,0.6702127659574468

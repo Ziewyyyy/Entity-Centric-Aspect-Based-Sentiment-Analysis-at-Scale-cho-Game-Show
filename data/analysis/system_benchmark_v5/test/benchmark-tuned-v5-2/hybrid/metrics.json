@@ -1,0 +1,439 @@
+{
+  "mode": "hybrid",
+  "input_sha256": "8984216d7c71b1d44b2a8b8644a2febfcedb7bcc3eb0c4a5086d12125ad07ced",
+  "warmup_comments": 5,
+  "model_loading_seconds": 11.000791800001025,
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "torch_version": "2.16.0+cu132",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_threads": 8,
+  "config": {
+    "actual_mode": "hybrid_crf_phobert_tfidf",
+    "model_files": {
+      "entity": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\entity_phobert_v5\\model.safetensors",
+        "bytes": 537682332,
+        "modified_ns": 1798700677209166100
+      },
+      "opinion": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\opinion_phobert_v5\\model.safetensors",
+        "bytes": 537663868,
+        "modified_ns": 1798703456859058300
+      },
+      "relation": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\relation_phobert_v5\\model.safetensors",
+        "bytes": 540035672,
+        "modified_ns": 1798704901370589100
+      },
+      "entity_crf": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\baselines\\entity_crf_v5\\model.joblib",
+        "bytes": 376678,
+        "modified_ns": 1798698522623565400
+      },
+      "opinion_crf": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\baselines\\opinion_crf_v5\\model.joblib",
+        "bytes": 1200915,
+        "modified_ns": 1798698560554721100
+      },
+      "aspect_svm": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\baselines_v5\\aspect_tfidf_svm\\model.joblib",
+        "bytes": 7590662,
+        "modified_ns": 1798698670682523000
+      },
+      "aspect_lightgbm": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\baselines_v5\\aspect_tfidf_lightgbm\\model.joblib",
+        "bytes": 8043775,
+        "modified_ns": 1798699387016876700
+      },
+      "sentiment_svm": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\baselines_v5\\sentiment_tfidf_svm\\model.joblib",
+        "bytes": 5487721,
+        "modified_ns": 1798698767191303500
+      },
+      "sentiment_lightgbm": {
+        "path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\baselines_v5\\sentiment_tfidf_lightgbm\\model.joblib",
+        "bytes": 6824950,
+        "modified_ns": 1798698970514252200
+      }
+    },
+    "relation_threshold": 0.4,
+    "opinion_cascade": false,
+    "entity_crf_threshold": 0.8,
+    "opinion_crf_threshold": 0.8,
+    "aspect_weights": {
+      "svm": 0.85,
+      "lightgbm": 0.15000000000000002
+    },
+    "sentiment_weights": {
+      "svm": 1.0,
+      "lightgbm": 0.0
+    },
+    "weights_path": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\baselines_v5\\hybrid_weights.json",
+    "weights_config": {
+      "selection_split": "val",
+      "metric": "macro_f1",
+      "feature_version": "v5-marked-opinion-1",
+      "score_version": "svm-softmax-lgbm-proba-1",
+      "sentiment_aspect_input": "predicted_aspect",
+      "opinion_span_input": "gold",
+      "grid_steps": 20,
+      "validation_sha256": {
+        "aspect": "53abde837e70612d72cb371fc6ff92a72790bfd601266ba17300613511084a99",
+        "sentiment": "0e62958f4469b8c29ccfd4fd5a4294b2ed2ac3795f1423d9c2838584bc4c49c4"
+      },
+      "model_sha256": {
+        "aspect_svm": "b9ab7305b0891ff09b99192761090dd932a2314586d27fbb1fb5dcb3b9518ef9",
+        "aspect_lightgbm": "863466d0c87874f2d66734bb065582cb1c8dc2ac4da394c310d6726792b3e9b7",
+        "sentiment_svm": "3620b0ee6fae83467b8a971bb780eaa8a20cce43147570b3ed64f3bb18747487",
+        "sentiment_lightgbm": "db4d416cc268a61f2ac47cd0aa2cc02c454c985699c7f9bdd9aa7769f27cc0b6"
+      },
+      "tasks": {
+        "aspect": {
+          "weights": {
+            "svm": 0.85,
+            "lightgbm": 0.15000000000000002
+          },
+          "val_macro_f1": 0.6215853164441332,
+          "labels": [
+            "VOCAL",
+            "DANCE",
+            "PERFORMANCE",
+            "VISUAL",
+            "PERSONALITY",
+            "INTERACTION",
+            "CONTENT",
+            "PRODUCTION",
+            "GENERAL",
+            "POPULARITY",
+            "AWARD_RESULT"
+          ],
+          "samples": 617,
+          "trials": [
+            {
+              "weights": {
+                "svm": 0.0,
+                "lightgbm": 1.0
+              },
+              "val_macro_f1": 0.5916774165627938
+            },
+            {
+              "weights": {
+                "svm": 0.05,
+                "lightgbm": 0.95
+              },
+              "val_macro_f1": 0.5916774165627938
+            },
+            {
+              "weights": {
+                "svm": 0.1,
+                "lightgbm": 0.9
+              },
+              "val_macro_f1": 0.5894275866245279
+            },
+            {
+              "weights": {
+                "svm": 0.15,
+                "lightgbm": 0.85
+              },
+              "val_macro_f1": 0.5894275866245279
+            },
+            {
+              "weights": {
+                "svm": 0.2,
+                "lightgbm": 0.8
+              },
+              "val_macro_f1": 0.5910088767091375
+            },
+            {
+              "weights": {
+                "svm": 0.25,
+                "lightgbm": 0.75
+              },
+              "val_macro_f1": 0.5955969572761426
+            },
+            {
+              "weights": {
+                "svm": 0.3,
+                "lightgbm": 0.7
+              },
+              "val_macro_f1": 0.5956439961124226
+            },
+            {
+              "weights": {
+                "svm": 0.35,
+                "lightgbm": 0.65
+              },
+              "val_macro_f1": 0.5927820972562305
+            },
+            {
+              "weights": {
+                "svm": 0.4,
+                "lightgbm": 0.6
+              },
+              "val_macro_f1": 0.5927820972562305
+            },
+            {
+              "weights": {
+                "svm": 0.45,
+                "lightgbm": 0.55
+              },
+              "val_macro_f1": 0.594304397417066
+            },
+            {
+              "weights": {
+                "svm": 0.5,
+                "lightgbm": 0.5
+              },
+              "val_macro_f1": 0.5955132482609439
+            },
+            {
+              "weights": {
+                "svm": 0.55,
+                "lightgbm": 0.44999999999999996
+              },
+              "val_macro_f1": 0.5894368683922807
+            },
+            {
+              "weights": {
+                "svm": 0.6,
+                "lightgbm": 0.4
+              },
+              "val_macro_f1": 0.5926285075630672
+            },
+            {
+              "weights": {
+                "svm": 0.65,
+                "lightgbm": 0.35
+              },
+              "val_macro_f1": 0.5959316847200641
+            },
+            {
+              "weights": {
+                "svm": 0.7,
+                "lightgbm": 0.30000000000000004
+              },
+              "val_macro_f1": 0.6043044917359283
+            },
+            {
+              "weights": {
+                "svm": 0.75,
+                "lightgbm": 0.25
+              },
+              "val_macro_f1": 0.6035362543427819
+            },
+            {
+              "weights": {
+                "svm": 0.8,
+                "lightgbm": 0.19999999999999996
+              },
+              "val_macro_f1": 0.6100148396234158
+            },
+            {
+              "weights": {
+                "svm": 0.85,
+                "lightgbm": 0.15000000000000002
+              },
+              "val_macro_f1": 0.6215853164441332
+            },
+            {
+              "weights": {
+                "svm": 0.9,
+                "lightgbm": 0.09999999999999998
+              },
+              "val_macro_f1": 0.6162297035241878
+            },
+            {
+              "weights": {
+                "svm": 0.95,
+                "lightgbm": 0.050000000000000044
+              },
+              "val_macro_f1": 0.5872846058880632
+            },
+            {
+              "weights": {
+                "svm": 1.0,
+                "lightgbm": 0.0
+              },
+              "val_macro_f1": 0.5721515452620082
+            }
+          ]
+        },
+        "sentiment": {
+          "weights": {
+            "svm": 1.0,
+            "lightgbm": 0.0
+          },
+          "val_macro_f1": 0.7781849529380659,
+          "labels": [
+            "NEG",
+            "NEU",
+            "POS"
+          ],
+          "samples": 617,
+          "trials": [
+            {
+              "weights": {
+                "svm": 0.0,
+                "lightgbm": 1.0
+              },
+              "val_macro_f1": 0.6511597854881437
+            },
+            {
+              "weights": {
+                "svm": 0.05,
+                "lightgbm": 0.95
+              },
+              "val_macro_f1": 0.6511597854881437
+            },
+            {
+              "weights": {
+                "svm": 0.1,
+                "lightgbm": 0.9
+              },
+              "val_macro_f1": 0.6530932605758224
+            },
+            {
+              "weights": {
+                "svm": 0.15,
+                "lightgbm": 0.85
+              },
+              "val_macro_f1": 0.6530932605758224
+            },
+            {
+              "weights": {
+                "svm": 0.2,
+                "lightgbm": 0.8
+              },
+              "val_macro_f1": 0.6530932605758224
+            },
+            {
+              "weights": {
+                "svm": 0.25,
+                "lightgbm": 0.75
+              },
+              "val_macro_f1": 0.6530932605758224
+            },
+            {
+              "weights": {
+                "svm": 0.3,
+                "lightgbm": 0.7
+              },
+              "val_macro_f1": 0.6567533390561109
+            },
+            {
+              "weights": {
+                "svm": 0.35,
+                "lightgbm": 0.65
+              },
+              "val_macro_f1": 0.6567533390561109
+            },
+            {
+              "weights": {
+                "svm": 0.4,
+                "lightgbm": 0.6
+              },
+              "val_macro_f1": 0.6567533390561109
+            },
+            {
+              "weights": {
+                "svm": 0.45,
+                "lightgbm": 0.55
+              },
+              "val_macro_f1": 0.6567533390561109
+            },
+            {
+              "weights": {
+                "svm": 0.5,
+                "lightgbm": 0.5
+              },
+              "val_macro_f1": 0.658723647943686
+            },
+            {
+              "weights": {
+                "svm": 0.55,
+                "lightgbm": 0.44999999999999996
+              },
+              "val_macro_f1": 0.658723647943686
+            },
+            {
+              "weights": {
+                "svm": 0.6,
+                "lightgbm": 0.4
+              },
+              "val_macro_f1": 0.658723647943686
+            },
+            {
+              "weights": {
+                "svm": 0.65,
+                "lightgbm": 0.35
+              },
+              "val_macro_f1": 0.658723647943686
+            },
+            {
+              "weights": {
+                "svm": 0.7,
+                "lightgbm": 0.30000000000000004
+              },
+              "val_macro_f1": 0.6847277627790985
+            },
+            {
+              "weights": {
+                "svm": 0.75,
+                "lightgbm": 0.25
+              },
+              "val_macro_f1": 0.6827330890750308
+            },
+            {
+              "weights": {
+                "svm": 0.8,
+                "lightgbm": 0.19999999999999996
+              },
+              "val_macro_f1": 0.7047667916308878
+            },
+            {
+              "weights": {
+                "svm": 0.85,
+                "lightgbm": 0.15000000000000002
+              },
+              "val_macro_f1": 0.7159613904158109
+            },
+            {
+              "weights": {
+                "svm": 0.9,
+                "lightgbm": 0.09999999999999998
+              },
+              "val_macro_f1": 0.7503783408538701
+            },
+            {
+              "weights": {
+                "svm": 0.95,
+                "lightgbm": 0.050000000000000044
+              },
+              "val_macro_f1": 0.7746673870466672
+            },
+            {
+              "weights": {
+                "svm": 1.0,
+                "lightgbm": 0.0
+              },
+              "val_macro_f1": 0.7781849529380659
+            }
+          ]
+        }
+      }
+    }
+  },
+  "comments": 470,
+  "mean_ms": 57.11945468086769,
+  "median_ms": 34.93665000132751,
+  "p95_ms": 156.53185500195832,
+  "p99_ms": 573.9418669994124,
+  "total_inference_seconds": 26.846143700007815,
+  "throughput_comments_per_second": 17.507169940383772,
+  "entity_fallback_count": 191,
+  "opinion_fallback_count": 315,
+  "total_fallback_calls": 506,
+  "any_fallback_comments": 362,
+  "entity_fallback_rate": 0.40638297872340423,
+  "opinion_fallback_rate": 0.6702127659574468
+}
