@@ -1,0 +1,15 @@
+{
+  "policy": "strict",
+  "duplicate_groups": 0,
+  "affected_comment_counts": {
+    "train": 0,
+    "val": 0,
+    "test": 0
+  },
+  "affected_comment_ids": {
+    "train": [],
+    "val": [],
+    "test": []
+  },
+  "selected_split": "test"
+}

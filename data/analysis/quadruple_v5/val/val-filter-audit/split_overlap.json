@@ -1,0 +1,19 @@
+{
+  "policy": "exclude-eval",
+  "duplicate_groups": 1,
+  "affected_comment_counts": {
+    "train": 1,
+    "val": 1,
+    "test": 0
+  },
+  "affected_comment_ids": {
+    "train": [
+      "Ugzjc5HW6IFvvOMV0EV4AaABAg"
+    ],
+    "val": [
+      "UgzUbHvm2G49xCC6W194AaABAg"
+    ],
+    "test": []
+  },
+  "selected_split": "val"
+}

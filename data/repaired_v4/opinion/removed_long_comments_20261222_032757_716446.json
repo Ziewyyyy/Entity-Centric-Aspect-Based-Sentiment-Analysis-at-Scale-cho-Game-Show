@@ -1,0 +1,126 @@
+{
+  "errors": [
+    {
+      "split": "train",
+      "comment_id": "UgzXbKI0ml-c1Wd9K7V4AaABAg",
+      "error": "Sequence too long: 526 tokens. Comment ID: UgzXbKI0ml-c1Wd9K7V4AaABAg"
+    },
+    {
+      "split": "train",
+      "comment_id": "Ugyhj3q8q5AXjXKE2up4AaABAg",
+      "error": "Sequence too long: 515 tokens. Comment ID: Ugyhj3q8q5AXjXKE2up4AaABAg"
+    },
+    {
+      "split": "train",
+      "comment_id": "Ugz4IvCtIxS7_2upKDl4AaABAg",
+      "error": "Sequence too long: 322 tokens. Comment ID: Ugz4IvCtIxS7_2upKDl4AaABAg"
+    },
+    {
+      "split": "train",
+      "comment_id": "UgwDVX8fJHqrBm_9XkV4AaABAg",
+      "error": "Sequence too long: 473 tokens. Comment ID: UgwDVX8fJHqrBm_9XkV4AaABAg"
+    },
+    {
+      "split": "val",
+      "comment_id": "UgxoJkXr0ECt3bXZrMN4AaABAg",
+      "error": "Sequence too long: 515 tokens. Comment ID: UgxoJkXr0ECt3bXZrMN4AaABAg"
+    },
+    {
+      "split": "test",
+      "comment_id": "Ugzkd0P4OlI47hWiXQV4AaABAg",
+      "error": "Sequence too long: 283 tokens. Comment ID: Ugzkd0P4OlI47hWiXQV4AaABAg"
+    },
+    {
+      "split": "test",
+      "comment_id": "UgysdS3xRqxf4YD_IoZ4AaABAg",
+      "error": "Sequence too long: 271 tokens. Comment ID: UgysdS3xRqxf4YD_IoZ4AaABAg"
+    },
+    {
+      "split": "test",
+      "comment_id": "UgwYFED3mqcdQzD8HC94AaABAg",
+      "error": "Sequence too long: 262 tokens. Comment ID: UgwYFED3mqcdQzD8HC94AaABAg"
+    }
+  ],
+  "removed_records": [
+    {
+      "split": "train",
+      "record": {
+        "comment_id": "UgzXbKI0ml-c1Wd9K7V4AaABAg",
+        "video_id": "l_uzEREOKfo",
+        "video_type": null,
+        "text": "Trở về ngày ôm bao mơ mộng trong tim\nThoáng chốc bỗng trở nên lặng im\nĐể cho anh thấy được lúc ấy, thế giới trong anh tựa như sáng lên\nKhi em vừa đến đây\nCả cơn giông bỗng hóa, mưa tạnh mây tan\nChỉ vì một câu nói: “Rằng em sẽ ở bên cạnh anh cho đến cuối cùng, ôm nhẹ cơn đau\"\n\n[Pre-Chorus: CONGB]\nVì anh chôn sâu nhiều ưu phiền trong mắt\nCon tim còn mang đầy vết cắt\nTừng đêm lẻ loi chờ mong\nVượt ngàn tâm tư mây giăng kín u sầu, chỉ còn anh với em\n\n\n\n Sasha Keable “tell me what you want” Official Lyrics & Meaning | Genius Verified\n\n[Chorus: Dương Domic, CONGB & buitruonglinh]\nKhi anh buông cả thế giới, em mang nụ cười đến với\nĐợi anh như mơ, êm đềm như thơ\nLà em đã sưởi ấm hy vọng trong trái tim anh\nCho ta thêm một thế giới, cùng nhau\nĐan chặt từng ước ao, cảm xúc dâng trào\nAnh đã tin vào tình yêu, giây phút ấy rực rỡ hơn bao điều\n\n[Verse 2: WEAN, CONGB, buitruonglinh, CONGB & Dương Domic]\nMưa còn rơi ở bên ngoài hiên, họ kêu mình điên vì do đêm ngày ca hát\nChỉ một mình mình ngồi yên nghe tiếng chim, anh feel nhạc (La-la)\nTìm về một vùng bình yên nơi không có chút ưu phiền\nNếu như anh không phiền em, thôi mời bé sang nơi đây cùng anh chơi\nNhìn hạt sương (Ooh-ah) ban mai kia long lanh (Ban mai, ooh-ah), mắt em kiêu sa và lấp lánh (Lấp lánh)\nTrọn đời về được cùng anh đi khắp muôn nơi trong lành\nVà cứ thế khúc hát đó cho tình yêu đôi ta chắp cánh\nXin người luôn giữ mãi một giấc mơ\n\n[Pre-Chorus: Dương Domic]\nVì anh chôn sâu nhiều ưu phiền trong mắt\nCon tim còn mang đầy vết cắt\nTừng đêm lẻ loi chờ mong\nMột ngày không mang tâm tư trĩu u sầu, bên cạnh em\n\n[Chorus: buitruonglinh, Dương Domic & CONGB]\nKhi anh buông cả thế giới, em mang nụ cười đến với\nĐợi anh như mơ, êm đềm như thơ\nLà em đã sưởi ấm hy vọng trong trái tim anh\nCho ta thêm một thế giới, cùng nhau\nĐan chặt từng ước ao, cảm xúc dâng trào\nAnh đã tin vào tình yêu, giây phút ấy rực rỡ hơn bao điều",
+        "opinions": []
+      }
+    },
+    {
+      "split": "train",
+      "record": {
+        "comment_id": "Ugyhj3q8q5AXjXKE2up4AaABAg",
+        "video_id": "l_uzEREOKfo",
+        "video_type": null,
+        "text": "Trở về ngày\nÔm bao mơ mộng trong tim\nThoáng chốc bỗng trở nên lặng im\nĐể cho anh thấy được lúc ấy\nThế giới trong anh tựa như sáng lên\nKhi em vừa đến đây\nCả cơn giông\nBỗng hóa mưa tạnh mây tan\nChỉ vì một câu nói\nRằng em sẽ ở bên cạnh anh\nCho đến cuối cùng, ôm nhẹ cơn đau\nVì anh chôn sâu\nNhiều ưu phiền trong mắt\nCon tim còn mang đầy vết cắt\nTừng đêm lẻ loi chờ mong\nVượt ngàn tâm tư\nMây giăng kín u sầu\nChỉ còn anh với em\nKhi anh buông cả thế giới\nEm mang nụ cười đến với\nĐời anh như mơ\nÊm đềm như thơ\nLà em đã sưởi ấm hy vọng\nTrong trái tim anh\nCho ta thêm một thế giới cùng nhau\nĐan chặt từng ước ao\nCảm xúc dâng trào\nAnh đã tin vào tình yêu\nGiây phút ấy rực rỡ hơn bao điều\nMưa còn rơi ở bên ngoài hiên\nHọ kêu mình điên\nVì do đêm ngày ca hát\nChỉ một mình mình ngồi yên\nNghe tiếng chim anh feel nhạc\nTìm về một vùng bình yên\nNơi không có chút ưu phiền\nNếu như anh không phiền em\nThôi mời bé sang nơi đây\nCùng anh chơi\nNhìn hạt sương ban mai kia long lanh\nMắt em kiêu sa và lấp lánh\nTrọn đời về được cùng anh\nĐi khắp muôn nơi trong lành\nVà cứ thế khúc hát đó\nCho tình yêu đôi ta chắp cánh\nXin người luôn giữ mãi một giấc mơ\nVì anh chôn sâu\nNhiều ưu phiền trong mắt\nCon tim còn mang đầy vết cắt\nTừng đêm lẻ loi chờ mong\nMột ngày không mang\nTâm tư trĩu u sầu\nBên cạnh em\nKhi anh buông cả thế giới\nEm mang nụ cười đến với\nĐời anh như mơ\nÊm đềm như thơ\nLà em đã sưởi ấm hy vọng\nTrong trái tim anh\nCho ta thêm một thế giới cùng nhau\nĐan chặt từng ước ao\nCảm xúc dâng trào\nAnh đã tin vào tình yêu\nGiây phút ấy rực rỡ hơn bao điều\nQuá nhiều lần buồn phiền, buồn phiền\nĐôi khi anh buông đi\nMất nụ cười thật hiền\nĐôi chân đôi tay anh đây\nĐang cuốn tìm vào đồng tiền\nĐôi khi bên trong con tim anh đây\nToàn là điều xấu xí\nĐến một ngày mình tìm được nàng\nBaby anh vui như thấy\nMình tìm được một cục vàng\nCon tim anh đây\nNhư đang kêu vang lên\nAnh đang kêu vang lên\nĐang kêu vang lên\nKhi anh buông cả thế giới\nEm mang nụ cười đến với\nĐời anh như mơ\nÊm đềm như thơ\nLà em đã sưởi ấm hy vọng\nTrong trái tim anh\nCho ta thêm một thế giới cùng nhau\nĐan chặt từng ước ao\nCảm xúc dâng trào\nAnh đã tin vào tình yêu\nGiây phút ấy rực rỡ hơn bao điều",
+        "opinions": []
+      }
+    },
+    {
+      "split": "train",
+      "record": {
+        "comment_id": "Ugz4IvCtIxS7_2upKDl4AaABAg",
+        "video_id": "io0CLX_ZStY",
+        "video_type": null,
+        "text": "Песню «REGRET» исполнили Куан Ап, Фап Кьеу, Али Хоанг Дуонг, Куанг Чунг и Лам Бао Нгок. Когда я впервые услышала эту песню, у меня пошли мурашки по коже. Все голоса сливаются в поистине великолепную песню. Тексты глубоки и трогают сердце слушателя. Это была команда, за которую я беспокоился больше всего, но они выступили лучше, чем ожидалось, и были достаточно хороши, чтобы занять первое место.",
+        "opinions": []
+      }
+    },
+    {
+      "split": "train",
+      "record": {
+        "comment_id": "UgwDVX8fJHqrBm_9XkV4AaABAg",
+        "video_id": "io0CLX_ZStY",
+        "video_type": null,
+        "text": "Ο Quan A.P είναι πραγματικά ένας σπουδαίος καλλιτέχνης. Η φωνή του δεν είναι μόνο γλυκιά, αλλά και δυνατή και συναισθηματική, κάνοντας τους ακροατές να αισθάνονται υπέροχοι. Κάθε φορά που εμφανίζεται ο Quan A.P, φέρνει μια μοναδική αυτοπεποίθηση και στυλ, κάνοντας το κοινό να μην μπορεί να πάρει τα μάτια του από πάνω του. Άλλωστε, η όμορφη και φιλική του εμφάνιση είναι επίσης ένα μεγάλο συν, που τον κάνει πιο ελκυστικό στα μάτια των θαυμαστών. Όχι μόνο ταλαντούχος, ο Quan A.P παραμένει πάντα ταπεινός και φιλικός, πάντα φροντίζοντας και αγαπώντας τους θαυμαστές του.",
+        "opinions": []
+      }
+    },
+    {
+      "split": "val",
+      "record": {
+        "comment_id": "UgxoJkXr0ECt3bXZrMN4AaABAg",
+        "video_id": "l_uzEREOKfo",
+        "video_type": null,
+        "text": "Trở về ngày\nÔm bao mơ mộng trong tim\nThoáng chốc bỗng trở nên lặng im\nĐể cho anh thấy được lúc ấy\nThế giới trong anh tựa như sáng lên\nKhi em vừa đến đây\nCả cơn giông\nBỗng hóa mưa tạnh mây tan\nChỉ vì một câu nói\nRằng em sẽ ở bên cạnh anh\nCho đến cuối cùng, ôm nhẹ cơn đau\nVì anh chôn sâu\nNhiều ưu phiền trong mắt\nCon tim còn mang đầy vết cắt\nTừng đêm lẻ loi chờ mong\nVượt ngàn tâm tư\nMây giăng kín u sầu\nChỉ còn anh với em\nKhi anh buông cả thế giới\nEm mang nụ cười đến với\nĐời anh như mơ\nÊm đềm như thơ\nLà em đã sưởi ấm hy vọng\nTrong trái tim anh\nCho ta thêm một thế giới cùng nhau\nĐan chặt từng ước ao\nCảm xúc dâng trào\nAnh đã tin vào tình yêu\nGiây phút ấy rực rỡ hơn bao điều\nMưa còn rơi ở bên ngoài hiên\nHọ kêu mình điên\nVì do đêm ngày ca hát\nChỉ một mình mình ngồi yên\nNghe tiếng chim anh feel nhạc\nTìm về một vùng bình yên\nNơi không có chút ưu phiền\nNếu như anh không phiền em\nThôi mời bé sang nơi đây\nCùng anh chơi\nNhìn hạt sương ban mai kia long lanh\nMắt em kiêu sa và lấp lánh\nTrọn đời về được cùng anh\nĐi khắp muôn nơi trong lành\nVà cứ thế khúc hát đó\nCho tình yêu đôi ta chắp cánh\nXin người luôn giữ mãi một giấc mơ\nVì anh chôn sâu\nNhiều ưu phiền trong mắt\nCon tim còn mang đầy vết cắt\nTừng đêm lẻ loi chờ mong\nMột ngày không mang\nTâm tư trĩu u sầu\nBên cạnh em\nKhi anh buông cả thế giới\nEm mang nụ cười đến với\nĐời anh như mơ\nÊm đềm như thơ\nLà em đã sưởi ấm hy vọng\nTrong trái tim anh\nCho ta thêm một thế giới cùng nhau\nĐan chặt từng ước ao\nCảm xúc dâng trào\nAnh đã tin vào tình yêu\nGiây phút ấy rực rỡ hơn bao điều\nQuá nhiều lần buồn phiền, buồn phiền\nĐôi khi anh buông đi\nMất nụ cười thật hiền\nĐôi chân đôi tay anh đây\nĐang cuốn tìm vào đồng tiền\nĐôi khi bên trong con tim anh đây\nToàn là điều xấu xí\nĐến một ngày mình tìm được nàng\nBaby anh vui như thấy\nMình tìm được một cục vàng\nCon tim anh đây\nNhư đang kêu vang lên\nAnh đang kêu vang lên\nĐang kêu vang lên\nKhi anh buông cả thế giới\nEm mang nụ cười đến với\nĐời anh như mơ\nÊm đềm như thơ\nLà em đã sưởi ấm hy vọng\nTrong trái tim anh\nCho ta thêm một thế giới cùng nhau\nĐan chặt từng ước ao\nCảm xúc dâng trào\nAnh đã tin vào tình yêu\nGiây phút ấy rực rỡ hơn bao điều",
+        "opinions": []
+      }
+    },
+    {
+      "split": "test",
+      "record": {
+        "comment_id": "Ugzkd0P4OlI47hWiXQV4AaABAg",
+        "video_id": "io0CLX_ZStY",
+        "video_type": null,
+        "text": "\"गर्व\" भयानक है, पूरी टीम और एलबीएन बहुत अद्भुत हैं, जब भी मैं इसे सुनता हूं तो मेरे रोंगटे खड़े हो जाते हैं, मेरी आंखें खुली रह जाती हैं, मेरे लिए यह टीम सबसे अग्रणी टीम है जो सर्वश्रेष्ठ क्षेत्र से बाहर आई है। पूरी टीम के लिए तालियाँ। यह गाना इस मायने में अनोखा है कि इसमें स्वर के रंग बहुत ही सहजता और सुखद तरीके से एक-दूसरे के साथ बदलते और गुंथते हैं।",
+        "opinions": []
+      }
+    },
+    {
+      "split": "test",
+      "record": {
+        "comment_id": "UgysdS3xRqxf4YD_IoZ4AaABAg",
+        "video_id": "io0CLX_ZStY",
+        "video_type": null,
+        "text": "การแร็พของ Quan A.P ก็น่าประทับใจเช่นกัน! สไตล์แร็พของเขาทั้งนุ่มนวลและทรงพลัง สร้างจุดเด่นที่เป็นเอกลักษณ์ให้กับเพลงของเขา ท่อนแร็พดำเนินไปอย่างเป็นธรรมชาติและเต็มไปด้วยอารมณ์ ทำให้ผู้ฟังชื่นชม Quan A.P มีความสามารถรอบด้านอย่างแท้จริง เขาไม่เพียงแต่ร้องเพลงได้ดี แต่ยังแร็พได้ดีอีกด้วย!",
+        "opinions": []
+      }
+    },
+    {
+      "split": "test",
+      "record": {
+        "comment_id": "UgwYFED3mqcdQzD8HC94AaABAg",
+        "video_id": "io0CLX_ZStY",
+        "video_type": null,
+        "text": "«Proud» ужасен, вся команда и LBN такие потрясающие, у меня мурашки по коже каждый раз, когда я его слышу, глаза широко открыты, для меня эта команда — самая новаторская команда, вышедшая из лучшей зоны. Аплодисменты всей команды. Эта песня уникальна тем, что вокальные краски очень плавно и приятно чередуются и переплетаются.",
+        "opinions": []
+      }
+    }
+  ]
+}

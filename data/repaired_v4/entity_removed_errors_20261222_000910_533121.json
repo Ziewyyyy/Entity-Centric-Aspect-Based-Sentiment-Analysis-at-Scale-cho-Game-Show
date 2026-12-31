@@ -1,0 +1,87 @@
+[
+  {
+    "split": "train",
+    "comment_id": "UgzBI3Hd840uBdYG94x4AaABAg",
+    "error": "Sequence length 407 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "train",
+    "comment_id": "UgyiPpNRKl7bd__WHcp4AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': '全A', 'start': 0, 'end': 2}, entity={'text': 'A.P', 'start': 1, 'end': 4, 'type': 'ARTIST'}"
+  },
+  {
+    "split": "train",
+    "comment_id": "UgzXbKI0ml-c1Wd9K7V4AaABAg",
+    "error": "Sequence length 526 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "train",
+    "comment_id": "UgxkZ-xykKHqbVkeNs54AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': 'P的rap也非常令人印象深刻', 'start': 7, 'end': 21}, entity={'text': 'Quan A.P', 'start': 0, 'end': 8, 'type': 'ARTIST'}"
+  },
+  {
+    "split": "train",
+    "comment_id": "Ugyse5Tzn9O1I2-hUbh4AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': 'Congbvà', 'start': 0, 'end': 7}, entity={'text': 'Congb', 'start': 0, 'end': 5, 'type': 'ARTIST'}"
+  },
+  {
+    "split": "train",
+    "comment_id": "Ugyhj3q8q5AXjXKE2up4AaABAg",
+    "error": "Sequence length 515 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "train",
+    "comment_id": "Ugy2IB4e_Zdw-JGZegF4AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': 'Kieu唱歌很好聽', 'start': 84, 'end': 93}, entity={'text': 'Phap Kieu', 'start': 79, 'end': 88, 'type': 'ARTIST'}"
+  },
+  {
+    "split": "train",
+    "comment_id": "Ugz4IvCtIxS7_2upKDl4AaABAg",
+    "error": "Sequence length 322 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "train",
+    "comment_id": "UgwDVX8fJHqrBm_9XkV4AaABAg",
+    "error": "Sequence length 473 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "train",
+    "comment_id": "UgwYLLUaHlSvWlWeIw14AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': 'Ngoc은', 'start': 8, 'end': 13}, entity={'text': 'Lam Bao Ngoc', 'start': 0, 'end': 12, 'type': 'ARTIST'}"
+  },
+  {
+    "split": "val",
+    "comment_id": "UgxoJkXr0ECt3bXZrMN4AaABAg",
+    "error": "Sequence length 515 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "val",
+    "comment_id": "UgxPciBWI_dfqP9TWmN4AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': 'およびゲストのLâm', 'start': 46, 'end': 56}, entity={'text': 'Lâm Bảo Ngọc', 'start': 53, 'end': 65, 'type': 'ARTIST'}"
+  },
+  {
+    "split": "test",
+    "comment_id": "Ugzkd0P4OlI47hWiXQV4AaABAg",
+    "error": "Sequence length 283 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "test",
+    "comment_id": "UgysdS3xRqxf4YD_IoZ4AaABAg",
+    "error": "Sequence length 271 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "test",
+    "comment_id": "UgwYFED3mqcdQzD8HC94AaABAg",
+    "error": "Sequence length 262 exceeds MAX_LENGTH=256"
+  },
+  {
+    "split": "test",
+    "comment_id": "UgxQ248J9tWVC9A-gxd4AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': 'ALi와', 'start': 108, 'end': 112}, entity={'text': 'ALi', 'start': 108, 'end': 111, 'type': 'ARTIST'}"
+  },
+  {
+    "split": "test",
+    "comment_id": "UgzxD3B7P5WEbVchHMt4AaABAg",
+    "error": "Entity boundary falls inside a token: token={'text': 'およびゲストのLâm', 'start': 46, 'end': 56}, entity={'text': 'Lâm Bảo Ngọc', 'start': 53, 'end': 65, 'type': 'ARTIST'}"
+  }
+]

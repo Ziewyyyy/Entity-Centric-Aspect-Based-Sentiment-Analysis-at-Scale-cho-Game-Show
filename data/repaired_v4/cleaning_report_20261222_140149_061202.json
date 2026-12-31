@@ -1,0 +1,82 @@
+{
+  "mode": "apply",
+  "removed_ids": {},
+  "unexpected_errors": [],
+  "files": {
+    "entity/test": {
+      "before": 440,
+      "after": 440,
+      "removed": 0
+    },
+    "entity/val": {
+      "before": 438,
+      "after": 438,
+      "removed": 0
+    },
+    "entity/train": {
+      "before": 2047,
+      "after": 2047,
+      "removed": 0
+    },
+    "opinion/test": {
+      "before": 440,
+      "after": 440,
+      "removed": 0
+    },
+    "opinion/val": {
+      "before": 438,
+      "after": 438,
+      "removed": 0
+    },
+    "opinion/train": {
+      "before": 2047,
+      "after": 2047,
+      "removed": 0
+    },
+    "relation/test": {
+      "before": 440,
+      "after": 440,
+      "removed": 0
+    },
+    "relation/val": {
+      "before": 438,
+      "after": 438,
+      "removed": 0
+    },
+    "relation/train": {
+      "before": 2047,
+      "after": 2047,
+      "removed": 0
+    },
+    "aspect/test": {
+      "before": 545,
+      "after": 545,
+      "removed": 0
+    },
+    "aspect/val": {
+      "before": 603,
+      "after": 603,
+      "removed": 0
+    },
+    "aspect/train": {
+      "before": 2789,
+      "after": 2789,
+      "removed": 0
+    },
+    "sentiment/test": {
+      "before": 545,
+      "after": 545,
+      "removed": 0
+    },
+    "sentiment/val": {
+      "before": 603,
+      "after": 603,
+      "removed": 0
+    },
+    "sentiment/train": {
+      "before": 2789,
+      "after": 2789,
+      "removed": 0
+    }
+  }
+}

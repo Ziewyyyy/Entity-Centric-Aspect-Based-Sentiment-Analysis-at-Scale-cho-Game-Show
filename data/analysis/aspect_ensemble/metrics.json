@@ -1,0 +1,201 @@
+{
+  "task": "aspect",
+  "method": "weighted_soft_voting",
+  "labels": [
+    "VOCAL",
+    "DANCE",
+    "PERFORMANCE",
+    "VISUAL",
+    "PERSONALITY",
+    "INTERACTION",
+    "CONTENT",
+    "PRODUCTION",
+    "GENERAL",
+    "POPULARITY",
+    "AWARD_RESULT"
+  ],
+  "weights": {
+    "phobert": 0.5,
+    "svm": 0.0,
+    "lightgbm": 0.5
+  },
+  "svm_score_temperature": 1.0,
+  "weight_selection": "validation_macro_f1_grid_search",
+  "validation": {
+    "accuracy": 0.7645107794361525,
+    "macro_f1": 0.7525243883497642,
+    "weighted_f1": 0.763763854609905,
+    "classification_report": {
+      "VOCAL": {
+        "precision": 0.9058823529411765,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.875,
+        "support": 91.0
+      },
+      "DANCE": {
+        "precision": 0.9333333333333333,
+        "recall": 0.875,
+        "f1-score": 0.9032258064516129,
+        "support": 16.0
+      },
+      "PERFORMANCE": {
+        "precision": 0.6216216216216216,
+        "recall": 0.5897435897435898,
+        "f1-score": 0.6052631578947368,
+        "support": 39.0
+      },
+      "VISUAL": {
+        "precision": 0.8,
+        "recall": 0.8163265306122449,
+        "f1-score": 0.8080808080808081,
+        "support": 49.0
+      },
+      "PERSONALITY": {
+        "precision": 0.6764705882352942,
+        "recall": 0.7931034482758621,
+        "f1-score": 0.7301587301587301,
+        "support": 29.0
+      },
+      "INTERACTION": {
+        "precision": 0.775,
+        "recall": 0.5849056603773585,
+        "f1-score": 0.6666666666666666,
+        "support": 53.0
+      },
+      "CONTENT": {
+        "precision": 0.6176470588235294,
+        "recall": 0.6461538461538462,
+        "f1-score": 0.631578947368421,
+        "support": 65.0
+      },
+      "PRODUCTION": {
+        "precision": 0.8285714285714286,
+        "recall": 0.725,
+        "f1-score": 0.7733333333333333,
+        "support": 40.0
+      },
+      "GENERAL": {
+        "precision": 0.7559808612440191,
+        "recall": 0.8404255319148937,
+        "f1-score": 0.7959697732997482,
+        "support": 188.0
+      },
+      "POPULARITY": {
+        "precision": 0.8181818181818182,
+        "recall": 0.75,
+        "f1-score": 0.782608695652174,
+        "support": 24.0
+      },
+      "AWARD_RESULT": {
+        "precision": 0.75,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7058823529411765,
+        "support": 9.0
+      },
+      "accuracy": 0.7645107794361525,
+      "macro avg": {
+        "precision": 0.7711535511774747,
+        "recall": 0.739407192718028,
+        "f1-score": 0.7525243883497642,
+        "support": 603.0
+      },
+      "weighted avg": {
+        "precision": 0.768333663797136,
+        "recall": 0.7645107794361525,
+        "f1-score": 0.763763854609905,
+        "support": 603.0
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.7926605504587156,
+    "macro_f1": 0.8080203481853893,
+    "weighted_f1": 0.7921052577635487,
+    "classification_report": {
+      "VOCAL": {
+        "precision": 0.9012345679012346,
+        "recall": 0.9012345679012346,
+        "f1-score": 0.9012345679012346,
+        "support": 81.0
+      },
+      "DANCE": {
+        "precision": 0.9375,
+        "recall": 0.9375,
+        "f1-score": 0.9375,
+        "support": 16.0
+      },
+      "PERFORMANCE": {
+        "precision": 0.68,
+        "recall": 0.7083333333333334,
+        "f1-score": 0.6938775510204082,
+        "support": 24.0
+      },
+      "VISUAL": {
+        "precision": 0.7872340425531915,
+        "recall": 0.8604651162790697,
+        "f1-score": 0.8222222222222222,
+        "support": 43.0
+      },
+      "PERSONALITY": {
+        "precision": 0.7692307692307693,
+        "recall": 0.8,
+        "f1-score": 0.7843137254901961,
+        "support": 25.0
+      },
+      "INTERACTION": {
+        "precision": 0.6585365853658537,
+        "recall": 0.6,
+        "f1-score": 0.627906976744186,
+        "support": 45.0
+      },
+      "CONTENT": {
+        "precision": 0.7761194029850746,
+        "recall": 0.7027027027027027,
+        "f1-score": 0.7375886524822695,
+        "support": 74.0
+      },
+      "PRODUCTION": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8888888888888888,
+        "support": 27.0
+      },
+      "GENERAL": {
+        "precision": 0.7456647398843931,
+        "recall": 0.7865853658536586,
+        "f1-score": 0.7655786350148368,
+        "support": 164.0
+      },
+      "POPULARITY": {
+        "precision": 0.9523809523809523,
+        "recall": 0.7692307692307693,
+        "f1-score": 0.851063829787234,
+        "support": 26.0
+      },
+      "AWARD_RESULT": {
+        "precision": 0.8571428571428571,
+        "recall": 0.9,
+        "f1-score": 0.8780487804878049,
+        "support": 20.0
+      },
+      "accuracy": 0.7926605504587156,
+      "macro avg": {
+        "precision": 0.8139938914848378,
+        "recall": 0.8049946131081506,
+        "f1-score": 0.8080203481853893,
+        "support": 545.0
+      },
+      "weighted avg": {
+        "precision": 0.7938763201260877,
+        "recall": 0.7926605504587156,
+        "f1-score": 0.7921052577635487,
+        "support": 545.0
+      }
+    }
+  },
+  "sample_counts": {
+    "train": 2789,
+    "validation": 603,
+    "test": 545
+  }
+}

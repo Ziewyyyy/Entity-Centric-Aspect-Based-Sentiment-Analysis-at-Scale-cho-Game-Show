@@ -1,0 +1,24 @@
+{
+  "model_name": "vinai/phobert-base-v2",
+  "labels": [
+    "NEG",
+    "NEU",
+    "POS"
+  ],
+  "max_length": 192,
+  "epochs": 5,
+  "batch_size": 4,
+  "gradient_accumulation": 2,
+  "learning_rate": 2e-05,
+  "weight_mode": "none",
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "train_samples": 3673,
+  "val_samples": 619,
+  "test_samples": 585,
+  "best_checkpoint": "D:\\Entity-Centric-Aspect-Based-Sentiment-Analysis-at-Scale-cho-Game-Show\\models\\oversampling_v5\\oversampled\\sentiment_phobert\\checkpoints\\checkpoint-460",
+  "best_metric": 0.8614617896281412
+}

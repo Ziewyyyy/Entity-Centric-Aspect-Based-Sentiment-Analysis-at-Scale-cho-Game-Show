@@ -1,0 +1,81 @@
+{
+  "file": "data\\repaired_v4\\opinion\\train.jsonl",
+  "total_rows": 2186,
+  "duplicate_text_groups": 2,
+  "duplicate_comment_ids": 0,
+  "groups": [
+    {
+      "group_id": "0c731860763ecc89cc6143419396a8137a9e66ae5820429cfe3e07aeabcec1b2",
+      "records": [
+        {
+          "line": 464,
+          "comment_id": "Ugx0ywztKTUDSEe4uRJ4AaABAg",
+          "text": "Hay nha",
+          "row": {
+            "comment_id": "Ugx0ywztKTUDSEe4uRJ4AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "Hay nha",
+            "opinions": [
+              {
+                "text": "Hay nha",
+                "start": 0,
+                "end": 7
+              }
+            ]
+          }
+        },
+        {
+          "line": 809,
+          "comment_id": "UgwMq_JazZGWvoPcMex4AaABAg",
+          "text": "hay nha",
+          "row": {
+            "comment_id": "UgwMq_JazZGWvoPcMex4AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "hay nha",
+            "opinions": [
+              {
+                "text": "hay nha",
+                "start": 0,
+                "end": 7
+              }
+            ]
+          }
+        }
+      ],
+      "distinct_ids": 2
+    },
+    {
+      "group_id": "d2fb476ee54429702e3baac4fd98ab1c171c6688ee446da2569495fab369c705",
+      "records": [
+        {
+          "line": 549,
+          "comment_id": "UgwtGVPJbp3lBi0b9_R4AaABAg",
+          "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\nVu Thao My",
+          "row": {
+            "comment_id": "UgwtGVPJbp3lBi0b9_R4AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\nVu Thao My",
+            "opinions": []
+          }
+        },
+        {
+          "line": 1942,
+          "comment_id": "UgwFSCrNzZaj7lwb_454AaABAg",
+          "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\r\nVu Thao My",
+          "row": {
+            "comment_id": "UgwFSCrNzZaj7lwb_454AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\r\nVu Thao My",
+            "opinions": []
+          }
+        }
+      ],
+      "distinct_ids": 2
+    }
+  ],
+  "duplicate_ids": {}
+}

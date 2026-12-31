@@ -1,0 +1,151 @@
+{
+  "file": "data\\repaired_v4\\relation\\train.jsonl",
+  "total_rows": 2186,
+  "duplicate_text_groups": 2,
+  "duplicate_comment_ids": 0,
+  "groups": [
+    {
+      "group_id": "0c731860763ecc89cc6143419396a8137a9e66ae5820429cfe3e07aeabcec1b2",
+      "records": [
+        {
+          "line": 464,
+          "comment_id": "Ugx0ywztKTUDSEe4uRJ4AaABAg",
+          "text": "Hay nha",
+          "row": {
+            "comment_id": "Ugx0ywztKTUDSEe4uRJ4AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "Hay nha",
+            "entities": [],
+            "opinions": [
+              {
+                "text": "Hay nha",
+                "start": 0,
+                "end": 7
+              }
+            ],
+            "relations": []
+          }
+        },
+        {
+          "line": 809,
+          "comment_id": "UgwMq_JazZGWvoPcMex4AaABAg",
+          "text": "hay nha",
+          "row": {
+            "comment_id": "UgwMq_JazZGWvoPcMex4AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "hay nha",
+            "entities": [],
+            "opinions": [
+              {
+                "text": "hay nha",
+                "start": 0,
+                "end": 7
+              }
+            ],
+            "relations": []
+          }
+        }
+      ],
+      "distinct_ids": 2
+    },
+    {
+      "group_id": "d2fb476ee54429702e3baac4fd98ab1c171c6688ee446da2569495fab369c705",
+      "records": [
+        {
+          "line": 549,
+          "comment_id": "UgwtGVPJbp3lBi0b9_R4AaABAg",
+          "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\nVu Thao My",
+          "row": {
+            "comment_id": "UgwtGVPJbp3lBi0b9_R4AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\nVu Thao My",
+            "entities": [
+              {
+                "text": "Isaac",
+                "start": 0,
+                "end": 5,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Gin Tuấn Kiệt",
+                "start": 7,
+                "end": 20,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Negav",
+                "start": 22,
+                "end": 27,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Hurrykng",
+                "start": 29,
+                "end": 37,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Vu Thao My",
+                "start": 38,
+                "end": 48,
+                "type": "ARTIST"
+              }
+            ],
+            "opinions": [],
+            "relations": []
+          }
+        },
+        {
+          "line": 1942,
+          "comment_id": "UgwFSCrNzZaj7lwb_454AaABAg",
+          "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\r\nVu Thao My",
+          "row": {
+            "comment_id": "UgwFSCrNzZaj7lwb_454AaABAg",
+            "video_id": "-oBZcveRsBs",
+            "video_type": null,
+            "text": "Isaac, Gin Tuấn Kiệt, Negav, Hurrykng\r\nVu Thao My",
+            "entities": [
+              {
+                "text": "Isaac",
+                "start": 0,
+                "end": 5,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Gin Tuấn Kiệt",
+                "start": 7,
+                "end": 20,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Negav",
+                "start": 22,
+                "end": 27,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Hurrykng",
+                "start": 29,
+                "end": 37,
+                "type": "ARTIST"
+              },
+              {
+                "text": "Vu Thao My",
+                "start": 39,
+                "end": 49,
+                "type": "ARTIST"
+              }
+            ],
+            "opinions": [],
+            "relations": []
+          }
+        }
+      ],
+      "distinct_ids": 2
+    }
+  ],
+  "duplicate_ids": {}
+}

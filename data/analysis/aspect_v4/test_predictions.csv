@@ -1,0 +1,651 @@
+﻿comment_id,text,opinion,start,end,gold_aspect,predicted_aspect,correct
+manual_team_0003,"Cả team Ngạo nghễ hôm nay phối hợp ăn ý ghê, nhìn không có điểm nào để chê",ăn ý,35,39,INTERACTION,INTERACTION,True
+manual_team_0003,"Cả team Ngạo nghễ hôm nay phối hợp ăn ý ghê, nhìn không có điểm nào để chê",không có điểm nào để chê,50,74,GENERAL,INTERACTION,False
+manual_team_0012,"Vote team Ngạo nghễ nha mọi người, xứng đáng lắm",xứng đáng,35,44,GENERAL,AWARD_RESULT,False
+manual_team_0017,"Team Ngạo nghễ đẳng cấp thật sự, team nào đứng cạnh cũng bị lép vế",đẳng cấp,15,23,GENERAL,GENERAL,True
+manual_team_0018,"Team Secret bí ẩn đúng như tên, mê concept này quá",bí ẩn,12,17,VISUAL,GENERAL,False
+manual_team_0018,"Team Secret bí ẩn đúng như tên, mê concept này quá",mê,32,34,VISUAL,INTERACTION,False
+manual_team_0034,"Ủng hộ team Secret hết mình, tụi nó cân cả sân khấu",cân cả sân khấu,36,51,PERFORMANCE,PERFORMANCE,True
+manual_team_0038,"Team Ngáo ngơ hôm nay hơi lố, xem thấy nhây quá",hơi lố,22,28,CONTENT,PERFORMANCE,False
+manual_team_0038,"Team Ngáo ngơ hôm nay hơi lố, xem thấy nhây quá",nhây quá,39,47,GENERAL,CONTENT,False
+manual_team_0042,"Team Ngáo ngơ xứng đáng top 1 về độ vui, không đối thủ",không đối thủ,41,54,INTERACTION,GENERAL,False
+manual_team_0042,"Team Ngáo ngơ xứng đáng top 1 về độ vui, không đối thủ",xứng đáng top 1,14,29,GENERAL,AWARD_RESULT,False
+manual_team_0051,Nhìn team Ngáo ngơ diễn thấy tụi nó thật sự thân nhau,thân nhau,44,53,PERSONALITY,INTERACTION,False
+manual_team_0052,"Team I'M THINKING ABOUT YOU nghe ngọt như kẹo, mê mẩn luôn",ngọt như kẹo,33,45,VOCAL,VOCAL,True
+manual_team_0052,"Team I'M THINKING ABOUT YOU nghe ngọt như kẹo, mê mẩn luôn",mê mẩn luôn,47,58,GENERAL,VOCAL,False
+manual_team_0066,Nhìn team I'M THINKING ABOUT YOU diễn mà thấy tình bạn đẹp,đẹp,55,58,PERSONALITY,PERSONALITY,True
+manual_team_0085,"Team ICON diễn đúng chất, hai người mà cân cả sân khấu",đúng chất,15,24,GENERAL,PERFORMANCE,False
+UgxfMgAL5GGBE7w4qDJ4AaABAg,Hay,Hay,0,3,GENERAL,GENERAL,True
+UgwgwYRFd8sMegRwbb54AaABAg,"Bài này nghe sĩ thật sự, mỗi lần thắng một cái gì đó mà bật bài này lên thì phải gọi là sĩ vương",nghe sĩ thật sự,8,23,GENERAL,GENERAL,True
+UgwgwYRFd8sMegRwbb54AaABAg,"Bài này nghe sĩ thật sự, mỗi lần thắng một cái gì đó mà bật bài này lên thì phải gọi là sĩ vương",mỗi lần thắng một cái gì đó mà bật bài này lên thì phải gọi là sĩ vương,25,96,CONTENT,GENERAL,False
+Ugw4lfNPqGJAhnhrTfx4AaABAg,sao nghe giong bai idol cua bts v ta :>>>>>>,nghe giong bai idol cua bts,4,31,CONTENT,CONTENT,True
+Ugxd6SAVZiJmxJGp4jl4AaABAg,Iu quáaaaa❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤,Iu quáaaaa,0,10,GENERAL,INTERACTION,False
+UgzRzD0zLptuaGqO5GJ4AaABAg,1:32 hay nhất,hay nhất,5,13,GENERAL,GENERAL,True
+UgyI0NZcURrZOfKl_tZ4AaABAg,Mãi yêu Rhyder❤❤❤❤❤,Mãi yêu,0,7,GENERAL,INTERACTION,False
+UgwghLsd4fG1yZZNFRp4AaABAg,"Bài này nghe đã gì đâu, khuấy động không khí lắm luôn,hợp với Concert",nghe đã gì đâu,8,22,GENERAL,GENERAL,True
+UgwghLsd4fG1yZZNFRp4AaABAg,"Bài này nghe đã gì đâu, khuấy động không khí lắm luôn,hợp với Concert",hợp với Concert,54,69,GENERAL,GENERAL,True
+UgwghLsd4fG1yZZNFRp4AaABAg,"Bài này nghe đã gì đâu, khuấy động không khí lắm luôn,hợp với Concert",khuấy động không khí lắm luôn,24,53,GENERAL,GENERAL,True
+UgwSbHj2qtNZ_dzmkoF4AaABAg,30.341M +201k so vs tháng trc,30.341M +201k so vs tháng trc,0,29,POPULARITY,POPULARITY,True
+UgwORUNkCnRJjwaRAbp4AaABAg,Đoạn rap của Tlinh hay quá,hay quá,19,26,VOCAL,CONTENT,False
+UgyTCtfVpdbINtKWkoB4AaABAg,say hi mãi đỉnh mong có mùa 3,mãi đỉnh,7,15,GENERAL,GENERAL,True
+UgyS8Mfd57bTCNNsWXx4AaABAg,mê đoạn đức phúc thế nhờ,mê,0,2,GENERAL,CONTENT,False
+UgwanRI4lur1OIWD74l4AaABAg,tui bị nghiện rùi ai giống tui giở tay🙋‍♀️🙋‍♂️,bị nghiện,4,13,GENERAL,GENERAL,True
+UgwB36Wi4d9aKW-GZEh4AaABAg,nghe phần hùng huỳnh hay vãi,hay vãi,21,28,GENERAL,CONTENT,False
+UgyHS8fdM8qMXNLQAFt4AaABAg,Rai đơ hát hay đó,hay,11,14,VOCAL,VOCAL,True
+UgyLx6JntfRUrm0cXZl4AaABAg,awesome song,awesome,0,7,GENERAL,GENERAL,True
+UgwwP48evI7YW3CQS154AaABAg,lên 30M nào,lên 30M,0,7,POPULARITY,POPULARITY,True
+UgwubmXUjwSMGsvM3mV4AaABAg,Secret t o p 21 Vpop 2026 r oh yeah,t o p 21 Vpop 2026,7,25,POPULARITY,GENERAL,False
+UgyXyWEebUrL7koL5I14AaABAg,"Cầu mong bài này đc 1 vị trí ở làn sóng xanh năm nay vì nó rất đặc biệt, có tính đột phá về thể loại so với thị trường chung hiện nay",đc 1 vị trí ở làn sóng xanh,17,44,POPULARITY,POPULARITY,True
+UgyXyWEebUrL7koL5I14AaABAg,"Cầu mong bài này đc 1 vị trí ở làn sóng xanh năm nay vì nó rất đặc biệt, có tính đột phá về thể loại so với thị trường chung hiện nay",rất đặc biệt,59,71,GENERAL,GENERAL,True
+UgyXyWEebUrL7koL5I14AaABAg,"Cầu mong bài này đc 1 vị trí ở làn sóng xanh năm nay vì nó rất đặc biệt, có tính đột phá về thể loại so với thị trường chung hiện nay",có tính đột phá về thể loại,73,100,GENERAL,GENERAL,True
+Ugxg4QAryJKmbOzYVh54AaABAg,Nhạc quá hay nghe hoài ko chán,nghe hoài ko chán,13,30,GENERAL,GENERAL,True
+Ugxg4QAryJKmbOzYVh54AaABAg,Nhạc quá hay nghe hoài ko chán,quá hay,5,12,GENERAL,GENERAL,True
+UgwqJq1SiFY4qCbZTa94AaABAg,happy 21m,happy 21m,0,9,POPULARITY,POPULARITY,True
+UgzeJvefp5v2X6T_lkx4AaABAg,Wren’s part nghe la ma hay wa ta.,hay wa ta,23,32,GENERAL,CONTENT,False
+UgwY9tvcoiswYJ2xPyN4AaABAg,"Mấy nay như rùa bò v huhu, xem số liệu hằng ngày xót quá",xót quá,49,56,POPULARITY,CONTENT,False
+UgxUqiDLxoJUiPDU4o14AaABAg,"Xứng đáng The Hit Icon, ko có j f bàn cãi >.<",Xứng đáng The Hit,0,17,POPULARITY,GENERAL,False
+UgxZE0Pe9RPAckBboUJ4AaABAg,"HAPPY 20,8M","20,8M",6,11,POPULARITY,POPULARITY,True
+UgxZpcnGJ0M8IbS0WEJ4AaABAg,51.371M +452k so vs tháng trc,51.371M +452k,0,13,POPULARITY,POPULARITY,True
+Ugx7yJDvyO7kI2UcQp14AaABAg,Đẹp trai quá cơ ❤,Đẹp trai quá,0,12,VISUAL,VISUAL,True
+Ugx6Ox0_TSeMyciHRkV4AaABAg,Iu cai team Ngáo Ngơ íiii,Iu,0,2,GENERAL,INTERACTION,False
+UgxievXBOH8buUvS_bx4AaABAg,"Lụy nhóm này quá, ngày nào cũng phải nghe, nhạc quá hayyy",Lụy,0,3,GENERAL,INTERACTION,False
+UgxievXBOH8buUvS_bx4AaABAg,"Lụy nhóm này quá, ngày nào cũng phải nghe, nhạc quá hayyy",quá hayyy,48,57,GENERAL,GENERAL,True
+Ugx6d7h1dyNYXz9zc6p4AaABAg,"Ver rap của HIEUTHUHAI hay quá, cơ mà nhìn Hiếu nhảy mắc cười ghê",hay quá,23,30,VOCAL,VOCAL,True
+Ugx6d7h1dyNYXz9zc6p4AaABAg,"Ver rap của HIEUTHUHAI hay quá, cơ mà nhìn Hiếu nhảy mắc cười ghê",mắc cười ghê,53,65,PERFORMANCE,DANCE,False
+UgzYyQpFMxBEvvXS_6x4AaABAg,Đức Phúc của tui mãi đỉnh❤❤❤,mãi đỉnh,17,25,GENERAL,GENERAL,True
+UgzsHKKvD8erPP_IUtJ4AaABAg,"Ver rap của Hiếu nghe hay ghê, hóng dc thấy bài này trên sk concer , chắc bùng nổ lắm đây",hay ghê,22,29,VOCAL,VOCAL,True
+UgzsHKKvD8erPP_IUtJ4AaABAg,"Ver rap của Hiếu nghe hay ghê, hóng dc thấy bài này trên sk concer , chắc bùng nổ lắm đây",bùng nổ lắm,74,85,VOCAL,VOCAL,True
+UgxID54ONe-Q4PIFYE14AaABAg,"Ôn bài trước khi mùa 2 live 1 chiếu, live 1 mùa đầu mãi là huyền thoại, toàn nhạc catchy",catchy,82,88,PRODUCTION,GENERAL,False
+UgyougUjhO9XdxfO2_d4AaABAg,Đức Phúc hát hay quá tr,hay quá tr,13,23,VOCAL,VOCAL,True
+UgwW09KQxjZUAe5OhXB4AaABAg,Như cãi nhau vậy rap k nghe gì,Như cãi nhau,0,12,VOCAL,VOCAL,True
+UgwW09KQxjZUAe5OhXB4AaABAg,Như cãi nhau vậy rap k nghe gì,k nghe gì,21,30,VOCAL,VOCAL,True
+Ugwt-wkjCyfRIMVL0mt4AaABAg,"1:13 giọng Đức Phúc nghe cuốn thê nhở, hay tht",cuốn,25,29,VOCAL,VOCAL,True
+Ugwt-wkjCyfRIMVL0mt4AaABAg,"1:13 giọng Đức Phúc nghe cuốn thê nhở, hay tht",hay tht,39,46,VOCAL,VOCAL,True
+UgweTvsKb9Ep0No-0SZ4AaABAg,Quá hay lun,Quá hay lun,0,11,GENERAL,GENERAL,True
+Ugy6d9gVepObnq_PMz54AaABAg,Ủa sao liên quân 1 ít viu v,ít viu,19,25,POPULARITY,POPULARITY,True
+UgzTKr4x0vr7BHCrh6N4AaABAg,"Mãi lụy, hiccc",Mãi lụy,0,7,GENERAL,GENERAL,True
+Ugy62eA8VWjte6Z_NOx4AaABAg,Không hay đâu,Không hay,0,9,GENERAL,GENERAL,True
+manual_performance_0004,"Tiết mục Ngạo nghễ dàn dựng đỉnh thật, từ ánh sáng đến vũ đạo",đỉnh thật,28,37,PRODUCTION,PRODUCTION,True
+manual_performance_0008,"Đoạn điệp khúc của Ngạo Nghễ cứ lặp lại trong đầu, gây nghiện ghê",gây nghiện,51,61,CONTENT,CONTENT,True
+manual_performance_0024,Bé rịt xứng đáng top 1 trending tuần này,xứng đáng top 1,7,22,GENERAL,POPULARITY,False
+manual_performance_0031,"Ngáo Ngơ có hook dễ nhớ, nghe 1 lần là thuộc",dễ nhớ,17,23,CONTENT,GENERAL,False
+manual_performance_0032,Vũ đạo Ngáo Ngơ tưởng đơn giản mà khó lắm đó,tưởng đơn giản mà khó,16,37,DANCE,DANCE,True
+manual_performance_0034,"Ngáo Ngơ không phải gu mình lắm, hơi ồn",không phải gu,9,22,GENERAL,GENERAL,True
+manual_performance_0034,"Ngáo Ngơ không phải gu mình lắm, hơi ồn",hơi ồn,33,39,GENERAL,GENERAL,True
+manual_performance_0042,"I'M THINKING ABOUT YOU hay nhưng hơi dài, đoạn giữa hơi loãng",hơi dài,33,40,CONTENT,CONTENT,True
+manual_performance_0042,"I'M THINKING ABOUT YOU hay nhưng hơi dài, đoạn giữa hơi loãng",hơi loãng,52,61,CONTENT,CONTENT,True
+manual_performance_0042,"I'M THINKING ABOUT YOU hay nhưng hơi dài, đoạn giữa hơi loãng",hay,23,26,CONTENT,GENERAL,False
+manual_performance_0044,Sân khấu I'M THINKING ABOUT YOU lên màu cực đẹp,cực đẹp,40,47,PRODUCTION,PRODUCTION,True
+manual_performance_0045,Mình thích cách I'M THINKING ABOUT YOU kể chuyện bằng âm nhạc,thích,5,10,CONTENT,CONTENT,True
+manual_performance_0050,Lyrics I'M THINKING ABOUT YOU hơi sến nhưng vẫn dễ thương,hơi sến,30,37,CONTENT,CONTENT,True
+manual_performance_0050,Lyrics I'M THINKING ABOUT YOU hơi sến nhưng vẫn dễ thương,dễ thương,48,57,CONTENT,GENERAL,False
+manual_performance_0051,Nỗi đau ngây dại nghe xong cả buổi vẫn còn vương,vẫn còn vương,35,48,GENERAL,GENERAL,True
+manual_performance_0053,Ca từ Nỗi đau ngây dại viết quá thấm,quá thấm,28,36,CONTENT,CONTENT,True
+manual_performance_0059,Phần dàn dựng Nỗi đau ngây dại tối giản mà hiệu quả,tối giản,31,39,PRODUCTION,PRODUCTION,True
+manual_performance_0059,Phần dàn dựng Nỗi đau ngây dại tối giản mà hiệu quả,hiệu quả,43,51,PRODUCTION,PRODUCTION,True
+manual_performance_0063,ICON nghe xong thấy máu lửa hẳn lên,máu lửa hẳn lên,20,35,GENERAL,CONTENT,False
+manual_performance_0064,ICON mở đầu bằng beat này là quá đỉnh,quá đỉnh,29,37,PRODUCTION,PRODUCTION,True
+manual_performance_0067,Mình thấy ICON hơi thiếu chiều sâu về ca từ,hơi thiếu chiều sâu,15,34,CONTENT,CONTENT,True
+manual_performance_0072,"Icon hơi lặp ở phần điệp khúc, nghe dài",dài,36,39,CONTENT,CONTENT,True
+manual_performance_0072,"Icon hơi lặp ở phần điệp khúc, nghe dài",hơi lặp,5,12,CONTENT,CONTENT,True
+manual_performance_0074,"Isaac và Hiếu Thứ Hai tạo nên ICON, sân khấu cháy thật",cháy,45,49,PRODUCTION,PRODUCTION,True
+manual_show_0004,"Show Anh Trai Say Hi biên tập hơi dài, nhiều đoạn kéo giãn",hơi dài,30,37,CONTENT,PRODUCTION,False
+manual_show_0024,"Mùa1 ATSH vẫn là mùa mình thích nhất, các mùa sau khó vượt",thích nhất,26,36,GENERAL,GENERAL,True
+manual_show_0049,"Em xinh say hi và Anh Trai Say Hi cùng chung vũ trụ, nghĩ thôi là mê",mê,66,68,GENERAL,INTERACTION,False
+manual_show_0055,Anh trai tập cuối làm mình rưng rưng,rưng rưng,27,36,CONTENT,GENERAL,False
+manual_show_0075,EXSH có thể là show làm mình mê nhất năm nay,mê nhất,29,36,GENERAL,GENERAL,True
+manual_artist_0010,"Negav phối nhạc cực tinh tế, nghe tai nghe là đã",cực tinh tế,16,27,PRODUCTION,PRODUCTION,True
+manual_artist_0010,"Negav phối nhạc cực tinh tế, nghe tai nghe là đã",đã,46,48,PRODUCTION,PRODUCTION,True
+manual_artist_0026,"ISAAC hát live ổn định ghê, không rớt nốt nào",ổn định ghê,15,26,VOCAL,VOCAL,True
+manual_artist_0033,"Rhyder đẹp trai và có tài, còn gì để chê nữa",đẹp trai,7,15,VISUAL,VISUAL,True
+manual_artist_0033,"Rhyder đẹp trai và có tài, còn gì để chê nữa",có tài,19,25,GENERAL,GENERAL,True
+manual_artist_0036,"Quang Anh vừa rap vừa hát mà vẫn giữ hơi ổn, bái phục",ổn,41,43,VOCAL,VOCAL,True
+manual_artist_0064,"CONGB có đoạn rap hơi bị chìm trong beat, tiếc ghê",hơi bị chìm,18,29,VOCAL,VOCAL,True
+manual_artist_0073,"HIEUTHUHAI mở đầu là hết cứu, cuốn luôn","hết cứu, cuốn luôn",21,39,GENERAL,GENERAL,True
+manual_artist_0083,"Jsol visual đỉnh cao, nhìn đã mắt",đỉnh cao,12,20,VISUAL,VISUAL,True
+manual_artist_0083,"Jsol visual đỉnh cao, nhìn đã mắt",đã mắt,27,33,VISUAL,VISUAL,True
+manual_artist_0086,ERIK giữ nốt cao ổn định ghê,ổn định,17,24,VOCAL,VOCAL,True
+manual_artist_0109,"Đức Phúc hát live mà như bản thu, đỉnh quá",đỉnh quá,34,42,VOCAL,VOCAL,True
+manual_artist_0111,Phúc hôm nay hát ngọt như mật,ngọt như mật,17,29,VOCAL,VOCAL,True
+manual_artist_0113,Mình rơi nước mắt vì giọng Đức Phúc,rơi nước mắt,5,17,VOCAL,VOCAL,True
+manual_artist_0115,"Công Dương hát có hồn, khác hẳn mấy người còn lại",có hồn,15,21,VOCAL,VOCAL,True
+manual_artist_0118,công duong xứng đáng điểm cao nhất về mặt cảm xúc,xứng đáng điểm cao nhất,11,34,AWARD_RESULT,GENERAL,False
+manual_artist_0121,"Hải Đăng Doo nhảy đẹp quá, nhìn là mê",đẹp quá,18,25,DANCE,DANCE,True
+manual_artist_0124,"Hải Đăng Doo hát hơi nhỏ tiếng, mic bị lấn nhạc",hơi nhỏ tiếng,17,30,VOCAL,VOCAL,True
+manual_artist_0128,"Kiều hát ngọt như mật, nghe xong muốn nghe lại liền",ngọt như mật,9,21,VOCAL,VOCAL,True
+manual_artist_0143,"Hùng Huỳnh hơi lép vế ở đoạn hòa giọng, nhưng solo thì đỉnh",hơi lép vế,11,21,VOCAL,VOCAL,True
+manual_artist_0143,"Hùng Huỳnh hơi lép vế ở đoạn hòa giọng, nhưng solo thì đỉnh",đỉnh,55,59,VOCAL,VOCAL,True
+manual_artist_0148,"tlinh, WEAN, Đức Phúc và Hùng Huỳnh mà hát chung thì nghe sướng tai thật",sướng tai,58,67,VOCAL,VOCAL,True
+manual_opinion_0001,Ngạo nghễ cuốn hơn hẳn mấy bài tuần trước,cuốn,10,14,GENERAL,GENERAL,True
+manual_opinion_0002,Beat Secret trầm cực kỳ sang,trầm cực kỳ sang,12,28,CONTENT,VOCAL,False
+manual_opinion_0005,"I'M THINKING ABOUT YOU lên màu sang, ánh sáng sạch, tiếc là bài hơi dài",sang,31,35,PRODUCTION,PRODUCTION,True
+manual_opinion_0005,"I'M THINKING ABOUT YOU lên màu sang, ánh sáng sạch, tiếc là bài hơi dài",sạch,46,50,PRODUCTION,PRODUCTION,True
+manual_opinion_0005,"I'M THINKING ABOUT YOU lên màu sang, ánh sáng sạch, tiếc là bài hơi dài",hơi dài,64,71,CONTENT,CONTENT,True
+manual_opinion_0017,Jsol nhảy siêu chuẩn,siêu chuẩn,10,20,DANCE,DANCE,True
+manual_opinion_0023,Nghe I'M THINKING ABOUT YOU vào đêm khuya thấy lòng dịu lại hẳn,thấy lòng dịu lại hẳn,42,63,GENERAL,GENERAL,True
+manual_opinion_0040,Isaac xử lý giọng cực kỳ tinh tế,cực kỳ tinh tế,18,32,VOCAL,VOCAL,True
+manual_opinion_0041,Đoạn hiệu ứng của Ngáo Ngơ quá lố thật sự,quá lố thật sự,27,41,PRODUCTION,PRODUCTION,True
+manual_opinion_0045,Phần mix vocal của Secret nhỏ kinh khủng,nhỏ kinh khủng,26,40,PRODUCTION,PRODUCTION,True
+manual_opinion_0056,Cody hát ổn định hơn so với lần đầu,ổn định hơn,9,20,VOCAL,VOCAL,True
+manual_opinion_0066,Atus rap cực kỳ cuốn trong phần đầu,cực kỳ cuốn,9,20,VOCAL,VOCAL,True
+manual_opinion_0077,"Wean giọng ấm, phần hòa âm lại hơi lệch",ấm,11,13,VOCAL,VOCAL,True
+manual_opinion_0077,"Wean giọng ấm, phần hòa âm lại hơi lệch",hơi lệch,31,39,PRODUCTION,VOCAL,False
+manual_opinion_0080,"CONGB flow mượt, beat cũng ngọt, chỉ có điều âm thanh hơi nhỏ",mượt,11,15,VOCAL,VOCAL,True
+manual_opinion_0080,"CONGB flow mượt, beat cũng ngọt, chỉ có điều âm thanh hơi nhỏ",cũng ngọt,22,31,PRODUCTION,PRODUCTION,True
+manual_opinion_0080,"CONGB flow mượt, beat cũng ngọt, chỉ có điều âm thanh hơi nhỏ",hơi nhỏ,54,61,PRODUCTION,PRODUCTION,True
+manual_opinion_0083,Team Ngáo ngơ không đến nỗi nhạt như mình lo,không đến nỗi nhạt,14,32,PERSONALITY,GENERAL,False
+manual_opinion_0089,Secret phối khí sang nhưng lời hơi sến,sang,16,20,PRODUCTION,PRODUCTION,True
+manual_opinion_0089,Secret phối khí sang nhưng lời hơi sến,hơi sến,31,38,CONTENT,CONTENT,True
+manual_opinion_0098,Xem team Ngáo ngơ diễn mà cười không nhặt được mồm,cười không nhặt được mồm,26,50,CONTENT,PERFORMANCE,False
+manual_opinion_0103,Mic của Ngáo Ngơ không rõ bằng tập trước,không rõ,17,25,PRODUCTION,PRODUCTION,True
+manual_opinion_0105,Isaac rap gắt hơn hẳn so với hồi tập đầu,gắt hơn hẳn so với hồi tập đầu,10,40,VOCAL,VOCAL,True
+manual_opinion_0106,Công Dương lên cao không tới nốt,không tới nốt,19,32,VOCAL,VOCAL,True
+manual_opinion_0113,I'M THINKING ABOUT YOU đâu đến nỗi nhàm,đâu đến nỗi nhàm,23,39,GENERAL,GENERAL,True
+manual_opinion_0118,Jsol nhảy chuẩn tới mức mình tua lại ba lần để xem,chuẩn tới mức mình tua lại ba lần để xem,10,50,DANCE,DANCE,True
+manual_opinion_0119,"Atus nhìn rất cuốn, giọng thì hơi nhỏ, tạo hình thì quá hợp",rất cuốn,10,18,VISUAL,VISUAL,True
+manual_opinion_0119,"Atus nhìn rất cuốn, giọng thì hơi nhỏ, tạo hình thì quá hợp",hơi nhỏ,30,37,VOCAL,VOCAL,True
+manual_opinion_0119,"Atus nhìn rất cuốn, giọng thì hơi nhỏ, tạo hình thì quá hợp",quá hợp,52,59,VISUAL,VISUAL,True
+manual_opinion_0121,Hiếu Thứ Hai rap rõ chữ nhưng giọng hơi mỏng,rõ chữ,17,23,VOCAL,VOCAL,True
+manual_opinion_0121,Hiếu Thứ Hai rap rõ chữ nhưng giọng hơi mỏng,hơi mỏng,36,44,VOCAL,VOCAL,True
+manual_opinion_0125,Rhyder trông chill phết ha,chill phết ha,13,26,VISUAL,VISUAL,True
+manual_opinion_0126,Hurry vào rap là cả sân khấu như đổi nhịp thở,cả sân khấu như đổi nhịp thở,17,45,VOCAL,VOCAL,True
+manual_opinion_0131,Ngáo Ngơ nhây tới mức xem xong mình mệt hơn cả lúc đi làm,nhây tới mức xem xong mình mệt hơn cả lúc đi làm,9,57,CONTENT,GENERAL,False
+manual_opinion_0132,Isaac xịn xò quá trời quá đất,xịn xò quá trời quá đất,6,29,GENERAL,VISUAL,False
+manual_opinion_0175,"ICON mở bài cuốn nhưng đoạn giữa nhạt quá, kết bài lại đuối",cuốn,12,16,CONTENT,CONTENT,True
+manual_opinion_0175,"ICON mở bài cuốn nhưng đoạn giữa nhạt quá, kết bài lại đuối",nhạt quá,33,41,CONTENT,CONTENT,True
+manual_opinion_0175,"ICON mở bài cuốn nhưng đoạn giữa nhạt quá, kết bài lại đuối",lại đuối,51,59,CONTENT,CONTENT,True
+manual_opinion_0179,Secret lôi cuốn hơn hẳn mong đợi,lôi cuốn,7,15,GENERAL,GENERAL,True
+manual_opinion_0181,Nỗi đau ngây dại hát xong mà ai cũng ngồi lặng thêm một lúc,ai cũng ngồi lặng thêm một lúc,29,59,GENERAL,VOCAL,False
+manual_opinion_0184,Bản ICON này nghe mãi vẫn không thấy ngán,nghe mãi vẫn không thấy ngán,13,41,GENERAL,GENERAL,True
+manual_opinion_0187,Isaac với Hiếu Thứ Hai đối đáp nhau như đã diễn chung cả chục năm,như đã diễn chung cả chục năm,36,65,INTERACTION,INTERACTION,True
+manual_opinion_0189,tlinh ngầu dã man luôn á trời,ngầu dã man luôn á trời,6,29,VISUAL,VISUAL,True
+manual_opinion_0190,ICON slay quá trời luôn mấy bà ơi,slay quá trời luôn,5,23,GENERAL,VISUAL,False
+manual_opinion_0195,Quang Hùng MasterD hát cuốn xỉu luôn á,cuốn xỉu luôn á,23,38,VOCAL,VOCAL,True
+manual_opinion_0196,"Rhyder ngọt còn tlinh sắc, hai người cân nhau thật",ngọt,7,11,GENERAL,VOCAL,False
+manual_opinion_0196,"Rhyder ngọt còn tlinh sắc, hai người cân nhau thật",sắc,22,25,GENERAL,VISUAL,False
+manual_opinion_0196,"Rhyder ngọt còn tlinh sắc, hai người cân nhau thật",cân nhau thật,37,50,INTERACTION,VISUAL,False
+manual_opinion_0199,"WEAN phối giọng ngọt, Đức Phúc cao trào chắc, bài nghe liền mạch",ngọt,16,20,VOCAL,VOCAL,True
+manual_opinion_0199,"WEAN phối giọng ngọt, Đức Phúc cao trào chắc, bài nghe liền mạch",chắc,40,44,CONTENT,VOCAL,False
+manual_opinion_0199,"WEAN phối giọng ngọt, Đức Phúc cao trào chắc, bài nghe liền mạch",liền mạch,55,64,GENERAL,GENERAL,True
+aspect_0018,"Ánh mắt của tlinh lúc diễn sắc lạnh, chiếm trọn spotlight",sắc lạnh,27,35,VISUAL,VISUAL,True
+aspect_0018,"Ánh mắt của tlinh lúc diễn sắc lạnh, chiếm trọn spotlight",chiếm trọn spotlight,37,57,VISUAL,VISUAL,True
+aspect_0029,Mái tóc của Quân AP hợp với concept hơn hẳn tập trước,hợp với concept,20,35,VISUAL,VISUAL,True
+aspect_0036,"Đức Phúc luôn giữ thái độ ôn hòa, không bao giờ gắt gỏng",ôn hòa,26,32,PERSONALITY,PERSONALITY,True
+aspect_0036,"Đức Phúc luôn giữ thái độ ôn hòa, không bao giờ gắt gỏng",không bao giờ gắt gỏng,34,56,PERSONALITY,PERSONALITY,True
+aspect_0041,"Bài này giai điệu lạ quá, nghe hơi khó vào",hơi khó vào,31,42,CONTENT,CONTENT,True
+aspect_0041,"Bài này giai điệu lạ quá, nghe hơi khó vào",lạ quá,18,24,CONTENT,CONTENT,True
+aspect_0042,Sân khấu tiết mục này dùng trang trí khá đơn giản,khá đơn giản,37,49,PRODUCTION,PRODUCTION,True
+aspect_0043,RHYDER xứng đáng đứng nhất đêm chung kết,xứng đáng đứng nhất,7,26,AWARD_RESULT,AWARD_RESULT,True
+aspect_0057,Tóc của Isaac đổi màu này không hợp chút nào,không hợp chút nào,26,44,VISUAL,VISUAL,True
+aspect_0070,"Góc quay từ trên xuống nhìn rõ đội hình, mình thích",nhìn rõ đội hình,23,39,PRODUCTION,PRODUCTION,True
+aspect_0070,"Góc quay từ trên xuống nhìn rõ đội hình, mình thích",thích,46,51,PRODUCTION,PRODUCTION,True
+aspect_0071,"Bài này nhảy quá nhiều nên mệt, nhìn không rõ động tác",quá nhiều nên mệt,13,30,DANCE,DANCE,True
+aspect_0071,"Bài này nhảy quá nhiều nên mệt, nhìn không rõ động tác",không rõ động tác,37,54,DANCE,DANCE,True
+aspect_0088,"Phong cách thời trang của Hùng Huỳnh đúng kiểu street style, trẻ trung",đúng kiểu street style,37,59,VISUAL,VISUAL,True
+aspect_0088,"Phong cách thời trang của Hùng Huỳnh đúng kiểu street style, trẻ trung",trẻ trung,61,70,VISUAL,VISUAL,True
+aspect_0103,Cody Nam Võ với HURRYKNG giành part của nhau thấy căng,thấy căng,45,54,INTERACTION,INTERACTION,True
+aspect_0105,"Vũ đạo ICON sắc nét, nhảy đều tăm tắp",sắc nét,12,19,DANCE,DANCE,True
+aspect_0105,"Vũ đạo ICON sắc nét, nhảy đều tăm tắp",đều tăm tắp,26,37,DANCE,DANCE,True
+aspect_0118,"Team ICON ôm nhau khóc sau tiết mục, tình đồng đội đẹp lắm",đẹp lắm,51,58,INTERACTION,INTERACTION,True
+aspect_0125,"Team Ngáo Ngơ thành hiện tượng mạng, ai cũng nhắc tới boyband toàn cầu",thành hiện tượng mạng,14,35,POPULARITY,POPULARITY,True
+aspect_0125,"Team Ngáo Ngơ thành hiện tượng mạng, ai cũng nhắc tới boyband toàn cầu",ai cũng nhắc tới,37,53,POPULARITY,POPULARITY,True
+aspect_0129,"Quang Hùng MasterD hài hước tự nhiên, lúc nào cũng pha trò",hài hước tự nhiên,19,36,PERSONALITY,PERSONALITY,True
+aspect_0131,"Lời bài Nỗi đau ngây dại viết quá thấm, nghe mà nghẹn",quá thấm,30,38,CONTENT,CONTENT,True
+aspect_0131,"Lời bài Nỗi đau ngây dại viết quá thấm, nghe mà nghẹn",nghẹn,48,53,CONTENT,CONTENT,True
+aspect_0142,"Cody Nam Võ cư xử bình thường, không có gì đặc biệt",bình thường,18,29,PERSONALITY,PERFORMANCE,False
+aspect_0142,"Cody Nam Võ cư xử bình thường, không có gì đặc biệt",không có gì đặc biệt,31,51,PERSONALITY,PERFORMANCE,False
+aspect_0162,Zoom camera quá gấp làm chóng mặt,chóng mặt,24,33,PRODUCTION,PRODUCTION,True
+aspect_0162,Zoom camera quá gấp làm chóng mặt,quá gấp,12,19,PRODUCTION,PRODUCTION,True
+aspect_0190,Quang Hùng MasterD chiến thắng đêm nay làm fan vỡ òa,vỡ òa,47,52,AWARD_RESULT,AWARD_RESULT,True
+manual_aspect_0004,Lời rap của tlinh sâu hơn hẳn tập trước,sâu hơn hẳn tập trước,18,39,CONTENT,CONTENT,True
+manual_aspect_0012,Bản edit tập Tinh Hà Say Hi cắt mất đoạn nói chuyện thú vị nhất,cắt mất đoạn nói chuyện thú vị nhất,28,63,CONTENT,CONTENT,True
+manual_aspect_0014,Hải Đăng Doo hưởng ứng khán giả rất nhiệt tình,rất nhiệt tình,32,46,INTERACTION,GENERAL,False
+manual_aspect_0016,Cody Nam Võ nhảy dẻo dai hơn mình tưởng,dẻo dai hơn mình tưởng,17,39,DANCE,DANCE,True
+manual_aspect_0020,"Đoạn cắt cảnh Secret nhanh quá, không kịp nhìn mặt ai",nhanh quá,21,30,CONTENT,PRODUCTION,False
+manual_aspect_0020,"Đoạn cắt cảnh Secret nhanh quá, không kịp nhìn mặt ai",không kịp nhìn mặt ai,32,53,CONTENT,PRODUCTION,False
+manual_aspect_0023,Wean Lê chưa thật sự thả lỏng trước ống kính,chưa thật sự thả lỏng,8,29,PERSONALITY,PERFORMANCE,False
+manual_aspect_0055,Quang Anh lên sân khấu là cháy nguyên một góc trời,cháy nguyên một góc trời,26,50,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0056,Hiếu rap về gia đình mà ai nghe cũng thấy mình trong đó,cũng thấy mình trong đó,32,55,CONTENT,VOCAL,False
+manual_aspect_0081,Lời bài Wren Evans hơi đơn giản nhưng dễ nhớ,hơi đơn giản,19,31,CONTENT,CONTENT,True
+manual_aspect_0081,Lời bài Wren Evans hơi đơn giản nhưng dễ nhớ,dễ nhớ,38,44,CONTENT,CONTENT,True
+manual_aspect_0088,tlinh ngầu bên ngoài nhưng bên trong rất tinh tế,ngầu,6,10,VISUAL,VISUAL,True
+manual_aspect_0088,tlinh ngầu bên ngoài nhưng bên trong rất tinh tế,rất tinh tế,37,48,PERSONALITY,VISUAL,False
+manual_aspect_0094,"Secret diễn hơi an toàn, thiếu điểm nhấn",hơi an toàn,12,23,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0094,"Secret diễn hơi an toàn, thiếu điểm nhấn",thiếu điểm nhấn,25,40,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0106,"team Secret diễn như thể đang chơi, rất thoải mái",như thể đang chơi,17,34,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0106,"team Secret diễn như thể đang chơi, rất thoải mái",rất thoải mái,36,49,PERFORMANCE,PERFORMANCE,True
+manual_aspect_0112,"Dàn dựng Secret có ý tưởng, không chạy theo hiệu ứng",có ý tưởng,16,26,PRODUCTION,PRODUCTION,True
+manual_aspect_0112,"Dàn dựng Secret có ý tưởng, không chạy theo hiệu ứng",không chạy theo hiệu ứng,28,52,PRODUCTION,PRODUCTION,True
+manual_aspect_0117,RHYDER nhảy dẻo và sắc từng động tác,dẻo,12,15,DANCE,DANCE,True
+manual_aspect_0117,RHYDER nhảy dẻo và sắc từng động tác,sắc từng động tác,19,36,DANCE,DANCE,True
+manual_aspect_0121,"Hải Đăng Doo lúc nào cũng tươi vui, cười là hết buồn",cũng tươi vui,21,34,PERSONALITY,PERSONALITY,True
+manual_aspect_0121,"Hải Đăng Doo lúc nào cũng tươi vui, cười là hết buồn",cười là hết buồn,36,52,PERSONALITY,PERSONALITY,True
+manual_aspect_0132,Isaac rất lễ phép và biết ơn mọi người,rất lễ phép,6,17,PERSONALITY,PERSONALITY,True
+manual_aspect_0132,Isaac rất lễ phép và biết ơn mọi người,biết ơn,21,28,PERSONALITY,PERSONALITY,True
+manual_aspect_0136,Vũ đạo Secret nhẹ nhàng mà không hề đơn giản,nhẹ nhàng,14,23,DANCE,DANCE,True
+manual_aspect_0136,Vũ đạo Secret nhẹ nhàng mà không hề đơn giản,không hề đơn giản,27,44,DANCE,DANCE,True
+manual_aspect_0157,buitruonglinh chân phương và rất thật thà,chân phương,14,25,PERSONALITY,PERSONALITY,True
+manual_aspect_0157,buitruonglinh chân phương và rất thật thà,rất thật thà,29,41,PERSONALITY,PERSONALITY,True
+Ugxdgv5q8gInhdk9ZjF4AaABAg,"Chúc mừng 5M nha nhà mìnhhh,cả nhà quá giỏi luônnn",quá giỏi luônnn,35,50,POPULARITY,GENERAL,False
+Ugxdgv5q8gInhdk9ZjF4AaABAg,"Chúc mừng 5M nha nhà mìnhhh,cả nhà quá giỏi luônnn",Chúc mừng,0,9,POPULARITY,POPULARITY,True
+UgxW4i8I0GyYzHJZgdh4AaABAg,"Dễ thương quá, cố lên nữa nha",Dễ thương quá,0,13,GENERAL,VISUAL,False
+UgxEH4Yspl4JE-pt3el4AaABAg,Sắp được nghe chờ chút của CONGB ở concert rồi tôi vui quá mn ơi,vui quá mn ơi,51,64,GENERAL,GENERAL,True
+UgyDq-K2U2vPy0FGbgp4AaABAg,Điểm danh cho Bi đều đặn mỗi ngày. Iu thương ❤️,Iu thương,35,44,GENERAL,GENERAL,True
+UgxvropwlRd7z-vYGvx4AaABAg,Nghe êm ái dịu dàng với ấm áp ghê trời đang lạnh nữa,êm ái dịu dàng,5,19,GENERAL,GENERAL,True
+UgxvropwlRd7z-vYGvx4AaABAg,Nghe êm ái dịu dàng với ấm áp ghê trời đang lạnh nữa,ấm áp ghê,24,33,GENERAL,GENERAL,True
+UgyKNEpQ9qx82a0b_-h4AaABAg,Nay tăng chậm phải không nhỉ,tăng chậm,4,13,POPULARITY,POPULARITY,True
+UgxVcqbVN5rg6FkaxPB4AaABAg,nhạc như c,như c,5,10,GENERAL,GENERAL,True
+Ugwf60CJDgH5_9oXby14AaABAg,"2:15 Dương xử lý hai câu này hay ghê, nhẹ nhàng trong vắt mà tròn vành rõ chữ",hay ghê,29,36,VOCAL,PERFORMANCE,False
+Ugwf60CJDgH5_9oXby14AaABAg,"2:15 Dương xử lý hai câu này hay ghê, nhẹ nhàng trong vắt mà tròn vành rõ chữ",nhẹ nhàng trong vắt,38,57,VOCAL,PERFORMANCE,False
+Ugwf60CJDgH5_9oXby14AaABAg,"2:15 Dương xử lý hai câu này hay ghê, nhẹ nhàng trong vắt mà tròn vành rõ chữ",tròn vành rõ chữ,61,77,VOCAL,PERFORMANCE,False
+Ugwl3vo5muKk_K5yjGZ4AaABAg,Rap của Wean quá hay❤❤,quá hay,13,20,VOCAL,VOCAL,True
+UgyJI0zUpUa7gw-wgXZ4AaABAg,Nghe đi nghe lại vẫn nghiện,vẫn nghiện,17,27,GENERAL,GENERAL,True
+manual_neutral_0001,Atus xuất hiện với phong thái không khác gì mọi lần,phong thái không khác gì mọi lần,19,51,VISUAL,VISUAL,True
+manual_neutral_0002,Số điểm Đội Ngạo nghễ nhận được tương đương với vòng trước,nhận được tương đương với vòng trước,22,58,AWARD_RESULT,AWARD_RESULT,True
+manual_neutral_0009,Bộ trang phục Cody mặc cùng tông với các thành viên còn lại,cùng tông với các thành viên còn lại,23,59,VISUAL,VISUAL,True
+manual_neutral_0010,ICON không khác nhiều so với bản demo,không khác nhiều so với bản demo,5,37,GENERAL,CONTENT,False
+manual_neutral_0016,Âm thanh phần biểu diễn của Đội Secret ở mức tương đương các tập trước,ở mức tương đương các tập trước,39,70,PRODUCTION,PRODUCTION,True
+manual_neutral_0020,Tiết mục Secret nằm giữa phong cách cũ và mới của nhóm,nằm giữa phong cách cũ và mới của nhóm,16,54,GENERAL,CONTENT,False
+manual_neutral_0031,CONGB không thay đổi nhiều so với hình ảnh mọi người biết,không thay đổi nhiều so với hình ảnh mọi người biết,6,57,VISUAL,VISUAL,True
+manual_neutral_0034,Tạo hình I'M THINKING ABOUT YOU thiên về tông màu trung tính,thiên về tông màu trung tính,32,60,VISUAL,VISUAL,True
+manual_neutral_0050,Mức độ nhắc tới Negav trên mạng ngang với các nghệ sĩ khác cùng mùa,ngang với các nghệ sĩ khác cùng mùa,32,67,POPULARITY,POPULARITY,True
+Ugy-xQOubyBlYbQ-xdV4AaABAg,Tới giờ vẫn lụy ver rap của HIEUTHUHAI,lụy,12,15,VOCAL,VOCAL,True
+Ugz-1Tfu3SxbSuzdkq54AaABAg,"Vẫn thao thức vì bài này quá trời, cảm ơn gia đình mình gấc nhìuuu🥰",Vẫn thao thức,0,13,GENERAL,INTERACTION,False
+UgyvchZ2utiq93Cr2Hh4AaABAg,"On t o p nào. Phải để cho sự nỗ lực của Rhyder, Pháp Kiều, Dương Domic được công nhận. Kể cả nỗ lực của Nicky, Công Dương dù họ đã rời đi. Team Negav ai cũng giỏi và xuất sắc hết. Ủng hộ team Gíp Gíp",giỏi,158,162,GENERAL,GENERAL,True
+UgyvchZ2utiq93Cr2Hh4AaABAg,"On t o p nào. Phải để cho sự nỗ lực của Rhyder, Pháp Kiều, Dương Domic được công nhận. Kể cả nỗ lực của Nicky, Công Dương dù họ đã rời đi. Team Negav ai cũng giỏi và xuất sắc hết. Ủng hộ team Gíp Gíp",xuất sắc,166,174,GENERAL,GENERAL,True
+UgzUXNUCugHRkDidaI14AaABAg,"Lâu rồi mới có 1 bài hợp gu đến vậy. Biến bài “ai cũng chê” thành 1 bài Hào quang thực sự. Minh chứng cho câu: Khi đời cho bạn quả chanh, hãy pha 1 ly nước chanh ngon nhất.",hợp gu đến vậy,21,35,GENERAL,GENERAL,True
+UgzUXNUCugHRkDidaI14AaABAg,"Lâu rồi mới có 1 bài hợp gu đến vậy. Biến bài “ai cũng chê” thành 1 bài Hào quang thực sự. Minh chứng cho câu: Khi đời cho bạn quả chanh, hãy pha 1 ly nước chanh ngon nhất.",“ai cũng chê”,46,59,GENERAL,GENERAL,True
+UgzUXNUCugHRkDidaI14AaABAg,"Lâu rồi mới có 1 bài hợp gu đến vậy. Biến bài “ai cũng chê” thành 1 bài Hào quang thực sự. Minh chứng cho câu: Khi đời cho bạn quả chanh, hãy pha 1 ly nước chanh ngon nhất.",ngon nhất,162,171,GENERAL,GENERAL,True
+Ugw-lzYCLnNyksQpDk14AaABAg,"Lúc sáng thấy bị out bên music cũng buồn , nhưng giờ qua bên đây vẫn leo vèo vèo chứng tỏ là vì Hào Quang quá hot , viêu tăng quá nhanh, bình luận khủng quá ! Suy ra ok hơn quá phải không mn :))))))  fighting nào !!!!!!!!!",quá hot,106,113,POPULARITY,POPULARITY,True
+Ugw-lzYCLnNyksQpDk14AaABAg,"Lúc sáng thấy bị out bên music cũng buồn , nhưng giờ qua bên đây vẫn leo vèo vèo chứng tỏ là vì Hào Quang quá hot , viêu tăng quá nhanh, bình luận khủng quá ! Suy ra ok hơn quá phải không mn :))))))  fighting nào !!!!!!!!!",quá nhanh,126,135,POPULARITY,POPULARITY,True
+Ugw-lzYCLnNyksQpDk14AaABAg,"Lúc sáng thấy bị out bên music cũng buồn , nhưng giờ qua bên đây vẫn leo vèo vèo chứng tỏ là vì Hào Quang quá hot , viêu tăng quá nhanh, bình luận khủng quá ! Suy ra ok hơn quá phải không mn :))))))  fighting nào !!!!!!!!!",khủng quá,147,156,POPULARITY,POPULARITY,True
+Ugw-lzYCLnNyksQpDk14AaABAg,"Lúc sáng thấy bị out bên music cũng buồn , nhưng giờ qua bên đây vẫn leo vèo vèo chứng tỏ là vì Hào Quang quá hot , viêu tăng quá nhanh, bình luận khủng quá ! Suy ra ok hơn quá phải không mn :))))))  fighting nào !!!!!!!!!",ok hơn,166,172,GENERAL,GENERAL,True
+UgxSpA1bp6QxWbpYPzx4AaABAg,"mấy bn mới vô ơi, hào quang k có bị rớt t,o,p mà bị chuyển từ thịnh hành lĩnh vực âm nhạc, qua thịnh hành tổng, bên đây vi.p hơn nhưng khó leo hơn kkk, mn cứ nghĩ lạc quan là cho hào quang #1 thịnh hành tổng catch me #1 âm nhạc cho vui =))",vi.p hơn,120,128,GENERAL,GENERAL,True
+UgxSpA1bp6QxWbpYPzx4AaABAg,"mấy bn mới vô ơi, hào quang k có bị rớt t,o,p mà bị chuyển từ thịnh hành lĩnh vực âm nhạc, qua thịnh hành tổng, bên đây vi.p hơn nhưng khó leo hơn kkk, mn cứ nghĩ lạc quan là cho hào quang #1 thịnh hành tổng catch me #1 âm nhạc cho vui =))",khó leo hơn,135,146,GENERAL,POPULARITY,False
+UgzQ_DdJzlo655eTMH94AaABAg,"không hổ danh là ngài Gánh RHYDER, cook được quả ballad đúng thần. Giờ thì Hào Quang là thánh ca của cả chương trình, là một mức đo thành công của các bài ballad sau này của chương trình lun á.",đúng thần,56,65,GENERAL,PRODUCTION,False
+UgzQ_DdJzlo655eTMH94AaABAg,"không hổ danh là ngài Gánh RHYDER, cook được quả ballad đúng thần. Giờ thì Hào Quang là thánh ca của cả chương trình, là một mức đo thành công của các bài ballad sau này của chương trình lun á.",không hổ danh là ngài Gánh,0,26,GENERAL,GENERAL,True
+UgzQ_DdJzlo655eTMH94AaABAg,"không hổ danh là ngài Gánh RHYDER, cook được quả ballad đúng thần. Giờ thì Hào Quang là thánh ca của cả chương trình, là một mức đo thành công của các bài ballad sau này của chương trình lun á.",thánh ca của cả chương trình,88,116,CONTENT,GENERAL,False
+UgzQ_DdJzlo655eTMH94AaABAg,"không hổ danh là ngài Gánh RHYDER, cook được quả ballad đúng thần. Giờ thì Hào Quang là thánh ca của cả chương trình, là một mức đo thành công của các bài ballad sau này của chương trình lun á.",một mức đo thành công,121,142,CONTENT,GENERAL,False
+UgwSUKFpFDyAnjI22eh4AaABAg,"cái gì khó là Hào Quang nó dính =))) bảng thịnh hành tổng này leo khó kinh, không hiểu kiểu gì, trắc trở từ lúc chọn bài, làm, luyện tập đến lúc phát sóng rồi đi chơi. Thôi thì cố gắng hết sức cho bé leo lên vị trí cao hơn trong bảng này, và hi vọng Hào quang cũng sớm quay lại bảng âm nhạc để ụp crown làm hoa hậu",leo khó kinh,62,74,POPULARITY,POPULARITY,True
+UgwdjJ9Nxqb2qiUwlE54AaABAg,"HIEUTHUHAI, HURRYKNG,Negav, Pháp Kiều và Isaac quá tuyệt vời xúc động quá trời luôn iu các anh",quá tuyệt vời,47,60,GENERAL,GENERAL,True
+UgwdjJ9Nxqb2qiUwlE54AaABAg,"HIEUTHUHAI, HURRYKNG,Negav, Pháp Kiều và Isaac quá tuyệt vời xúc động quá trời luôn iu các anh",xúc động quá trời luôn,61,83,GENERAL,GENERAL,True
+UgwdjJ9Nxqb2qiUwlE54AaABAg,"HIEUTHUHAI, HURRYKNG,Negav, Pháp Kiều và Isaac quá tuyệt vời xúc động quá trời luôn iu các anh",iu,84,86,INTERACTION,GENERAL,False
+UgyA2Mj1zkaY5eHC7RR4AaABAg,"Người lặng nhìn ...vấn vương. Người nặng tình ...vẫn thương
+Nghe thấy lụy theo luôn íii",thấy lụy theo luôn íii,65,87,GENERAL,GENERAL,True
+UgyZNbM5uOzR_s7tD514AaABAg,"Ôi mê HIEUTHUHAI, NEGAV, HURRYKNG, ISSAC, PHAPKIEU cuốn quá. Bài hát hay, cảm xúc quá",mê,3,5,INTERACTION,INTERACTION,True
+UgyZNbM5uOzR_s7tD514AaABAg,"Ôi mê HIEUTHUHAI, NEGAV, HURRYKNG, ISSAC, PHAPKIEU cuốn quá. Bài hát hay, cảm xúc quá",cuốn quá,51,59,GENERAL,GENERAL,True
+UgyZNbM5uOzR_s7tD514AaABAg,"Ôi mê HIEUTHUHAI, NEGAV, HURRYKNG, ISSAC, PHAPKIEU cuốn quá. Bài hát hay, cảm xúc quá",hay,69,72,GENERAL,GENERAL,True
+UgyZNbM5uOzR_s7tD514AaABAg,"Ôi mê HIEUTHUHAI, NEGAV, HURRYKNG, ISSAC, PHAPKIEU cuốn quá. Bài hát hay, cảm xúc quá",cảm xúc quá,74,85,CONTENT,CONTENT,True
+UgypUok6RPUeAuP5q0F4AaABAg,"Giọng hát của Negav vô cùng ấn tượng, mik thích tính cách vui nhộn, dth, thích con ng trọng tình nghĩa, tích tài năng tuyệt vơi.....lên  T o p nhe",vô cùng ấn tượng,20,36,VOCAL,VOCAL,True
+UgypUok6RPUeAuP5q0F4AaABAg,"Giọng hát của Negav vô cùng ấn tượng, mik thích tính cách vui nhộn, dth, thích con ng trọng tình nghĩa, tích tài năng tuyệt vơi.....lên  T o p nhe",vui nhộn,58,66,PERSONALITY,PERSONALITY,True
+UgypUok6RPUeAuP5q0F4AaABAg,"Giọng hát của Negav vô cùng ấn tượng, mik thích tính cách vui nhộn, dth, thích con ng trọng tình nghĩa, tích tài năng tuyệt vơi.....lên  T o p nhe",dth,68,71,PERSONALITY,PERSONALITY,True
+UgypUok6RPUeAuP5q0F4AaABAg,"Giọng hát của Negav vô cùng ấn tượng, mik thích tính cách vui nhộn, dth, thích con ng trọng tình nghĩa, tích tài năng tuyệt vơi.....lên  T o p nhe",trọng tình nghĩa,86,102,PERSONALITY,PERSONALITY,True
+UgypUok6RPUeAuP5q0F4AaABAg,"Giọng hát của Negav vô cùng ấn tượng, mik thích tính cách vui nhộn, dth, thích con ng trọng tình nghĩa, tích tài năng tuyệt vơi.....lên  T o p nhe",tài năng tuyệt vơi,109,127,GENERAL,PERSONALITY,False
+UgzDt2uhzUj9z38a1Gd4AaABAg,Mê đoạn của HIEUTHUHAI,Mê,0,2,CONTENT,CONTENT,True
+UgxjeojEcr5NAJpy5JR4AaABAg,HIEUTHUHAI tuyệt vời,tuyệt vời,11,20,GENERAL,GENERAL,True
+Ugyu6884R0xUxwFi9pV4AaABAg,"ISAAC đỉnh của đỉnh, đoạn hook giọng quá nét",đỉnh của đỉnh,6,19,GENERAL,GENERAL,True
+Ugyu6884R0xUxwFi9pV4AaABAg,"ISAAC đỉnh của đỉnh, đoạn hook giọng quá nét",quá nét,37,44,VOCAL,VOCAL,True
+Ugz3d_k51LuPcS40crx4AaABAg,Tui đã chờ team 4 rapper trong tinh hà cook ra con mã cháy như walk nhưng họ say no và cook ra 1 bài house cũng cháy kh kém :)))),cháy như,54,62,PERFORMANCE,CONTENT,False
+Ugz3d_k51LuPcS40crx4AaABAg,Tui đã chờ team 4 rapper trong tinh hà cook ra con mã cháy như walk nhưng họ say no và cook ra 1 bài house cũng cháy kh kém :)))),cũng cháy kh kém,107,123,PERFORMANCE,GENERAL,False
+UgwDmkFZE4SPOJVjP1J4AaABAg,Xà tỷ pháp kiều mãi đỉnh,mãi đỉnh,16,24,GENERAL,GENERAL,True
+UgwSARwrB7qphQyULpB4AaABAg,Mẹ kiều xấu hoắc,xấu hoắc,8,16,VISUAL,VISUAL,True
+UgyEPZmGlVCigBF3Xhx4AaABAg,xem đi xem lại nghìn lần luôn á chờiiii phải nói là quá xuất sắc quá tuyệt vờiiiiiiiiiiii🥵🙌🏻✨,quá xuất sắc quá tuyệt vờiiiiiiiiiiii,52,89,GENERAL,GENERAL,True
+UgzgHGIpyCs197m1IE14AaABAg,Đang thích HTH mà nghe đoạn rap đọc ko rõ tên Issac tự nhiên bớt thích -.-!,tự nhiên bớt thích,52,70,INTERACTION,CONTENT,False
+UgzWWh2zZlXJX20BAZt4AaABAg,Dở,Dở,0,2,GENERAL,GENERAL,True
+Ugy5KcXhvH85h9rdzSt4AaABAg,MC TRẤN THÀNH CŨNG CAO TUỔI RỒI MÀ QUẨY DỮ QUÁ,CAO TUỔI RỒI MÀ QUẨY DỮ QUÁ,19,46,PERSONALITY,VISUAL,False
+Ugy9Al1SiHrULch54HJ4AaABAg,"Lâu lâu vào nghe vẫn thấy hay, t thuộc làu làu hết cả rùiiii 😢",Lâu lâu vào nghe vẫn thấy hay,0,29,GENERAL,GENERAL,True
+UgxmUvN5d8gaPLGYKzh4AaABAg,"Cap vs Rhyder sáng tác chia line cho từng người, còn trẻ mà có tài năng, âm nhạc thịnh hành giới trẻ bắt tai tràn đầy năng lượng. Yêu 2 ẻm nhiều ❤❤❤",còn trẻ mà có tài năng,49,71,GENERAL,GENERAL,True
+UgxmUvN5d8gaPLGYKzh4AaABAg,"Cap vs Rhyder sáng tác chia line cho từng người, còn trẻ mà có tài năng, âm nhạc thịnh hành giới trẻ bắt tai tràn đầy năng lượng. Yêu 2 ẻm nhiều ❤❤❤",âm nhạc thịnh hành giới trẻ bắt tai tràn đầy năng lượng,73,128,GENERAL,GENERAL,True
+UgxmUvN5d8gaPLGYKzh4AaABAg,"Cap vs Rhyder sáng tác chia line cho từng người, còn trẻ mà có tài năng, âm nhạc thịnh hành giới trẻ bắt tai tràn đầy năng lượng. Yêu 2 ẻm nhiều ❤❤❤",Yêu,130,133,INTERACTION,INTERACTION,True
+UgzCahiv9hmKtEEIZ814AaABAg,"Atus sáng sân khấu quá, đẹp át đảo trong khi show toàn mỹ nam. Dương Domic, Gemini với Captain boy cuốn ghê, mà thật ra là team này ai cũng cuốn và có điểm nhấn :)))) thắng áp đảo quá",sáng sân khấu quá,5,22,VISUAL,VISUAL,True
+UgzCahiv9hmKtEEIZ814AaABAg,"Atus sáng sân khấu quá, đẹp át đảo trong khi show toàn mỹ nam. Dương Domic, Gemini với Captain boy cuốn ghê, mà thật ra là team này ai cũng cuốn và có điểm nhấn :)))) thắng áp đảo quá",đẹp át đảo,24,34,VISUAL,VISUAL,True
+UgzCahiv9hmKtEEIZ814AaABAg,"Atus sáng sân khấu quá, đẹp át đảo trong khi show toàn mỹ nam. Dương Domic, Gemini với Captain boy cuốn ghê, mà thật ra là team này ai cũng cuốn và có điểm nhấn :)))) thắng áp đảo quá",cuốn ghê,99,107,GENERAL,GENERAL,True
+UgzCahiv9hmKtEEIZ814AaABAg,"Atus sáng sân khấu quá, đẹp át đảo trong khi show toàn mỹ nam. Dương Domic, Gemini với Captain boy cuốn ghê, mà thật ra là team này ai cũng cuốn và có điểm nhấn :)))) thắng áp đảo quá",ai cũng cuốn và có điểm nhấn,132,160,GENERAL,GENERAL,True
+UgzCahiv9hmKtEEIZ814AaABAg,"Atus sáng sân khấu quá, đẹp át đảo trong khi show toàn mỹ nam. Dương Domic, Gemini với Captain boy cuốn ghê, mà thật ra là team này ai cũng cuốn và có điểm nhấn :)))) thắng áp đảo quá",áp đảo quá,173,183,AWARD_RESULT,AWARD_RESULT,True
+UgzQ0Gg7ecAjIwIHcqp4AaABAg,"CapRhy viết nhạc thì tôi luôn tin tưởng r, hát cũm hay nữa. Highnote của Anh Tú Voi Bản Đôn phải gọi là ở cái tầm",luôn tin tưởng r,25,41,CONTENT,INTERACTION,False
+UgzQ0Gg7ecAjIwIHcqp4AaABAg,"CapRhy viết nhạc thì tôi luôn tin tưởng r, hát cũm hay nữa. Highnote của Anh Tú Voi Bản Đôn phải gọi là ở cái tầm",cũm hay nữa,47,58,VOCAL,VOCAL,True
+UgzQ0Gg7ecAjIwIHcqp4AaABAg,"CapRhy viết nhạc thì tôi luôn tin tưởng r, hát cũm hay nữa. Highnote của Anh Tú Voi Bản Đôn phải gọi là ở cái tầm",phải gọi là ở cái tầm,92,113,VOCAL,VOCAL,True
+UgybShgld5zhfIUbqjp4AaABAg,Dương Domic đẩy cái ly cuốn thật. ai cũng nổi bật.,cuốn thật,23,32,VISUAL,CONTENT,False
+UgybShgld5zhfIUbqjp4AaABAg,Dương Domic đẩy cái ly cuốn thật. ai cũng nổi bật.,cũng nổi bật,37,49,VISUAL,PERFORMANCE,False
+UgxSlAtk7BTPhzpAAy14AaABAg,16.9 có ai xem lại hông ta. Chương trình kết thúc là mình lại xem lại từ đầu. Quá luỵ,Quá luỵ,78,85,INTERACTION,GENERAL,False
+Ugygnv-Of2ivPVPSb3B4AaABAg,"""Cao, to, đen, thơm"" =))))
+Mấy ông quật nát sân khấu rồi 😂",quật nát sân khấu rồi,35,56,PERFORMANCE,GENERAL,False
+Ugx0JJKvzmZ0bM2LV5l4AaABAg,"giọng Rhyder mở bài "" liên quân 2 chẳng ngán aii..àii.aii, hợơơơ"" gằn giọng là thấy uy tín rồi, RHYDER CAPTAIN quá giỏi chia line quá đỉnh",gằn giọng là thấy uy tín rồi,66,94,PERFORMANCE,VOCAL,False
+Ugx0JJKvzmZ0bM2LV5l4AaABAg,"giọng Rhyder mở bài "" liên quân 2 chẳng ngán aii..àii.aii, hợơơơ"" gằn giọng là thấy uy tín rồi, RHYDER CAPTAIN quá giỏi chia line quá đỉnh",quá giỏi,111,119,GENERAL,CONTENT,False
+Ugx0JJKvzmZ0bM2LV5l4AaABAg,"giọng Rhyder mở bài "" liên quân 2 chẳng ngán aii..àii.aii, hợơơơ"" gằn giọng là thấy uy tín rồi, RHYDER CAPTAIN quá giỏi chia line quá đỉnh",quá đỉnh,130,138,CONTENT,CONTENT,True
+UgzlhBH-bBQMHxrqPz94AaABAg,"Đoạn của Phạm Anh Duy ấn tượng ghê, thích cả đoạn của Atus, Captain Rhyder nữa nè, nói chung anh trai nào cũng có điểm sáng luôn á",ấn tượng ghê,22,34,CONTENT,CONTENT,True
+UgzlhBH-bBQMHxrqPz94AaABAg,"Đoạn của Phạm Anh Duy ấn tượng ghê, thích cả đoạn của Atus, Captain Rhyder nữa nè, nói chung anh trai nào cũng có điểm sáng luôn á",cũng có điểm sáng luôn á,106,130,GENERAL,CONTENT,False
+UgzlhBH-bBQMHxrqPz94AaABAg,"Đoạn của Phạm Anh Duy ấn tượng ghê, thích cả đoạn của Atus, Captain Rhyder nữa nè, nói chung anh trai nào cũng có điểm sáng luôn á",thích,36,41,CONTENT,CONTENT,True
+Ugx28spN4rJ_zLg8uAl4AaABAg,Mới nghe LQ2 của EX và chạy về đây nghe LQ2 của AT.. Thiệt chứ vía LQ2 mạnh quá... Mùa nào cũng dính ❤,mạnh quá,71,79,GENERAL,GENERAL,True
+Ugx28spN4rJ_zLg8uAl4AaABAg,Mới nghe LQ2 của EX và chạy về đây nghe LQ2 của AT.. Thiệt chứ vía LQ2 mạnh quá... Mùa nào cũng dính ❤,cũng dính,91,100,INTERACTION,GENERAL,False
+Ugy_mF1THriVYuci77F4AaABAg,Thì ra đây là cảm giác khi được thưởng thức một tiết mục được thể hiện bởi một dàn Star hàng đầu showbiz... MÁ ƠI NÓ ĐÃ GÌ ĐÂU Á!!!,hàng đầu showbiz,88,104,POPULARITY,GENERAL,False
+Ugy_mF1THriVYuci77F4AaABAg,Thì ra đây là cảm giác khi được thưởng thức một tiết mục được thể hiện bởi một dàn Star hàng đầu showbiz... MÁ ƠI NÓ ĐÃ GÌ ĐÂU Á!!!,MÁ ƠI NÓ ĐÃ GÌ ĐÂU Á,108,128,GENERAL,GENERAL,True
+UgzTjNwfGLHZTzMfk6x4AaABAg,1:04 hay nhất ❤❤❤🎉,hay nhất,5,13,GENERAL,GENERAL,True
+UgwroEd_CTXf_2KEHKh4AaABAg,"Vocal của liên quân 2 ăn đứt liên quân 1. Teamwork tốt chia line đều tất cả đều được tỏa sáng, xứng đáng viral nha",ăn đứt,22,28,GENERAL,VOCAL,False
+UgwroEd_CTXf_2KEHKh4AaABAg,"Vocal của liên quân 2 ăn đứt liên quân 1. Teamwork tốt chia line đều tất cả đều được tỏa sáng, xứng đáng viral nha",tốt,51,54,INTERACTION,PERSONALITY,False
+UgwroEd_CTXf_2KEHKh4AaABAg,"Vocal của liên quân 2 ăn đứt liên quân 1. Teamwork tốt chia line đều tất cả đều được tỏa sáng, xứng đáng viral nha",đều,65,68,CONTENT,CONTENT,True
+UgwroEd_CTXf_2KEHKh4AaABAg,"Vocal của liên quân 2 ăn đứt liên quân 1. Teamwork tốt chia line đều tất cả đều được tỏa sáng, xứng đáng viral nha",đều được tỏa sáng,76,93,CONTENT,CONTENT,True
+UgwroEd_CTXf_2KEHKh4AaABAg,"Vocal của liên quân 2 ăn đứt liên quân 1. Teamwork tốt chia line đều tất cả đều được tỏa sáng, xứng đáng viral nha",xứng đáng viral nha,95,114,POPULARITY,GENERAL,False
+UgzOx3Q9mdGtfzZEn_Z4AaABAg,Kiểu chia đều phù hợp với chất giọng mọi người nên hợp lại siu hay . Đến đoạn của ai đều cuốn bởi chất giọng của họ . Siu đỉnh siu đỉnh,phù hợp với chất giọng mọi người,14,46,CONTENT,CONTENT,True
+UgzOx3Q9mdGtfzZEn_Z4AaABAg,Kiểu chia đều phù hợp với chất giọng mọi người nên hợp lại siu hay . Đến đoạn của ai đều cuốn bởi chất giọng của họ . Siu đỉnh siu đỉnh,siu hay,59,66,CONTENT,CONTENT,True
+UgzOx3Q9mdGtfzZEn_Z4AaABAg,Kiểu chia đều phù hợp với chất giọng mọi người nên hợp lại siu hay . Đến đoạn của ai đều cuốn bởi chất giọng của họ . Siu đỉnh siu đỉnh,cuốn bởi chất giọng của họ,89,115,VOCAL,VOCAL,True
+UgzOx3Q9mdGtfzZEn_Z4AaABAg,Kiểu chia đều phù hợp với chất giọng mọi người nên hợp lại siu hay . Đến đoạn của ai đều cuốn bởi chất giọng của họ . Siu đỉnh siu đỉnh,Siu đỉnh siu đỉnh,118,135,GENERAL,VOCAL,False
+UgwFGTCgUifS1AKM66h4AaABAg,❤Atus❤suất sắc,suất sắc,6,14,GENERAL,GENERAL,True
+UgzdJf-Rus5MPdDx9LR4AaABAg,Thích đoạn hát của Quang Trung 😊,Thích,0,5,VOCAL,VOCAL,True
+UgyklYncxkSFQlU1e-14AaABAg,"Anh Đỗ Phú Quí múa dẻo ghê
+😄",dẻo ghê,19,26,DANCE,DANCE,True
+UgwIf84eNOzoZjD2Rtl4AaABAg,Bảnh là chảnh liền🤗🤗🤗,chảnh liền,8,18,GENERAL,VISUAL,False
+Ugx8xPyxex8Pevk4d9V4AaABAg,Dàn anh trai bảnh nhất chương trình,bảnh nhất chương trình,13,35,VISUAL,VISUAL,True
+UgxSfHy1PAI0sMRA0t54AaABAg,thích nhất câu của captian và anh trông ngầu đét,ngầu đét,40,48,VISUAL,VISUAL,True
+UgxSfHy1PAI0sMRA0t54AaABAg,thích nhất câu của captian và anh trông ngầu đét,thích nhất,0,10,CONTENT,CONTENT,True
+UgypkGqhOr5fdcwtqFd4AaABAg,1:06 thích đoạn của captain á,thích,5,10,CONTENT,CONTENT,True
+UgyCt9tYj0eRxAQeu1J4AaABAg,Lần đầu biết đến a Hùng Huỳnh mê không lối thoát,mê không lối thoát,30,48,INTERACTION,GENERAL,False
+UgwD8SWhp6I0Lj7x35l4AaABAg,Thích Cái cách suất hiện của Hùng huỳnh ghê á,Thích Cái cách suất hiện,0,24,PERFORMANCE,PERFORMANCE,True
+UgzS5yIRD8Iz3OEm1Ah4AaABAg,Xứng đáng chiến thắng,Xứng đáng chiến thắng,0,21,AWARD_RESULT,AWARD_RESULT,True
+Ugw-K0adYtEfOrSCdXF4AaABAg,Bảnh hay quá,hay quá,5,12,GENERAL,GENERAL,True
+Ugzhad5yRvFdeG5crZV4AaABAg,Quang anh với voi bản đôn của e giỏi quá aaaa,giỏi quá aaaa,32,45,GENERAL,GENERAL,True
+UgxU0vJiCUNvzU7G8ih4AaABAg,"Từ đoạn Quang Trung, Song Luân tới Anh Tú nổi da gà luôn",nổi da gà luôn,42,56,CONTENT,CONTENT,True
+Ugzpxp7RokPZNOK-wdB4AaABAg,Thích cái khúc Anh Tú Voi Bản Đôn vang lên câu LIKE A STAR quá luôn ý,Thích,0,5,CONTENT,CONTENT,True
+UgxAL91h1PF2XkPajk94AaABAg,"ban đầu mình không biết Captain là ai nhưng xem đoạn lúc đoạn bạn dẫn bước rất cuốn 
+và Rhyder hát thấy 2 bạn giỏi thật sự",rất cuốn,75,83,PERFORMANCE,CONTENT,False
+UgxAL91h1PF2XkPajk94AaABAg,"ban đầu mình không biết Captain là ai nhưng xem đoạn lúc đoạn bạn dẫn bước rất cuốn 
+và Rhyder hát thấy 2 bạn giỏi thật sự",2 bạn giỏi thật sự,104,122,GENERAL,GENERAL,True
+UgysFu0PMAw9S8EvQj94AaABAg,Mạnh ai nấy viral trời ơi 😭 từ cái concept đến line từng người quá đồng đều,Mạnh ai nấy viral trời ơi,0,25,POPULARITY,POPULARITY,True
+UgysFu0PMAw9S8EvQj94AaABAg,Mạnh ai nấy viral trời ơi 😭 từ cái concept đến line từng người quá đồng đều,quá đồng đều,63,75,CONTENT,CONTENT,True
+Ugy-aypun_ni2neZPHh4AaABAg,Đoạn highnote của ông Voi bùng nổ thiệt chứ,bùng nổ thiệt chứ,26,43,VOCAL,VOCAL,True
+Ugx9LR0XfXh3_TXYw5B4AaABAg,ATUS sáng sân khấu quãi chưởng. mê qué 😍🥰,sáng sân khấu quãi chưởng,5,30,VISUAL,VISUAL,True
+Ugx9LR0XfXh3_TXYw5B4AaABAg,ATUS sáng sân khấu quãi chưởng. mê qué 😍🥰,mê qué,32,38,INTERACTION,VISUAL,False
+UgxdFsYx5kBW6g6GWBd4AaABAg,"Đội này ai cũng cuốn vậy nè, coi đến đâu bất ngờ đến đấy, thích từ cái intro giới thiệu truóc khi trình diễn rồi",ai cũng cuốn vậy nè,8,27,CONTENT,GENERAL,False
+UgxdFsYx5kBW6g6GWBd4AaABAg,"Đội này ai cũng cuốn vậy nè, coi đến đâu bất ngờ đến đấy, thích từ cái intro giới thiệu truóc khi trình diễn rồi",đến đâu bất ngờ đến đấy,33,56,CONTENT,GENERAL,False
+UgxdFsYx5kBW6g6GWBd4AaABAg,"Đội này ai cũng cuốn vậy nè, coi đến đâu bất ngờ đến đấy, thích từ cái intro giới thiệu truóc khi trình diễn rồi",thích từ cái intro giới thiệu truóc khi trình diễn rồi,58,112,CONTENT,CONTENT,True
+Ugy8ypKOX7lNnR78jy54AaABAg,"Khúc bè cao là Phạm Anh Duy, yêu Diệu vì giọng hát quá hay❤❤❤",yêu,29,32,VOCAL,INTERACTION,False
+Ugy8ypKOX7lNnR78jy54AaABAg,"Khúc bè cao là Phạm Anh Duy, yêu Diệu vì giọng hát quá hay❤❤❤",quá hay,51,58,VOCAL,VOCAL,True
+Ugyt0ZSB8wYLA_TIdUZ4AaABAg,Khúc captain và rhyder hay ghê,hay ghê,23,30,CONTENT,CONTENT,True
+UgytcC0ds580KSxGpj54AaABAg,"Nghe đi nghe lại vẫn thấy hay , cuốn k thoát ra nổi cái điệu nhảy của captain",Nghe đi nghe lại vẫn thấy hay,0,29,GENERAL,GENERAL,True
+UgytcC0ds580KSxGpj54AaABAg,"Nghe đi nghe lại vẫn thấy hay , cuốn k thoát ra nổi cái điệu nhảy của captain",cuốn k thoát ra nổi,32,51,DANCE,DANCE,True
+Ugz98d5iyScqxglIt_54AaABAg,ATUS đẹp điên trời ơiiiiii,đẹp điên trời ơiiiiii,5,26,VISUAL,VISUAL,True
+UgzVJeE84Zv8SE_eJ554AaABAg,Mê rhyder quá trời,Mê,0,2,INTERACTION,INTERACTION,True
+Ugy_EOCWgXGMMru6l3l4AaABAg,Ngầu quá DƯƠNG ơi,Ngầu quá,0,8,VISUAL,VISUAL,True
+UgxTh-_fN943BW6bCRN4AaABAg,đoạn Captain vs Rhyder vẫn quá ư là cuốn,quá ư là cuốn,27,40,CONTENT,CONTENT,True
+Ugyto8tbxTQleDKVJMB4AaABAg,Với tui thì EXSH với 2 bài tập 1 thì cả 2 bài cảm giác cứ lúc lên lúc xuống ko hay bằng bên ATSH (ykr),cứ lúc lên lúc xuống ko hay bằng,55,87,CONTENT,GENERAL,False
+Ugx-rGytAasytPkfNZV4AaABAg,Thích ver của Phạm Đình Thái Ngân với Phạm Anh Duy nhất cuốn kiểu j á,cuốn kiểu j á,56,69,CONTENT,GENERAL,False
+Ugx-rGytAasytPkfNZV4AaABAg,Thích ver của Phạm Đình Thái Ngân với Phạm Anh Duy nhất cuốn kiểu j á,Thích,0,5,CONTENT,CONTENT,True
+Ugy_lQCkEg9XsgWHqp94AaABAg,Một cái phong cách ngầu lòi một cái phong cách nhẹ nhàng ❤,ngầu lòi,19,27,VISUAL,VISUAL,True
+Ugy_lQCkEg9XsgWHqp94AaABAg,Một cái phong cách ngầu lòi một cái phong cách nhẹ nhàng ❤,nhẹ nhàng,47,56,VISUAL,VISUAL,True
+Ugz7Wq3K-AMc2nYnFQp4AaABAg,nghe bài này gần chục lần rồi hay quá trời hay cuốn nữa,hay quá trời hay cuốn nữa,30,55,GENERAL,GENERAL,True
+UgxamShOFHaDCIS_PYJ4AaABAg,Replay cái đoạn Anh Tú quăng khăn 1 tỉ lần. Captain hát hay sáng sân khấu thôi rồi luôn❤,hay,56,59,VOCAL,VOCAL,True
+UgxamShOFHaDCIS_PYJ4AaABAg,Replay cái đoạn Anh Tú quăng khăn 1 tỉ lần. Captain hát hay sáng sân khấu thôi rồi luôn❤,sáng sân khấu thôi rồi luôn,60,87,VISUAL,VISUAL,True
+Ugx25u25LH8swbZ5zjR4AaABAg,"Nhớ Rhyder ở ATSH lại vào đây xem lại, vừa Suy xong vui ngay",vừa Suy xong vui ngay,39,60,GENERAL,GENERAL,True
+UgyMbsCFetG9oa3BQOt4AaABAg,Ui Voi Bản Đôn lên note đỉnh theeeee,đỉnh theeeee,24,36,VOCAL,VOCAL,True
+Ugzv9HfDqB832khwmg54AaABAg,LM2 bảnh rõ ràng phân chia bố cục diễn đồng đều,rõ ràng phân chia bố cục diễn đồng đều,9,47,CONTENT,CONTENT,True
+UgwbZc-90QkwyeIZMtB4AaABAg,Khúc captian nghe cuốn ghê,cuốn ghê,18,26,CONTENT,CONTENT,True
+UgyExGJbx6DFuEDksW54AaABAg,Tôi yêu chương trình này rất nhiều.đến giờ tôi vẫn quay lại cày view cho nó 🎉🎉,yêu,4,7,INTERACTION,INTERACTION,True
+UgxrJNWBtSsyRt6MaOh4AaABAg,bài nghe cuốn vãi! trong đầu toàn like a star,cuốn vãi,9,17,GENERAL,GENERAL,True
+UgwhUmW_Bpl0EZkFz7t4AaABAg,Bài này rất cuốn thi thoảng lại vào nghe lại vẫn thấy hay,rất cuốn,8,16,GENERAL,GENERAL,True
+UgwhUmW_Bpl0EZkFz7t4AaABAg,Bài này rất cuốn thi thoảng lại vào nghe lại vẫn thấy hay,thi thoảng lại vào nghe lại vẫn thấy hay,17,57,GENERAL,GENERAL,True
+UgwG71aQJvjZvJz0Tm14AaABAg,"Lq2 hay hơn mà bố cục bài, chia line cũng ok hơn nữa. Xứng đáng 👏🕺",hay hơn,4,11,GENERAL,GENERAL,True
+UgwG71aQJvjZvJz0Tm14AaABAg,"Lq2 hay hơn mà bố cục bài, chia line cũng ok hơn nữa. Xứng đáng 👏🕺",cũng ok hơn nữa,37,52,CONTENT,CONTENT,True
+UgwG71aQJvjZvJz0Tm14AaABAg,"Lq2 hay hơn mà bố cục bài, chia line cũng ok hơn nữa. Xứng đáng 👏🕺",Xứng đáng,54,63,AWARD_RESULT,GENERAL,False
+Ugyp-oifiQD0nTz_lkt4AaABAg,"Hay quá lun, thích anh Gemini Hùng Huỳnh lắm nha🤭",Hay quá lun,0,11,GENERAL,GENERAL,True
+Ugyp-oifiQD0nTz_lkt4AaABAg,"Hay quá lun, thích anh Gemini Hùng Huỳnh lắm nha🤭",thích,13,18,INTERACTION,INTERACTION,True
+UgzhTouJ9EzMzun6XfJ4AaABAg,Tr ơi coi lại vẫn nổi da gà quá hayyy,nổi da gà quá hayyy,18,37,GENERAL,GENERAL,True
+UgznWzNDIdCAgYEiheZ4AaABAg,"Liên Quân 2 cực đỉnh với màn trình diễn đầy ấn tượng. BẢNH lắm nè, cần tiếp tục phát huy ở những tập sau nhé ! 👏👏👏👏",cực đỉnh,12,20,GENERAL,GENERAL,True
+UgznWzNDIdCAgYEiheZ4AaABAg,"Liên Quân 2 cực đỉnh với màn trình diễn đầy ấn tượng. BẢNH lắm nè, cần tiếp tục phát huy ở những tập sau nhé ! 👏👏👏👏",đầy ấn tượng,40,52,CONTENT,PERFORMANCE,False
+Ugyt-HwpBjmaYbYJhEN4AaABAg,hay đỉnh gủ chóp luôn,hay đỉnh gủ chóp luôn,0,21,GENERAL,GENERAL,True
+UgzE6eWIdexZCH1yqdV4AaABAg,"Rhyder và Captain,Phạm Anh Duy hát hay",hay,35,38,VOCAL,GENERAL,False
+Ugx3EQqjjUxR7Q2T1v14AaABAg,Huyền thoại luôn,Huyền thoại luôn,0,16,GENERAL,GENERAL,True
+UgzVXzgrJYWDYpc0rdx4AaABAg,"Bài nào có Rhyder đều cuốn, quán quân lòng tui",đều cuốn,18,26,GENERAL,GENERAL,True
+UgxhKJ3TSfXd0XNv7Yx4AaABAg,Kho báu của Cody nè. Chúc bé iu snvv ...... sẽ có thêm nhiều thành công trên con đường sự nghiệp sắp tới nhaaaaaaa. MÃI LÀ KHÓ BÁU CỦA CODY ......,Kho báu,0,7,INTERACTION,GENERAL,False
+UgxhKJ3TSfXd0XNv7Yx4AaABAg,Kho báu của Cody nè. Chúc bé iu snvv ...... sẽ có thêm nhiều thành công trên con đường sự nghiệp sắp tới nhaaaaaaa. MÃI LÀ KHÓ BÁU CỦA CODY ......,MÃI LÀ KHÓ BÁU,116,130,INTERACTION,GENERAL,False
+Ugy59-99PmHXguaVbSZ4AaABAg,nghe lui nghe tới ko bt chán,nghe lui nghe tới ko bt chán,0,28,GENERAL,GENERAL,True
+UgxksjUzx0Yt-lnGoQR4AaABAg,rất hay,rất hay,0,7,GENERAL,GENERAL,True
+Ugw1ApypyvCOZzs20LN4AaABAg,"Wonbi ơi, cái khúc break dance sao vậy 😊",sao vậy,31,38,DANCE,DANCE,True
+UgwJrmoVoKyKprKBr8h4AaABAg,"Thành viên nào cũng hát hay,  Dương Domic lên tông mượt thế",mượt thế,51,59,VOCAL,VOCAL,True
+UgwJrmoVoKyKprKBr8h4AaABAg,"Thành viên nào cũng hát hay,  Dương Domic lên tông mượt thế",hay,24,27,VOCAL,VOCAL,True
+UgxcnY0bqVTeBneifgV4AaABAg,hayyyyyyyyyyyyyyy quá iu buitruonglinh congb weann với dương domicc quóo,hayyyyyyyyyyyyyyy quá,0,21,GENERAL,INTERACTION,False
+UgxcnY0bqVTeBneifgV4AaABAg,hayyyyyyyyyyyyyyy quá iu buitruonglinh congb weann với dương domicc quóo,iu,22,24,INTERACTION,INTERACTION,True
+UgwaT1AOZV9OcdnjaHF4AaABAg,Mấy anh trai quá đỉnh. Quân A.P lead team siêu siêu đỉnhhhh. Ngọc hát siêu hay luôn ấy,quá đỉnh,13,21,GENERAL,GENERAL,True
+UgwaT1AOZV9OcdnjaHF4AaABAg,Mấy anh trai quá đỉnh. Quân A.P lead team siêu siêu đỉnhhhh. Ngọc hát siêu hay luôn ấy,siêu siêu đỉnhhhh,42,59,CONTENT,CONTENT,True
+UgwaT1AOZV9OcdnjaHF4AaABAg,Mấy anh trai quá đỉnh. Quân A.P lead team siêu siêu đỉnhhhh. Ngọc hát siêu hay luôn ấy,siêu hay luôn ấy,70,86,VOCAL,VOCAL,True
+UgxDzHybDkKPnSyStT54AaABAg,"#1 âm nhạc thịnh hành vì team  Quân A.P, Pháp Kiều, Quang Trung, Ali Hoàng Dương, Lâm Bảo Ngọc, họ xứng đáng được như vậy. Tự hào quá đii aaaaaa",xứng đáng được như vậy,99,121,POPULARITY,AWARD_RESULT,False
+UgxDzHybDkKPnSyStT54AaABAg,"#1 âm nhạc thịnh hành vì team  Quân A.P, Pháp Kiều, Quang Trung, Ali Hoàng Dương, Lâm Bảo Ngọc, họ xứng đáng được như vậy. Tự hào quá đii aaaaaa",Tự hào quá đii aaaaaa,123,144,INTERACTION,GENERAL,False
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",đỉnh cao,50,58,CONTENT,CONTENT,True
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",ai xũng toả sáng,60,76,PERFORMANCE,PERFORMANCE,True
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",đúng thế mạnh,155,168,GENERAL,GENERAL,True
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",quá hợp rồi,186,197,GENERAL,GENERAL,True
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",khỏi bàn rồi,121,133,VOCAL,VOCAL,True
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",vẫn tuyệt vời như mọi khi,213,238,GENERAL,GENERAL,True
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",quá đỉnh,264,272,PERFORMANCE,PERFORMANCE,True
+Ugxt_9TW2UYv58h5B6B4AaABAg,"Nghe lại không biết bao lần rùi Quân AP lead team đỉnh cao, ai xũng toả sáng, lần này ổng thử sức rap nữa, giọng hát thì khỏi bàn rồi, Ali Hoàng Dương thì đúng thế mạnh, Quang Trung thì quá hợp rồi, Pháp Kiều thì vẫn tuyệt vời như mọi khi. Chị Lâm Bảo Ngọc hỗ trợ quá đỉnh. Kết hợp hoàn hảo luôn",hoàn hảo luôn,282,295,PERFORMANCE,PERFORMANCE,True
+UgxjGbN1YASnXd3qfq54AaABAg,"Bài hát này quá hay quá cảm xúc Quân AP Ali QTrung bé Kiều đều thấy được điểm bức phá mới 
+Ai like tui sẽ xem lại",quá hay quá cảm xúc,12,31,GENERAL,GENERAL,True
+UgxjGbN1YASnXd3qfq54AaABAg,"Bài hát này quá hay quá cảm xúc Quân AP Ali QTrung bé Kiều đều thấy được điểm bức phá mới 
+Ai like tui sẽ xem lại",đều thấy được điểm bức phá mới,59,89,CONTENT,PERFORMANCE,False
+UgwGfGLvhf6OHM9iB7t4AaABAg,Ali với quân hát hay vãi luôn,hay vãi luôn,17,29,VOCAL,VOCAL,True
+UgyC8__93lr8W9TXNPV4AaABAg,"Nghe bài này 1 lần mà nhớ nhất giai điệu bài này thôi, đội trưởng Quân A.P xuất sắc quá và các thành viên hát, rap hay, Lâm Bảo Ngọc nốt cao quá đẳng cấp luôn",nhớ nhất giai điệu bài này thôi,22,53,CONTENT,INTERACTION,False
+UgyC8__93lr8W9TXNPV4AaABAg,"Nghe bài này 1 lần mà nhớ nhất giai điệu bài này thôi, đội trưởng Quân A.P xuất sắc quá và các thành viên hát, rap hay, Lâm Bảo Ngọc nốt cao quá đẳng cấp luôn",xuất sắc quá,75,87,GENERAL,GENERAL,True
+UgyC8__93lr8W9TXNPV4AaABAg,"Nghe bài này 1 lần mà nhớ nhất giai điệu bài này thôi, đội trưởng Quân A.P xuất sắc quá và các thành viên hát, rap hay, Lâm Bảo Ngọc nốt cao quá đẳng cấp luôn",hay,115,118,VOCAL,VOCAL,True
+UgyC8__93lr8W9TXNPV4AaABAg,"Nghe bài này 1 lần mà nhớ nhất giai điệu bài này thôi, đội trưởng Quân A.P xuất sắc quá và các thành viên hát, rap hay, Lâm Bảo Ngọc nốt cao quá đẳng cấp luôn",quá đẳng cấp luôn,141,158,VOCAL,VOCAL,True
+UgxDqks4sFQTYZlWrrZ4AaABAg,"Hát câu nào nổi da gà câu đó, khá bất ngờ với team Q A.P",nổi da gà câu đó,12,28,VOCAL,VOCAL,True
+UgxDqks4sFQTYZlWrrZ4AaABAg,"Hát câu nào nổi da gà câu đó, khá bất ngờ với team Q A.P",khá bất ngờ,30,41,GENERAL,VOCAL,False
+UgxT7ZuTT7eYG-G0hgd4AaABAg,"Lâm Bảo Ngọc lên nốt cao mượt như bơ, Quân A.P hoàn thiện cả phần rap và hát, Pháp Kiều thả flow luôn hay và độc bản, Ali Hoàng Dương có chất giọng chẳng lẩn vào ai, Quang Trung feel melody ngọt và nịnh tai khủng khiếp. Regret quá giỏi!",mượt như bơ,25,36,VOCAL,VOCAL,True
+UgxT7ZuTT7eYG-G0hgd4AaABAg,"Lâm Bảo Ngọc lên nốt cao mượt như bơ, Quân A.P hoàn thiện cả phần rap và hát, Pháp Kiều thả flow luôn hay và độc bản, Ali Hoàng Dương có chất giọng chẳng lẩn vào ai, Quang Trung feel melody ngọt và nịnh tai khủng khiếp. Regret quá giỏi!",hoàn thiện,47,57,VOCAL,GENERAL,False
+UgxT7ZuTT7eYG-G0hgd4AaABAg,"Lâm Bảo Ngọc lên nốt cao mượt như bơ, Quân A.P hoàn thiện cả phần rap và hát, Pháp Kiều thả flow luôn hay và độc bản, Ali Hoàng Dương có chất giọng chẳng lẩn vào ai, Quang Trung feel melody ngọt và nịnh tai khủng khiếp. Regret quá giỏi!",luôn hay và độc bản,97,116,VOCAL,VOCAL,True
+UgxT7ZuTT7eYG-G0hgd4AaABAg,"Lâm Bảo Ngọc lên nốt cao mượt như bơ, Quân A.P hoàn thiện cả phần rap và hát, Pháp Kiều thả flow luôn hay và độc bản, Ali Hoàng Dương có chất giọng chẳng lẩn vào ai, Quang Trung feel melody ngọt và nịnh tai khủng khiếp. Regret quá giỏi!",chẳng lẩn vào ai,148,164,VOCAL,VOCAL,True
+UgxT7ZuTT7eYG-G0hgd4AaABAg,"Lâm Bảo Ngọc lên nốt cao mượt như bơ, Quân A.P hoàn thiện cả phần rap và hát, Pháp Kiều thả flow luôn hay và độc bản, Ali Hoàng Dương có chất giọng chẳng lẩn vào ai, Quang Trung feel melody ngọt và nịnh tai khủng khiếp. Regret quá giỏi!",ngọt và nịnh tai khủng khiếp,190,218,VOCAL,CONTENT,False
+UgxT7ZuTT7eYG-G0hgd4AaABAg,"Lâm Bảo Ngọc lên nốt cao mượt như bơ, Quân A.P hoàn thiện cả phần rap và hát, Pháp Kiều thả flow luôn hay và độc bản, Ali Hoàng Dương có chất giọng chẳng lẩn vào ai, Quang Trung feel melody ngọt và nịnh tai khủng khiếp. Regret quá giỏi!",quá giỏi,227,235,GENERAL,GENERAL,True
+Ugx4BBU5aDwfx3FFnC14AaABAg,Đoạn Quân AP rap nghe cuốn quá,cuốn quá,22,30,VOCAL,VOCAL,True
+UgyZvEpblTKbjnUzNHN4AaABAg,"Quân AP, Pháp Kiều, Lâm Bảo Ngọc, Quang Trung, Ali Hoàng Dương mãi đỉnh
+T o p 1 thẳng tiến",mãi đỉnh,63,71,GENERAL,GENERAL,True
+Ugw_qdQUz6raxzQKgOJ4AaABAg,"Quân AP - Pháp Kiều- Ali hoàng dương-Quang Trung-Lâm bảo Ngọc. Hoàn hảo đã tai,đã mắt luôn ủng hộ Regret",Hoàn hảo đã tai,63,78,GENERAL,GENERAL,True
+Ugw_qdQUz6raxzQKgOJ4AaABAg,"Quân AP - Pháp Kiều- Ali hoàng dương-Quang Trung-Lâm bảo Ngọc. Hoàn hảo đã tai,đã mắt luôn ủng hộ Regret",đã mắt,79,85,VISUAL,VISUAL,True
+Ugw_qdQUz6raxzQKgOJ4AaABAg,"Quân AP - Pháp Kiều- Ali hoàng dương-Quang Trung-Lâm bảo Ngọc. Hoàn hảo đã tai,đã mắt luôn ủng hộ Regret",ủng hộ,91,97,INTERACTION,INTERACTION,True
+UgxHVs6xZQRsZRbk0Q94AaABAg,Lụy bài này. Có lẽ là bài hay nhất trong ctrinh đối vs mình rồi,Lụy,0,3,INTERACTION,GENERAL,False
+UgxHVs6xZQRsZRbk0Q94AaABAg,Lụy bài này. Có lẽ là bài hay nhất trong ctrinh đối vs mình rồi,hay nhất,26,34,GENERAL,GENERAL,True
+Ugx0bsX1xt45-qGljTZ4AaABAg,"Quang Trung nỗ lực lắm luôn ấy, rất tuyệt vời luôn, anh rất hài hước, luôn luôn ủng hộ QT",nỗ lực lắm luôn ấy,12,30,PERSONALITY,PERSONALITY,True
+Ugx0bsX1xt45-qGljTZ4AaABAg,"Quang Trung nỗ lực lắm luôn ấy, rất tuyệt vời luôn, anh rất hài hước, luôn luôn ủng hộ QT",rất tuyệt vời luôn,32,50,GENERAL,GENERAL,True
+Ugx0bsX1xt45-qGljTZ4AaABAg,"Quang Trung nỗ lực lắm luôn ấy, rất tuyệt vời luôn, anh rất hài hước, luôn luôn ủng hộ QT",rất hài hước,56,68,PERSONALITY,PERSONALITY,True
+Ugx0bsX1xt45-qGljTZ4AaABAg,"Quang Trung nỗ lực lắm luôn ấy, rất tuyệt vời luôn, anh rất hài hước, luôn luôn ủng hộ QT",ủng hộ,80,86,INTERACTION,INTERACTION,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",dễ thương quá,13,26,VISUAL,VISUAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",nổi hết da gà,45,58,VOCAL,VOCAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",slay,69,73,VISUAL,VISUAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",hay,101,104,VOCAL,VOCAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",hài hước,106,114,PERSONALITY,PERSONALITY,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",đẹp trai,125,133,VISUAL,VISUAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",hay xĩu 10₫,146,157,VOCAL,VOCAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",hayyy,78,83,VOCAL,VOCAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",quá hợp giọng,171,184,VOCAL,VOCAL,True
+UgxyPWtOcwkONZBzImt4AaABAg,"Lâm Bảo Ngọc dễ thương quá ,nghe Ngọc hát mà nổi hết da gà, Chị Kiều slay rap hayyy, Quang Trung hát hay, hài hước, Quân A.p đẹp trai, giọng Quân hay xĩu 10₫, bài này thì quá hợp giọng của Ali ròiii.Team này tuyệt vời quá ạ",tuyệt vời quá ạ,208,223,GENERAL,GENERAL,True
+Ugzq8Yo1qRTLrYtswOR4AaABAg,"Tiện thể thì cũng mún nói là leader Quân A.P sẽ ra bài hát mới:""Đầu anh toàn là em"" vào 8/8 này. Hứa hẹn sẽ là một bài hág thatt hay nên mong mn ủng hộ ạ. Còn giờ thì c..à....y regres típ hoii",thatt hay,123,132,GENERAL,GENERAL,True
+Ugy8RbFewYZFMVchkMB4AaABAg,Lên thuyền đỉu vây thôi regret thooiiiiii QUÂN AP QUANG TRUNG PHÁP KIỀU MISEO LÂM BẢO NGỌC loveeee u,loveeee,91,98,INTERACTION,GENERAL,False
+Ugwy3dzZrBaS3RdblSh4AaABAg,Lâm Bảo Ngọc hỗ trợ rất tốt cho phần thi của 4 bạn . Khách mời và 4 bạn phối hợp rất nhịp nhàng ^^,rất tốt cho phần thi của 4 bạn,20,50,PERFORMANCE,PERFORMANCE,True
+Ugwy3dzZrBaS3RdblSh4AaABAg,Lâm Bảo Ngọc hỗ trợ rất tốt cho phần thi của 4 bạn . Khách mời và 4 bạn phối hợp rất nhịp nhàng ^^,rất nhịp nhàng,81,95,PERFORMANCE,INTERACTION,False
+UgwoM5QQwTNvd8K4xwl4AaABAg,"Với những khó khăn mà team đã gặp phải từ khi pick team đến khi tiết mục đc lên sóng thì ngay bây giờ đây cả team đã gặt hái được thành quả xứng đáng với những gì mà team đã làm.
+QUÂN AP QUANG TRUNG ALI HOÀNG DƯƠNG PHÁP KIỀU LÂM BẢO NGỌC 
+Cả nhà chúng ta rất giỏi, cùng nhau giữ vững t0p 1 cho team nhé mọi người",xứng đáng với những gì mà team đã làm,140,177,AWARD_RESULT,AWARD_RESULT,True
+UgwoM5QQwTNvd8K4xwl4AaABAg,"Với những khó khăn mà team đã gặp phải từ khi pick team đến khi tiết mục đc lên sóng thì ngay bây giờ đây cả team đã gặt hái được thành quả xứng đáng với những gì mà team đã làm.
+QUÂN AP QUANG TRUNG ALI HOÀNG DƯƠNG PHÁP KIỀU LÂM BẢO NGỌC 
+Cả nhà chúng ta rất giỏi, cùng nhau giữ vững t0p 1 cho team nhé mọi người",rất giỏi,255,263,GENERAL,GENERAL,True
+UgwGptR4anVHtPtS5Ml4AaABAg,"yêu Quân Ap,Pháp Kiều,Ali Hoàng Dương,Quang Trung.Từ những người không ai lựa chọn khi về với nhau lại đem đến một bài hát đỉnh như vậyyyyyyy,TỰ HÀO!",đỉnh như vậyyyyyyy,123,141,GENERAL,GENERAL,True
+UgwGptR4anVHtPtS5Ml4AaABAg,"yêu Quân Ap,Pháp Kiều,Ali Hoàng Dương,Quang Trung.Từ những người không ai lựa chọn khi về với nhau lại đem đến một bài hát đỉnh như vậyyyyyyy,TỰ HÀO!",TỰ HÀO,142,148,INTERACTION,GENERAL,False
+UgwGptR4anVHtPtS5Ml4AaABAg,"yêu Quân Ap,Pháp Kiều,Ali Hoàng Dương,Quang Trung.Từ những người không ai lựa chọn khi về với nhau lại đem đến một bài hát đỉnh như vậyyyyyyy,TỰ HÀO!",yêu,0,3,INTERACTION,INTERACTION,True
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",hay điên tr ơi,15,29,VOCAL,VOCAL,True
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",replay chắc cả chục lần vẫn mê,31,61,VOCAL,INTERACTION,False
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",ấn tượng,71,79,VOCAL,VOCAL,True
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",mê điên á,193,202,VOCAL,VOCAL,True
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",ai cũng có đất diễn để toả sáng lun ấy,209,247,PERFORMANCE,PERFORMANCE,True
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",quá đỉnh,276,284,GENERAL,GENERAL,True
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",đỉnh điên làm thăng hoa cảm xúc cả bài hát,298,340,VOCAL,VOCAL,True
+UgyumsyZX-nj7yyXAHt4AaABAg,"Team này vocal hay điên tr ơi, replay chắc cả chục lần vẫn mê. Tập này ấn tượng vocal Ali Hoàng Dương, Quang Trung với khúc rap của Quân AP (vs khúc Pháp Kiều rap xong tới Quang Trung hát cũng mê điên á) thấy ai cũng có đất diễn để toả sáng lun ấy. Bonus thêm ca sĩ khách mời quá đỉnh, mấy nốt cao đỉnh điên làm thăng hoa cảm xúc cả bài hát. Nói chung 10đ hỏng nói nhèoooo",Nói chung 10đ hỏng nói nhèoooo,342,372,GENERAL,GENERAL,True
+UgztKd1Wy_jERgvcrBp4AaABAg,"REGRET hay cực ý 
+Pháp Kiều quá là slay luôn
+Quân A.P rap đỉnh thực sự
+Ali Hoàng Dương hát cuốn dữ dằn
+Quang Trung giọng hay xĩu
+Lâm Bảo Ngọc lên nốt cao quá mượt luôn",hay cực ý,7,16,GENERAL,GENERAL,True
+UgztKd1Wy_jERgvcrBp4AaABAg,"REGRET hay cực ý 
+Pháp Kiều quá là slay luôn
+Quân A.P rap đỉnh thực sự
+Ali Hoàng Dương hát cuốn dữ dằn
+Quang Trung giọng hay xĩu
+Lâm Bảo Ngọc lên nốt cao quá mượt luôn",quá là slay luôn,28,44,VISUAL,VISUAL,True
+UgztKd1Wy_jERgvcrBp4AaABAg,"REGRET hay cực ý 
+Pháp Kiều quá là slay luôn
+Quân A.P rap đỉnh thực sự
+Ali Hoàng Dương hát cuốn dữ dằn
+Quang Trung giọng hay xĩu
+Lâm Bảo Ngọc lên nốt cao quá mượt luôn",đỉnh thực sự,58,70,VOCAL,VOCAL,True
+UgztKd1Wy_jERgvcrBp4AaABAg,"REGRET hay cực ý 
+Pháp Kiều quá là slay luôn
+Quân A.P rap đỉnh thực sự
+Ali Hoàng Dương hát cuốn dữ dằn
+Quang Trung giọng hay xĩu
+Lâm Bảo Ngọc lên nốt cao quá mượt luôn",cuốn dữ dằn,91,102,VOCAL,VOCAL,True
+UgztKd1Wy_jERgvcrBp4AaABAg,"REGRET hay cực ý 
+Pháp Kiều quá là slay luôn
+Quân A.P rap đỉnh thực sự
+Ali Hoàng Dương hát cuốn dữ dằn
+Quang Trung giọng hay xĩu
+Lâm Bảo Ngọc lên nốt cao quá mượt luôn",hay xĩu,121,128,VOCAL,VOCAL,True
+UgztKd1Wy_jERgvcrBp4AaABAg,"REGRET hay cực ý 
+Pháp Kiều quá là slay luôn
+Quân A.P rap đỉnh thực sự
+Ali Hoàng Dương hát cuốn dữ dằn
+Quang Trung giọng hay xĩu
+Lâm Bảo Ngọc lên nốt cao quá mượt luôn",quá mượt luôn,154,167,VOCAL,VOCAL,True
+UgzqyvlmrtBoMmCtvE94AaABAg,"Quang Trung, Quân AP, Pháp Kiều, Ali Hoàng Dương, Lâm Bảo Ngọc, 1 phần trình diễn quá đỉnh",quá đỉnh,82,90,GENERAL,PERFORMANCE,False
+UgyVRo4x1CSElzFyC9J4AaABAg,Yêu Quân ap,Yêu,0,3,INTERACTION,GENERAL,False
+UgzKiPuc_TVWLo-L9Y14AaABAg,"mê team Quân A.P, mê chị Lâm Bảo Ngọc quá chòi, năng lượng siêu đỉnh, bài hát siêu meeeee",mê,0,2,INTERACTION,INTERACTION,True
+UgzKiPuc_TVWLo-L9Y14AaABAg,"mê team Quân A.P, mê chị Lâm Bảo Ngọc quá chòi, năng lượng siêu đỉnh, bài hát siêu meeeee",mê,18,20,INTERACTION,INTERACTION,True
+UgzKiPuc_TVWLo-L9Y14AaABAg,"mê team Quân A.P, mê chị Lâm Bảo Ngọc quá chòi, năng lượng siêu đỉnh, bài hát siêu meeeee",siêu đỉnh,59,68,PERFORMANCE,PERFORMANCE,True
+UgzKiPuc_TVWLo-L9Y14AaABAg,"mê team Quân A.P, mê chị Lâm Bảo Ngọc quá chòi, năng lượng siêu đỉnh, bài hát siêu meeeee",siêu meeeee,78,89,GENERAL,GENERAL,True
+UgxmyJphi2KMAaRBQ4t4AaABAg,iu iu ghê,iu iu ghê,0,9,INTERACTION,GENERAL,False
+UgwcUvEyKT5xMXyRQNh4AaABAg,"Oh my god, giọng LÂM BẢO NGỌC nghe hay và đã tai thật sự luôn. Quá tuyệt vời!!!!!!!!!!!!!!!!!!!!!!",hay và đã tai thật sự luôn,35,61,VOCAL,VOCAL,True
+UgwcUvEyKT5xMXyRQNh4AaABAg,"Oh my god, giọng LÂM BẢO NGỌC nghe hay và đã tai thật sự luôn. Quá tuyệt vời!!!!!!!!!!!!!!!!!!!!!!",Quá tuyệt vời,63,76,GENERAL,GENERAL,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",đỉnh khỏi bàn,26,39,VOCAL,VOCAL,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",đỉnh,60,64,VOCAL,VOCAL,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",hay ghê á trời,83,97,VOCAL,VOCAL,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",tuyệt vời,118,127,CONTENT,GENERAL,False
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",hay,132,135,VOCAL,VOCAL,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",giỏi,144,148,GENERAL,VOCAL,False
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",đều,159,162,CONTENT,CONTENT,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",Mê,193,195,INTERACTION,INTERACTION,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",cảm xúc thực sự,214,229,CONTENT,CONTENT,True
+UgwKSjKHFTUPewSuJ_V4AaABAg,"Giọng Lâm Bảo Ngọc và Ali đỉnh khỏi bàn , Pháp Kiều thì rap đỉnh, Quang Trung hát  hay ghê á trời, Quân AP đội trưởng tuyệt vời hát hay lại còn giỏi nữa, chia đều spotlight cho các thành viên. Mê bài này nhất nghe cảm xúc thực sự, 1 từ thôi là đỉnh",1 từ thôi là đỉnh,231,248,GENERAL,CONTENT,False
+UgxpT6TpsDOf2UdwDPZ4AaABAg,Quá hay cả nhóm a Quân AP hát rất rất hay ko có gì để chê lun tuyệt vời ấn tượng nhất khúc a Ali Hoàng Dương ảnh hát ảnh luyến quá hay nghe đến khúc anh hát mà đã tai gì đâu á nổi hết cả da gà..!,Quá hay,0,7,GENERAL,GENERAL,True
+UgxpT6TpsDOf2UdwDPZ4AaABAg,Quá hay cả nhóm a Quân AP hát rất rất hay ko có gì để chê lun tuyệt vời ấn tượng nhất khúc a Ali Hoàng Dương ảnh hát ảnh luyến quá hay nghe đến khúc anh hát mà đã tai gì đâu á nổi hết cả da gà..!,rất rất hay ko có gì để chê lun tuyệt vời,30,71,VOCAL,VOCAL,True
+UgxpT6TpsDOf2UdwDPZ4AaABAg,Quá hay cả nhóm a Quân AP hát rất rất hay ko có gì để chê lun tuyệt vời ấn tượng nhất khúc a Ali Hoàng Dương ảnh hát ảnh luyến quá hay nghe đến khúc anh hát mà đã tai gì đâu á nổi hết cả da gà..!,ấn tượng nhất,72,85,VOCAL,GENERAL,False
+UgxpT6TpsDOf2UdwDPZ4AaABAg,Quá hay cả nhóm a Quân AP hát rất rất hay ko có gì để chê lun tuyệt vời ấn tượng nhất khúc a Ali Hoàng Dương ảnh hát ảnh luyến quá hay nghe đến khúc anh hát mà đã tai gì đâu á nổi hết cả da gà..!,quá hay,127,134,VOCAL,VOCAL,True
+UgxpT6TpsDOf2UdwDPZ4AaABAg,Quá hay cả nhóm a Quân AP hát rất rất hay ko có gì để chê lun tuyệt vời ấn tượng nhất khúc a Ali Hoàng Dương ảnh hát ảnh luyến quá hay nghe đến khúc anh hát mà đã tai gì đâu á nổi hết cả da gà..!,đã tai gì đâu á nổi hết cả da gà,160,192,VOCAL,GENERAL,False
+UgzZN2WfRErq8Ce54zB4AaABAg,"Quá hay, quá đã. Rất thích team này, nghe bắt tai từ lần đầu tiên. Điều mình bất ngờ nhất là giọng hát của anh Ali Hoàng Dương, hào quang quán quân the voice đã quay trở lại.","Quá hay, quá đã",0,15,GENERAL,GENERAL,True
+UgzZN2WfRErq8Ce54zB4AaABAg,"Quá hay, quá đã. Rất thích team này, nghe bắt tai từ lần đầu tiên. Điều mình bất ngờ nhất là giọng hát của anh Ali Hoàng Dương, hào quang quán quân the voice đã quay trở lại.",Rất thích,17,26,INTERACTION,INTERACTION,True
+UgzZN2WfRErq8Ce54zB4AaABAg,"Quá hay, quá đã. Rất thích team này, nghe bắt tai từ lần đầu tiên. Điều mình bất ngờ nhất là giọng hát của anh Ali Hoàng Dương, hào quang quán quân the voice đã quay trở lại.",bắt tai từ lần đầu tiên,42,65,GENERAL,GENERAL,True
+UgzZN2WfRErq8Ce54zB4AaABAg,"Quá hay, quá đã. Rất thích team này, nghe bắt tai từ lần đầu tiên. Điều mình bất ngờ nhất là giọng hát của anh Ali Hoàng Dương, hào quang quán quân the voice đã quay trở lại.",bất ngờ nhất,77,89,GENERAL,VOCAL,False
+UgzZN2WfRErq8Ce54zB4AaABAg,"Quá hay, quá đã. Rất thích team này, nghe bắt tai từ lần đầu tiên. Điều mình bất ngờ nhất là giọng hát của anh Ali Hoàng Dương, hào quang quán quân the voice đã quay trở lại.",hào quang quán quân the voice đã quay trở lại,128,173,GENERAL,VOCAL,False
+UgyiXl_rlxVza5JHVPt4AaABAg,Regret quá hay khi có sự kết hợp hoàn hảo giữa nhóm Quân A.P và Lâm Bảo Ngọc,quá hay khi có sự kết hợp hoàn hảo,7,41,CONTENT,GENERAL,False
+UgzaXu1AENhE5MtVLzV4AaABAg,đỉnh quáa anh Quân A.P,đỉnh quáa,0,9,GENERAL,GENERAL,True
+Ugy-iT0lP1RmGybBK294AaABAg,"Pháp Kiều 
+Quân AP
+Ali Hoàng Dương
+Quang Trung
+Lâm Bảo Ngọc 
+Quá đỉnh một màn trình diễn tuyệt vời để lại nhiều ấn tượng",Quá đỉnh,61,69,GENERAL,GENERAL,True
+Ugy-iT0lP1RmGybBK294AaABAg,"Pháp Kiều 
+Quân AP
+Ali Hoàng Dương
+Quang Trung
+Lâm Bảo Ngọc 
+Quá đỉnh một màn trình diễn tuyệt vời để lại nhiều ấn tượng",tuyệt vời để lại nhiều ấn tượng,89,120,GENERAL,GENERAL,True
+Ugwb15Vxqk6kwgXTsdF4AaABAg,"Bài hát hay thật sự. Xem hoài không chán. 
+Quân A.P 
+Pháp Kiều
+Ali Hoàng Dương
+Quang Trung
+Lâm Bảo Ngọc",hay thật sự,8,19,GENERAL,GENERAL,True
+Ugwb15Vxqk6kwgXTsdF4AaABAg,"Bài hát hay thật sự. Xem hoài không chán. 
+Quân A.P 
+Pháp Kiều
+Ali Hoàng Dương
+Quang Trung
+Lâm Bảo Ngọc",Xem hoài không chán,21,40,GENERAL,GENERAL,True
+Ugxs-J6CfKlbrUqeRON4AaABAg,Vừa thương vừa mừng. Bài hát của sự nổ lực và cố gắng. Chúc mừng Regret.,Vừa thương vừa mừng,0,19,INTERACTION,INTERACTION,True
+Ugxs-J6CfKlbrUqeRON4AaABAg,Vừa thương vừa mừng. Bài hát của sự nổ lực và cố gắng. Chúc mừng Regret.,sự nổ lực và cố gắng,33,53,CONTENT,PERSONALITY,False
+UgwkC0PrfvHTwXaYETN4AaABAg,"Mọi người ơi khi bình luận thì tách chữ t.o.p v.i.e.w c.à.y và k dùng icon nhé không YT quét sẽ bị mất v.i.e.w ạ ,thêm nữa chuyển tài khoản thì v.i.e.w sẽ tăng nhanh hơn nè (mng like để nh ng biết hơn nhé)",nhanh hơn nè,182,195,POPULARITY,POPULARITY,True
+UgwrNeGQceVCX6AXLmZ4AaABAg,"Chị Lâm Bảo Ngọc hát hay quá ạ, lên nốt cao nghe đã thiệt chứ, nhai rộp rộp luôn ạ",hay quá ạ,21,30,VOCAL,VOCAL,True
+UgwrNeGQceVCX6AXLmZ4AaABAg,"Chị Lâm Bảo Ngọc hát hay quá ạ, lên nốt cao nghe đã thiệt chứ, nhai rộp rộp luôn ạ",đã thiệt chứ,49,61,VOCAL,VOCAL,True
+UgwrNeGQceVCX6AXLmZ4AaABAg,"Chị Lâm Bảo Ngọc hát hay quá ạ, lên nốt cao nghe đã thiệt chứ, nhai rộp rộp luôn ạ",nhai rộp rộp luôn ạ,63,82,VOCAL,VOCAL,True
+UgwWqDilrgWa_H58t0V4AaABAg,Tuyệt vời,Tuyệt vời,0,9,GENERAL,GENERAL,True
+Ugy3Bul1rCau37Lb7Jh4AaABAg,Me giọng Quang Trung bài này ghê,Me,0,2,VOCAL,VOCAL,True
+Ugx0jlIpR2YRL1vu8AV4AaABAg,Đỉnh của chópppp,Đỉnh của chópppp,0,16,GENERAL,GENERAL,True
+UgydYFM5PeaAzJhozUF4AaABAg,"Quá đỉnh luôn các anh ớiii. I love u Quân, Ali, Quang Trung, Pháp Kiều, Ngọc",Quá đỉnh luôn,0,13,GENERAL,GENERAL,True
+UgydYFM5PeaAzJhozUF4AaABAg,"Quá đỉnh luôn các anh ớiii. I love u Quân, Ali, Quang Trung, Pháp Kiều, Ngọc",love,30,34,INTERACTION,INTERACTION,True
+UgzKXYMSx942S1DSK9Z4AaABAg,"cất giọng một cái là ấn tượng liền , quá mê team này rùi!! mãi ủng hộ Quân Ap , Ali Hoàng Dương, Pháp Kiều, Quang Trung và khách mời xinh đẹp Lâm Bảo Ngọc",ấn tượng liền,21,34,VOCAL,VOCAL,True
+UgzKXYMSx942S1DSK9Z4AaABAg,"cất giọng một cái là ấn tượng liền , quá mê team này rùi!! mãi ủng hộ Quân Ap , Ali Hoàng Dương, Pháp Kiều, Quang Trung và khách mời xinh đẹp Lâm Bảo Ngọc",quá mê,37,43,GENERAL,INTERACTION,False
+UgzKXYMSx942S1DSK9Z4AaABAg,"cất giọng một cái là ấn tượng liền , quá mê team này rùi!! mãi ủng hộ Quân Ap , Ali Hoàng Dương, Pháp Kiều, Quang Trung và khách mời xinh đẹp Lâm Bảo Ngọc",xinh đẹp,133,141,VISUAL,VISUAL,True
+UgzKXYMSx942S1DSK9Z4AaABAg,"cất giọng một cái là ấn tượng liền , quá mê team này rùi!! mãi ủng hộ Quân Ap , Ali Hoàng Dương, Pháp Kiều, Quang Trung và khách mời xinh đẹp Lâm Bảo Ngọc",mãi ủng hộ,59,69,INTERACTION,INTERACTION,True
+UgzzBAgQpKiaEZOKZ_54AaABAg,"Xuất sắc  Quân AP,Quang Trung,Pháp Kiều,Ali Hoàng Dương",Xuất sắc,0,8,GENERAL,GENERAL,True
+UgwhwWPg2bUuQg2SZzp4AaABAg,Regret hạng 1,hạng 1,7,13,AWARD_RESULT,AWARD_RESULT,True
+UgwkX-TC9WeeXxI29cV4AaABAg,"Tr ơi Ali stage này đỉnh lắm luôn ấy , tr ơi , hát hay , visual  sáng bừng , nch là siêu mê",đỉnh lắm luôn ấy,20,36,GENERAL,GENERAL,True
+UgwkX-TC9WeeXxI29cV4AaABAg,"Tr ơi Ali stage này đỉnh lắm luôn ấy , tr ơi , hát hay , visual  sáng bừng , nch là siêu mê",hay,51,54,VOCAL,VOCAL,True
+UgwkX-TC9WeeXxI29cV4AaABAg,"Tr ơi Ali stage này đỉnh lắm luôn ấy , tr ơi , hát hay , visual  sáng bừng , nch là siêu mê",sáng bừng,65,74,VISUAL,VISUAL,True
+UgwkX-TC9WeeXxI29cV4AaABAg,"Tr ơi Ali stage này đỉnh lắm luôn ấy , tr ơi , hát hay , visual  sáng bừng , nch là siêu mê",nch là siêu mê,77,91,INTERACTION,VISUAL,False
+UgxA9p0VXk_yMvejuvp4AaABAg,Regret vẫn là 1 cái gì đó để lại nhiều cảm xúc cho mình khi nghe. Team Quân Ap mọi người đã cố gắng rất nhiều để đưa ra một tác phẩm hay như vậy. Yêu mọi người rất nhiều,vẫn là 1 cái gì đó để lại nhiều cảm xúc cho mình khi nghe,7,64,GENERAL,GENERAL,True
+UgxA9p0VXk_yMvejuvp4AaABAg,Regret vẫn là 1 cái gì đó để lại nhiều cảm xúc cho mình khi nghe. Team Quân Ap mọi người đã cố gắng rất nhiều để đưa ra một tác phẩm hay như vậy. Yêu mọi người rất nhiều,cố gắng rất nhiều,92,109,GENERAL,PERSONALITY,False
+UgxA9p0VXk_yMvejuvp4AaABAg,Regret vẫn là 1 cái gì đó để lại nhiều cảm xúc cho mình khi nghe. Team Quân Ap mọi người đã cố gắng rất nhiều để đưa ra một tác phẩm hay như vậy. Yêu mọi người rất nhiều,hay như vậy,133,144,GENERAL,GENERAL,True
+UgxA9p0VXk_yMvejuvp4AaABAg,Regret vẫn là 1 cái gì đó để lại nhiều cảm xúc cho mình khi nghe. Team Quân Ap mọi người đã cố gắng rất nhiều để đưa ra một tác phẩm hay như vậy. Yêu mọi người rất nhiều,Yêu,146,149,INTERACTION,INTERACTION,True
+UgwlEHLjvWb4YU2gc9J4AaABAg,Muốn xem đoạn reaction bài này của các anh trai ghê á,Muốn xem,0,8,INTERACTION,CONTENT,False
+UgwDPL0MqVwRaP2fZfx4AaABAg,Mê vocal của Ali quá à,Mê,0,2,VOCAL,VOCAL,True
+UgzlHrC9p8Z0-hywOfR4AaABAg,Quân AP mãi đỉnh 🎉🎉🎉,mãi đỉnh,8,16,GENERAL,GENERAL,True
+Ugx7ivUHB_V20QJntzx4AaABAg,"Bài này thực sự rất hay , nghe quài không chán",thực sự rất hay,8,23,GENERAL,GENERAL,True
+Ugx7ivUHB_V20QJntzx4AaABAg,"Bài này thực sự rất hay , nghe quài không chán",nghe quài không chán,26,46,GENERAL,GENERAL,True
+Ugwg_mE0hBBceJRD7_54AaABAg,"Mình ko phải fan của Hùng, cũng ít khi xem chương trình giải trí của Việt Nam..nhưng ko hiểu sao rất thích bạn Quang Hùng vì tính tình hiền lành của bạn này..mình theo dõi Tinh Hà Say Hi cũng vì bạn ấy rất giỏi, nhiều bài hát có ban ấy trong đội đều rất hay..Giải chung kết hôm nay mình cảm thấy rất thất vọng. Bạn ấy xứng đáng thêm nhiều giải phụ chứ ko chỉ có giải quán quân.",ko hiểu sao rất thích,85,106,INTERACTION,INTERACTION,True
+Ugwg_mE0hBBceJRD7_54AaABAg,"Mình ko phải fan của Hùng, cũng ít khi xem chương trình giải trí của Việt Nam..nhưng ko hiểu sao rất thích bạn Quang Hùng vì tính tình hiền lành của bạn này..mình theo dõi Tinh Hà Say Hi cũng vì bạn ấy rất giỏi, nhiều bài hát có ban ấy trong đội đều rất hay..Giải chung kết hôm nay mình cảm thấy rất thất vọng. Bạn ấy xứng đáng thêm nhiều giải phụ chứ ko chỉ có giải quán quân.",hiền lành,135,144,PERSONALITY,PERSONALITY,True
+Ugwg_mE0hBBceJRD7_54AaABAg,"Mình ko phải fan của Hùng, cũng ít khi xem chương trình giải trí của Việt Nam..nhưng ko hiểu sao rất thích bạn Quang Hùng vì tính tình hiền lành của bạn này..mình theo dõi Tinh Hà Say Hi cũng vì bạn ấy rất giỏi, nhiều bài hát có ban ấy trong đội đều rất hay..Giải chung kết hôm nay mình cảm thấy rất thất vọng. Bạn ấy xứng đáng thêm nhiều giải phụ chứ ko chỉ có giải quán quân.",rất giỏi,202,210,GENERAL,GENERAL,True
+Ugwg_mE0hBBceJRD7_54AaABAg,"Mình ko phải fan của Hùng, cũng ít khi xem chương trình giải trí của Việt Nam..nhưng ko hiểu sao rất thích bạn Quang Hùng vì tính tình hiền lành của bạn này..mình theo dõi Tinh Hà Say Hi cũng vì bạn ấy rất giỏi, nhiều bài hát có ban ấy trong đội đều rất hay..Giải chung kết hôm nay mình cảm thấy rất thất vọng. Bạn ấy xứng đáng thêm nhiều giải phụ chứ ko chỉ có giải quán quân.",rất hay,250,257,GENERAL,GENERAL,True
+Ugwg_mE0hBBceJRD7_54AaABAg,"Mình ko phải fan của Hùng, cũng ít khi xem chương trình giải trí của Việt Nam..nhưng ko hiểu sao rất thích bạn Quang Hùng vì tính tình hiền lành của bạn này..mình theo dõi Tinh Hà Say Hi cũng vì bạn ấy rất giỏi, nhiều bài hát có ban ấy trong đội đều rất hay..Giải chung kết hôm nay mình cảm thấy rất thất vọng. Bạn ấy xứng đáng thêm nhiều giải phụ chứ ko chỉ có giải quán quân.",rất thất vọng,296,309,AWARD_RESULT,AWARD_RESULT,True
+Ugwg_mE0hBBceJRD7_54AaABAg,"Mình ko phải fan của Hùng, cũng ít khi xem chương trình giải trí của Việt Nam..nhưng ko hiểu sao rất thích bạn Quang Hùng vì tính tình hiền lành của bạn này..mình theo dõi Tinh Hà Say Hi cũng vì bạn ấy rất giỏi, nhiều bài hát có ban ấy trong đội đều rất hay..Giải chung kết hôm nay mình cảm thấy rất thất vọng. Bạn ấy xứng đáng thêm nhiều giải phụ chứ ko chỉ có giải quán quân.",xứng đáng thêm nhiều giải phụ chứ ko chỉ có giải quán quân,318,376,AWARD_RESULT,AWARD_RESULT,True
+UgyagNgNRSMutS5vk1R4AaABAg,Theo dõi Quang Hùng từ chương trình Anh trai say hi đến Tinh hà say hi.Từ ko phải fan trưởng thành fan.Chỉ tiếc năm nay em ấy không được lender icon.Em ấy dẫn dắt đội quá xuất sắc.Các vòng đều tạo hit vậy mà anh em lại ko vote.Mong sau chương trình em vẫn tỏa sáng.Tôi sẽ cố gắng mua vé Tinh hà say hi ở Las Vegas.Một fan của Quang Hùng đến từ Mỹ.🇺🇸,Chỉ tiếc năm nay em ấy không được lender icon,103,148,AWARD_RESULT,POPULARITY,False
+UgyagNgNRSMutS5vk1R4AaABAg,Theo dõi Quang Hùng từ chương trình Anh trai say hi đến Tinh hà say hi.Từ ko phải fan trưởng thành fan.Chỉ tiếc năm nay em ấy không được lender icon.Em ấy dẫn dắt đội quá xuất sắc.Các vòng đều tạo hit vậy mà anh em lại ko vote.Mong sau chương trình em vẫn tỏa sáng.Tôi sẽ cố gắng mua vé Tinh hà say hi ở Las Vegas.Một fan của Quang Hùng đến từ Mỹ.🇺🇸,quá xuất sắc,167,179,CONTENT,PERFORMANCE,False
+UgyagNgNRSMutS5vk1R4AaABAg,Theo dõi Quang Hùng từ chương trình Anh trai say hi đến Tinh hà say hi.Từ ko phải fan trưởng thành fan.Chỉ tiếc năm nay em ấy không được lender icon.Em ấy dẫn dắt đội quá xuất sắc.Các vòng đều tạo hit vậy mà anh em lại ko vote.Mong sau chương trình em vẫn tỏa sáng.Tôi sẽ cố gắng mua vé Tinh hà say hi ở Las Vegas.Một fan của Quang Hùng đến từ Mỹ.🇺🇸,đều tạo hit vậy mà anh em lại ko vote,189,226,GENERAL,AWARD_RESULT,False
+UgyagNgNRSMutS5vk1R4AaABAg,Theo dõi Quang Hùng từ chương trình Anh trai say hi đến Tinh hà say hi.Từ ko phải fan trưởng thành fan.Chỉ tiếc năm nay em ấy không được lender icon.Em ấy dẫn dắt đội quá xuất sắc.Các vòng đều tạo hit vậy mà anh em lại ko vote.Mong sau chương trình em vẫn tỏa sáng.Tôi sẽ cố gắng mua vé Tinh hà say hi ở Las Vegas.Một fan của Quang Hùng đến từ Mỹ.🇺🇸,tỏa sáng,256,264,PERFORMANCE,PERFORMANCE,True
+UgyXNIfSOFfmG6irMhZ4AaABAg,Hùng xứng đáng nên đc nhiều giải phụ hơn. Xem mà hơi thất vọng chút chút,xứng đáng nên đc nhiều giải phụ hơn,5,40,AWARD_RESULT,AWARD_RESULT,True
+UgyXNIfSOFfmG6irMhZ4AaABAg,Hùng xứng đáng nên đc nhiều giải phụ hơn. Xem mà hơi thất vọng chút chút,hơi thất vọng chút chút,49,72,AWARD_RESULT,GENERAL,False
+UgydkpskkbIIMPyLmv54AaABAg,"Sân khấu coi 80 lần vẫn rợn da gà, quá chấn động",rợn da gà,24,33,PRODUCTION,PRODUCTION,True
+UgydkpskkbIIMPyLmv54AaABAg,"Sân khấu coi 80 lần vẫn rợn da gà, quá chấn động",quá chấn động,35,48,PRODUCTION,PRODUCTION,True
+UgxnNN3qERNKnGyDn6l4AaABAg,hay vaio,hay vaio,0,8,GENERAL,GENERAL,True
+UgxOGi7S6h8elvGYECp4AaABAg,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,Nhớ quá,0,7,INTERACTION,INTERACTION,True
+UgxOGi7S6h8elvGYECp4AaABAg,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,rất tuyệt vời rất giỏi rất kiên cường,205,242,GENERAL,PERSONALITY,False
+UgxOGi7S6h8elvGYECp4AaABAg,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,quá tuyệt vời,264,277,GENERAL,GENERAL,True
+UgxOGi7S6h8elvGYECp4AaABAg,Nhớ quá nên phải vào xem lại các anh trai say hi mùa 1 thôi phải nói là xem đến đâu kí ức mùa hè 2024 ùa về đến đấy. Các himomhidad hữu duyên đọc đc cmt này thì tôi muốn nói bạn rằng chúng ta năm tháng ấy rất tuyệt vời rất giỏi rất kiên cường. Các anh trai năm ấy quá tuyệt vời cảm giác chọn đúng nền văn minh là đây 17/1/26 xem lại team Ngân Nga vẫn mỉm cười như ngày đầu,mỉm cười như ngày đầu,351,372,INTERACTION,PERSONALITY,False
+UgwzKQ5K8f_zMrRcW-14AaABAg,quả bóng rổ chất thế,chất thế,12,20,VISUAL,GENERAL,False
+Ugw3NfNo53-lYt6n1iR4AaABAg,Wow hay quá,Wow hay quá,0,11,GENERAL,GENERAL,True
+UgzK1TE0IRvHtL91l154AaABAg,"Bài underrated nhất ATSH. Đoạn nào cũng hay, cũng bắt tai luôn. Giờ vẫn cày hằng ngày",underrated nhất,4,19,POPULARITY,POPULARITY,True
+UgzK1TE0IRvHtL91l154AaABAg,"Bài underrated nhất ATSH. Đoạn nào cũng hay, cũng bắt tai luôn. Giờ vẫn cày hằng ngày","Đoạn nào cũng hay, cũng bắt tai luôn",26,62,CONTENT,CONTENT,True
+UgzV_r4cBEsI3cHUoVF4AaABAg,2Khang rap hát quá đỉnhhhh❤,quá đỉnhhhh,15,26,VOCAL,VOCAL,True
+UgyHNygD-e3UDcIudaB4AaABAg,"Theo đánh giá thật của mình thì bài này ko hay bằng các bài trước đó, mấy bài trước có cùng giai điệu, ý là các đoạn trong mỗi bài cùng giai điệu nên khá dễ học thuộc, còn cái bài này ko cùng giai điệu nên khó học thuộc ý",ko hay bằng,40,51,GENERAL,GENERAL,True
+UgyHNygD-e3UDcIudaB4AaABAg,"Theo đánh giá thật của mình thì bài này ko hay bằng các bài trước đó, mấy bài trước có cùng giai điệu, ý là các đoạn trong mỗi bài cùng giai điệu nên khá dễ học thuộc, còn cái bài này ko cùng giai điệu nên khó học thuộc ý",khá dễ học thuộc,150,166,CONTENT,GENERAL,False
+UgyHNygD-e3UDcIudaB4AaABAg,"Theo đánh giá thật của mình thì bài này ko hay bằng các bài trước đó, mấy bài trước có cùng giai điệu, ý là các đoạn trong mỗi bài cùng giai điệu nên khá dễ học thuộc, còn cái bài này ko cùng giai điệu nên khó học thuộc ý",khó học thuộc ý,206,221,CONTENT,CONTENT,True
+UgzyE0ThSr43YDxS8Op4AaABAg,"Bài này mãi đỉnh, my guu",mãi đỉnh,8,16,GENERAL,GENERAL,True
+UgzyE0ThSr43YDxS8Op4AaABAg,"Bài này mãi đỉnh, my guu",my guu,18,24,GENERAL,GENERAL,True
+UgxzaGhAQXzwjPP0Z4x4AaABAg,Giờ Ngân Nga vẫn là chấp niệm lớn nhất của tui trong ATSH luôn ý.,chấp niệm lớn nhất,20,38,GENERAL,INTERACTION,False
+Ugxpeh1n1pxyj762I994AaABAg,Negav yêu thương yêu thương,yêu thương yêu thương,6,27,INTERACTION,PERSONALITY,False
+UgzltJT3-QrddF6Z5Vx4AaABAg,Fan anh trai sát hại dư tay🎉❤                  tôi nè❤,Fan,0,3,INTERACTION,INTERACTION,True
+Ugy9ZFZ9qwDvpUkOynt4AaABAg,Tsaooo 1 bài nhạc vừa hay vừa vui vẻ tràn đầy sức sống như này lại ít người biết đếnnnnn whyyyy,vừa hay vừa vui vẻ tràn đầy sức sống như này,18,62,GENERAL,GENERAL,True
+Ugy9ZFZ9qwDvpUkOynt4AaABAg,Tsaooo 1 bài nhạc vừa hay vừa vui vẻ tràn đầy sức sống như này lại ít người biết đếnnnnn whyyyy,ít người biết đếnnnnn,67,88,POPULARITY,POPULARITY,True
+Ugydel58tvoi6CBrbLV4AaABAg,bài này underrated quó,underrated quó,8,22,POPULARITY,POPULARITY,True
+UgxRpMYd066bcWNIU7d4AaABAg,Nghe đã quá ❤,đã quá,5,11,GENERAL,GENERAL,True
+UgyyCdUYeqMlhD3-4rN4AaABAg,Giọng anh Xái ngọt quá zị,ngọt quá zị,14,25,VOCAL,VOCAL,True
+Ugxfw5avKK1BCIJirVl4AaABAg,"Hold Up kể tên cho em lấy làm tin
+Negav legit thêm anh Xái và Gin",legit,41,46,GENERAL,POPULARITY,False
+UgyfB7Lz3VVEIFzJDKl4AaABAg,Thấy bài này hay cực luôn á hay nhất khúc rap của 2 mà sao thấy nhiều người toxic quá à😢,hay cực luôn á,13,27,GENERAL,GENERAL,True
+UgyfB7Lz3VVEIFzJDKl4AaABAg,Thấy bài này hay cực luôn á hay nhất khúc rap của 2 mà sao thấy nhiều người toxic quá à😢,hay nhất,28,36,CONTENT,GENERAL,False
+UgyfB7Lz3VVEIFzJDKl4AaABAg,Thấy bài này hay cực luôn á hay nhất khúc rap của 2 mà sao thấy nhiều người toxic quá à😢,toxic quá à,76,87,INTERACTION,CONTENT,False
+Ugz_ABiQPEiolrgwySl4AaABAg,dính cứng ngắc đoạn rap của HURRYKNG lun ấy,dính cứng ngắc,0,14,VOCAL,CONTENT,False
+Ugwg2Fge0Om34Qm4puR4AaABAg,"Lullaby (Brahms): Bản nhạc ru kinh điển với giai điệu nhẹ nhàng, sâu lắng.",kinh điển,30,39,GENERAL,CONTENT,False
+Ugwg2Fge0Om34Qm4puR4AaABAg,"Lullaby (Brahms): Bản nhạc ru kinh điển với giai điệu nhẹ nhàng, sâu lắng.","nhẹ nhàng, sâu lắng",54,73,CONTENT,CONTENT,True
+UgxGP_jiyonHqXxX-Nd4AaABAg,Anh Isaac quá tuyệt vời,quá tuyệt vời,10,23,GENERAL,GENERAL,True
+UgwdkxOidymtVasX27t4AaABAg,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",vui vẻ,9,15,GENERAL,GENERAL,True
+UgwdkxOidymtVasX27t4AaABAg,"Chủ nhật vui vẻ và tốt lành cùng ngân nga nhaaaa
+Isaac Negav Hurrykng Gin Tuấn Kiệt Vũ Thảo My",tốt lành,19,27,GENERAL,GENERAL,True
+UgyAbFVY65lp2vJ_6vR4AaABAg,Thích đoạn beat cuối bài nhất. Làm nhớ các bài của MJ,Thích,0,5,INTERACTION,CONTENT,False
