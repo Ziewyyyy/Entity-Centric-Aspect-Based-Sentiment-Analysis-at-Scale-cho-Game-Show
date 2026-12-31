@@ -14,13 +14,13 @@ The two voting models are loaded from existing joblib artifacts. Aspect and sent
 
 ## Required artifacts
 
-- `models/baselines/entity_crf/model.joblib`
-- `models/baselines/opinion_crf/model.joblib`
-- `models/baselines/aspect_tfidf_svm/model.joblib`
-- `models/baselines/aspect_tfidf_lightgbm/model.joblib`
-- `models/baselines/sentiment_tfidf_svm/model.joblib`
-- `models/baselines/sentiment_tfidf_lightgbm/model.joblib`
-- Existing PhoBERT Entity, Opinion and Relation model directories/tokenizers.
+- `models/baselines/entity_crf_v5/model.joblib`
+- `models/baselines/opinion_crf_v5/model.joblib`
+- `models/baselines_v5/aspect_tfidf_svm/model.joblib`
+- `models/baselines_v5/aspect_tfidf_lightgbm/model.joblib`
+- `models/baselines_v5/sentiment_tfidf_svm/model.joblib`
+- `models/baselines_v5/sentiment_tfidf_lightgbm/model.joblib`
+- V5 PhoBERT Entity, Opinion and Relation directories/tokenizers (`models/{entity,opinion,relation}_phobert_v5`). Pure PhoBERT also uses `models/{aspect,sentiment}_phobert_v5`.
 
 Train all artifacts on the same adjudicated dataset version and split before reporting results. Do not mix V4 models with V5 datasets without retraining.
 
@@ -48,3 +48,7 @@ Optional model path overrides: `ABSA_ENTITY_CRF_MODEL`, `ABSA_OPINION_CRF_MODEL`
 - Aspect/sentiment baseline training scripts use gold upstream spans (and sentiment uses gold aspect). In production Hybrid inference, they receive predicted upstream spans/aspects. End-to-end evaluation is required to measure this distribution shift.
 - The current aspect training script's label list includes legacy `EDITING`; the serving ensemble only supports the current 11-label schema. Retrain/normalize artifacts consistently on the adjudicated 11-aspect dataset before enabling Hybrid.
 - This is the model-serving hybrid pipeline; Kafka/Spark streaming topology is unchanged.
+
+## End-to-end evaluation
+
+See [End-to-End Quadruple Evaluation](../evaluation/README_quadruple.md) for data validation, separate-process comparison of PhoBERT and Hybrid V5, and final test instructions.

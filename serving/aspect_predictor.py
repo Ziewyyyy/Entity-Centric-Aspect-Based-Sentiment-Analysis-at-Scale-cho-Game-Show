@@ -32,7 +32,7 @@ from underthesea import word_tokenize
 
 ROOT = Path(__file__).resolve().parents[1]
 
-MODEL_ROOT = ROOT / "models" / "aspect_phobert_v4"
+MODEL_ROOT = ROOT / "models" / "aspect_phobert_v5"
 
 # Model cuối cùng sau training
 MODEL_DIR = MODEL_ROOT
@@ -506,3 +506,4 @@ if __name__ == "__main__":
             indent=2,
         )
     )
+

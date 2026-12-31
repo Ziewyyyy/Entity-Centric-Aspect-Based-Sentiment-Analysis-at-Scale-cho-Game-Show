@@ -12,7 +12,7 @@ from transformers import (
 ROOT = Path(__file__).resolve().parents[1]
 
 # Model và tokenizer nằm trực tiếp trong thư mục này
-MODEL_DIR = ROOT / "models" / "sentiment_phobert_v4"
+MODEL_DIR = ROOT / "models" / "sentiment_phobert_v5"
 
 LABELS = ["NEG", "NEU", "POS"]
 
@@ -329,3 +329,4 @@ if __name__ == "__main__":
             indent=2,
         )
     )
+

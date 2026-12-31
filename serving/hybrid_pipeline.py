@@ -29,12 +29,15 @@ def _softmax(values):
 
 
 def _probabilities(model, X, labels):
-    """Return class probabilities aligned to the declared label order."""
+    """Return normalized class scores aligned to the declared label order.
+
+    Call the fitted Pipeline, not the bare classifier: X contains raw inputs."""
     clf = model.named_steps["classifier"]
-    if hasattr(clf, "predict_proba"):
-        raw = clf.predict_proba(X)[0]
+    if hasattr(model, "predict_proba"):
+        raw = model.predict_proba(X)[0]
     else:
-        raw = _softmax(clf.decision_function(X)[0])
+        # LinearSVC scores are normalized, not calibrated probabilities.
+        raw = _softmax(model.decision_function(X)[0])
     aligned = np.zeros(len(labels), dtype=np.float64)
     for i, label in enumerate(clf.classes_):
         if str(label) in labels:
@@ -84,12 +87,12 @@ class HybridABSAPipeline:
         if not 0 <= self.entity_threshold <= 1 or not 0 <= self.opinion_threshold <= 1:
             raise ValueError("CRF confidence thresholds must be in [0, 1]")
 
-        entity_crf_path = Path(os.getenv("ABSA_ENTITY_CRF_MODEL", ROOT / "models/baselines/entity_crf/model.joblib"))
-        opinion_crf_path = Path(os.getenv("ABSA_OPINION_CRF_MODEL", ROOT / "models/baselines/opinion_crf/model.joblib"))
-        aspect_svm_path = Path(os.getenv("ABSA_ASPECT_SVM_MODEL", ROOT / "models/baselines/aspect_tfidf_svm/model.joblib"))
-        aspect_lgb_path = Path(os.getenv("ABSA_ASPECT_LIGHTGBM_MODEL", ROOT / "models/baselines/aspect_tfidf_lightgbm/model.joblib"))
-        sentiment_svm_path = Path(os.getenv("ABSA_SENTIMENT_SVM_MODEL", ROOT / "models/baselines/sentiment_tfidf_svm/model.joblib"))
-        sentiment_lgb_path = Path(os.getenv("ABSA_SENTIMENT_LIGHTGBM_MODEL", ROOT / "models/baselines/sentiment_tfidf_lightgbm/model.joblib"))
+        entity_crf_path = Path(os.getenv("ABSA_ENTITY_CRF_MODEL", ROOT / "models/baselines/entity_crf_v5/model.joblib"))
+        opinion_crf_path = Path(os.getenv("ABSA_OPINION_CRF_MODEL", ROOT / "models/baselines/opinion_crf_v5/model.joblib"))
+        aspect_svm_path = Path(os.getenv("ABSA_ASPECT_SVM_MODEL", ROOT / "models/baselines_v5/aspect_tfidf_svm/model.joblib"))
+        aspect_lgb_path = Path(os.getenv("ABSA_ASPECT_LIGHTGBM_MODEL", ROOT / "models/baselines_v5/aspect_tfidf_lightgbm/model.joblib"))
+        sentiment_svm_path = Path(os.getenv("ABSA_SENTIMENT_SVM_MODEL", ROOT / "models/baselines_v5/sentiment_tfidf_svm/model.joblib"))
+        sentiment_lgb_path = Path(os.getenv("ABSA_SENTIMENT_LIGHTGBM_MODEL", ROOT / "models/baselines_v5/sentiment_tfidf_lightgbm/model.joblib"))
 
         for path in (entity_crf_path, opinion_crf_path, aspect_svm_path, aspect_lgb_path,
                      sentiment_svm_path, sentiment_lgb_path):
@@ -209,3 +212,4 @@ class HybridABSAPipeline:
                 "model_trace": {"entity": entity_cascade, "opinion": opinion_cascade,
                                 "aspect": "tfidf_svm_lightgbm_soft_voting",
                                 "sentiment": "tfidf_svm_lightgbm_soft_voting"}}
+
